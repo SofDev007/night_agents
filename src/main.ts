@@ -5,10 +5,18 @@ import { loadConfig } from "./config.ts";
 import { runNight } from "./night.ts";
 import { defaultAdapters, openCrew, type Adapters } from "./crew.ts";
 
-export const USAGE = "usage: node src/main.ts night | once <job>";
+import { writeReport } from "./report/report.ts";
+
+export const USAGE = "usage: node src/main.ts night | once <job> | report <run>";
 
 export async function main(argv: readonly string[], env: NodeJS.ProcessEnv, makeAdapters = defaultAdapters as (config: ReturnType<typeof loadConfig>, env: NodeJS.ProcessEnv) => Adapters): Promise<number> {
   const [command, jobId] = argv;
+  if (command === "report") {
+    if (!jobId) throw new Error(USAGE);
+    const dir = resolve(env.NIGHT_STATE_DIR || "runs", jobId);
+    await writeReport(dir);
+    return 0;
+  }
   if (command !== "once" && command !== "night") throw new Error(USAGE);
   if (command === "once" && !jobId) throw new Error(`${USAGE}\nonce needs a job id, such as issue-AX1`);
   const config = loadConfig(env);
@@ -16,6 +24,7 @@ export async function main(argv: readonly string[], env: NodeJS.ProcessEnv, make
   try {
     if (command === "night") {
       await runNight(crew, crew.adapters.clock, crew.paths.runDir, config.minHours);
+      await crew.report();
       return 0;
     }
     await crew.resume();

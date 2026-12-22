@@ -7,6 +7,8 @@ export { writeAtomic } from "./state.ts";
 import { join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { secretsOf, type Config } from "./config.ts";
+import { postDiscord } from "./adapters/discord.ts";
+import { writeReport } from "./report/report.ts";
 import { createLogger, isoLocal, systemClock, type Clock, type Logger } from "./log.ts";
 import { createGit, githubAuthEnv, type Git } from "./adapters/git.ts";
 import { createGitHub, type GitHub } from "./adapters/github.ts";
@@ -103,7 +105,9 @@ export function openRunDir(stateDir: string, clock: Clock): string {
     const name = readFileSync(pointer, "utf8").trim();
     if (name && existsSync(join(stateDir, name))) return join(stateDir, name);
   }
-  const name = isoLocal(clock.now()).slice(0, 19).replace(/:/g, "-");
+  const stamp = isoLocal(clock.now()).slice(0, 19).replace(/:/g, "-");
+  let name = stamp;
+  for (let n = 2; existsSync(join(stateDir, name)); n++) name = `${stamp}-${n}`;
   mkdirSync(join(stateDir, name), { recursive: true });
   writeAtomic(pointer, name);
   return join(stateDir, name);
@@ -124,6 +128,7 @@ export interface Crew {
   runJob(job: Job): Promise<LedgerLine[]>;
   /** The jobs of `jobs` that still need an attempt. */
   unfinished(jobs: readonly Job[]): Job[];
+  report(): Promise<void>;
   close(): void;
 }
 
@@ -259,7 +264,7 @@ export async function openCrew(config: Config, adapters: Adapters): Promise<Crew
         }
         const next = checkpoint.nextNodeIds.find((id) => (STEPS as readonly string[]).includes(id)) ?? checkpoint.nextNodeIds[0] ?? "the end";
         const at = (STEPS as readonly string[]).indexOf(next);
-        log("Crew", input.job.id, `resumed after a stop: attempt ${input.attempt}, picked up again ${at >= 0 ? `from step ${at + 1} of ${STEPS.length} (${next})` : `at ${next}`}`);
+        log("Crew", input.job.id, `resumed attempt ${input.attempt}, picked up again ${at >= 0 ? `from step ${at + 1} of ${STEPS.length} (${next})` : `at ${next}`}`);
         const result = await runAttempt(input, checkpoint);
         log("Crew", input.job.id, `attempt ${input.attempt} ended: ${result.outcome}`);
         await runJob(input.job);
@@ -274,6 +279,21 @@ export async function openCrew(config: Config, adapters: Adapters): Promise<Crew
           if (file) return jobFromUncoveredFile(file);
         }
         return null;
+      },
+      async report() {
+        await writeReport(runDir, {
+          secrets: [...secretsOf(config), config.discordWebhookUrl],
+          log: (message) => log("Reporter", undefined, message),
+          post: config.discordWebhookUrl ? (body) => postDiscord(config.discordWebhookUrl, body) : undefined,
+          wording: async (prompt) => {
+            const out = await runAgent({
+              id: "reporter", name: "Reporter", model: adapters.model.id, tools: [],
+              instructions: "You are the Reporter. Given the ledger totals, choose the most informative opening sentence from options. Return that sentence exactly and nothing else.",
+            }, prompt, { providers: [adapters.model] });
+            return typeof out.content === "string" ? out.content : "";
+          },
+        });
+        rmSync(join(stateDir, "current-run"), { force: true });
       },
       close() {
         clearInterval(heartbeat);
