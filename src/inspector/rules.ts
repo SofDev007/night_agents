@@ -2,7 +2,7 @@ type Rule = "test-deleted" | "test-skipped" | "assertion-removed" | "suppression
 interface Violation { rule: Rule; file: string; detail: string }
 interface DiffInput { diff: string; allowedFiles: readonly string[]; maxLines?: number }
 
-const testPath = /(?:^|\/)(?:tests?|__tests__|spec)\/|\.(?:test|spec)\.[cm]?[jt]sx?$/i;
+const testPath = /(?:(?:^|\/)(?:tests?|__tests__|spec)\/)|(?:\.(?:test|spec)\.[cm]?[jt]sx?$)/i;
 const protectedPath = /(?:^|\/)(?:\.github\/|\.sonar(?:cloud|scanner)?(?:[./]|$)|sonar(?:cloud|qube)?[-.](?:project|scanner|config|properties)|(?:npm-shrinkwrap|package-lock|packages\.lock)\.json$|pnpm-lock\.ya?ml$|bun\.lockb$|[^/]+\.lock$)/i;
 const suppression = /\bNOSONAR\b|eslint-disable|@ts-(?:ignore|expect-error)|\b(?:c8|v8|istanbul|coverage|node:coverage)[ -]+ignore\b/i;
 const skipped = /\b(?:test|it|describe|suite)\s*\.\s*(?:skip|todo|only|skipIf|runIf)\b|\bx(?:it|test|describe)\s*\(|\b(?:skip|todo|only)\s*:\s*(?:true|['"])|\bthis\.skip\s*\(/;
