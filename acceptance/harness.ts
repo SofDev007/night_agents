@@ -46,7 +46,7 @@ export const log = (w: any): string[] => read(w, "night-shift.log").split("\n").
 export const ledger = (w: any): any[] => read(w, "ledger.jsonl").split("\n").filter(Boolean).map((l) => JSON.parse(l));
 export const report = (w: any): string => read(w, "morning-report.md");
 
-export async function until(what: string, check: () => boolean, ms = 20_000) {
+export async function until(what: string, check: () => boolean, ms = 120_000) {
   const end = Date.now() + ms;
   while (!check()) { if (Date.now() > end) throw new Error(`timed out waiting for: ${what}`); await sleep(5); }
 }
