@@ -97,6 +97,17 @@ describe("sonar", () => {
     const empty = createSonar({ apiUrl: "http://s", token: "t", projectKey: "k", fetch: fakeFetch(() => [200, {}]).fetch });
     expect((await empty.gate(1)).status).toBe("NONE");
   });
+  test("sorts across coverage pages, excludes missing measures and uses a strict threshold", async () => {
+    const file = (path: string, value: string) => ({ path, measures: [{ metric: "coverage", value }] });
+    const { fetch } = fakeFetch((_method, url) => [200, { paging: { total: 501 }, components: url.searchParams.get("p") === "1"
+      ? [file("medium", "49.9"), file("boundary", "50"), file("full", "100"), { path: "unknown" }, file("empty", " ")]
+      : [file("low", "9"), file("zero", "0"), file("bad", "N/A"), file("negative", "-1")] }]);
+    const sonar = createSonar({ apiUrl: "http://s", token: "t", projectKey: "k", fetch });
+    expect(await sonar.uncoveredFiles()).toEqual(["zero"]);
+    expect(await sonar.uncoveredFiles(0)).toEqual([]);
+    expect(await sonar.uncoveredFiles(50)).toEqual(["zero", "low", "medium"]);
+    expect(await sonar.uncoveredFiles(100)).toEqual(["zero", "low", "medium", "boundary"]);
+  });
   test("uncovered files", async () => {
     const { fetch } = fakeFetch(() => [200, { paging: { total: 2 }, components: [
       { path: "src/a.js", measures: [{ metric: "coverage", value: "0.0" }] }, { path: "src/b.js", measures: [{ metric: "coverage", value: "50" }] }] }]);

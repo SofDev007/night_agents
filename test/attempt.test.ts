@@ -80,6 +80,20 @@ test("waits inside each step, reuses the plan on retry and never sends a partial
   } finally { crew.close(); }
 });
 
+test("night queues issues first and once finds the same eligible test jobs", async () => {
+  const { deps } = setup();
+  const config = { ...deps.config, stateDir: deps.paths.runDir, coverageBelow: 60 };
+  deps.sonar.openIssues = async () => ["A", "B"].map((key) => ({ ...job, key, severity: "", type: "" }));
+  deps.sonar.uncoveredFiles = async (below) => below === 60 ? ["src/zero.js", "src/partial.js"] : ["src/zero.js"];
+  const crew = await openCrew(config, { ...deps, models: createModels });
+  try {
+    const jobs = await crew.scan();
+    expect(jobs.map((j) => j.id)).toEqual(["issue-A", "issue-B", "test-src-zero-js", "test-src-partial-js"]);
+    expect(await crew.findJob("test-src-partial-js")).toEqual(jobs[3]);
+    expect(await crew.findJob("test-src-full-js")).toBeNull();
+  } finally { crew.close(); }
+});
+
 describe("attempt steps", () => {
   test("a good change is merged and recorded once", async () => {
     const t = setup();

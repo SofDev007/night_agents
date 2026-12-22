@@ -33,7 +33,7 @@ export function jobFromIssue(issue: SonarIssue): Job {
 }
 
 export function jobFromUncoveredFile(path: string): Job {
-  return { id: testJobId(path), kind: "test", file: path, issueKey: null, rule: "coverage", message: `Write tests for ${path}, which has no test coverage.`, line: null };
+  return { id: testJobId(path), kind: "test", file: path, issueKey: null, rule: "coverage", message: `Write tests to improve coverage for ${path}.`, line: null };
 }
 
 export interface Plan {

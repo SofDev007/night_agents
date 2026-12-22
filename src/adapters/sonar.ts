@@ -22,8 +22,8 @@ export interface Sonar {
   gate(pr: number): Promise<GateStatus>;
   /** Open issues found on a pull request. */
   prIssues(pr: number): Promise<SonarIssue[]>;
-  /** Source files of the main branch with no coverage at all. */
-  uncoveredFiles(): Promise<string[]>;
+  /** Lowest coverage first. Without a threshold, select only files at 0%. */
+  uncoveredFiles(below?: number): Promise<string[]>;
 }
 
 interface RawIssue {
@@ -74,19 +74,23 @@ export function createSonar(options: { apiUrl: string; token: string; projectKey
 
   return {
     openIssues: () => search(""),
-    async uncoveredFiles() {
-      const files: string[] = [];
+    async uncoveredFiles(below) {
+      const files: { path: string; coverage: number }[] = [];
       for (let page = 1; page <= 100; page++) {
         const out = await client.request<{ components?: { path?: string; measures?: { metric: string; value?: string }[] }[]; paging?: { total: number } }>(
           "GET", `/api/measures/component_tree?component=${key}&qualifiers=FIL&metricKeys=coverage,uncovered_lines&ps=500&p=${page}`);
         const components = out?.components ?? [];
         for (const c of components) {
-          const coverage = c.measures?.find((m) => m.metric === "coverage")?.value;
-          if (c.path && coverage !== undefined && Number(coverage) === 0) files.push(c.path);
+          const value = c.measures?.find((m) => m.metric === "coverage")?.value;
+          if (!c.path || value == null || !String(value).trim()) continue;
+          const coverage = Number(value);
+          if (coverage >= 0 && (below === undefined ? coverage === 0 : coverage < below)) {
+            files.push({ path: c.path, coverage });
+          }
         }
         if (components.length === 0 || page * 500 >= (out?.paging?.total ?? 0)) break;
       }
-      return files;
+      return files.sort((a, b) => a.coverage - b.coverage).map((file) => file.path);
     },
     prIssues: (pr) => search(`&pullRequest=${pr}`),
     async gate(pr) {

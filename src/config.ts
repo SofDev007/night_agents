@@ -26,6 +26,7 @@ export interface Config {
   waitMs: number;
   stepDelayMs: number;
   minHours: number;
+  coverageBelow?: number;
 }
 
 export class ConfigError extends Error {
@@ -74,6 +75,10 @@ function number(env: Env, name: string, fallback: number): number {
 export function loadConfig(env: Env): Config {
   const missing = REQUIRED.filter((name) => !env[name]?.trim());
   if (missing.length > 0) throw new ConfigError(`Missing setting${missing.length > 1 ? "s" : ""}: ${missing.join(", ")}`, missing);
+  const coverageBelow = env.NIGHT_COVERAGE_BELOW?.trim() ? number(env, "NIGHT_COVERAGE_BELOW", 0) : undefined;
+  if (coverageBelow !== undefined && coverageBelow > 100) {
+    throw new ConfigError("Setting NIGHT_COVERAGE_BELOW must be between 0 and 100", ["NIGHT_COVERAGE_BELOW"]);
+  }
   const targetRepo = env.TARGET_REPO!.trim();
   const [owner, repo, ...rest] = targetRepo.split("/");
   if (!owner || !repo || rest.length > 0) throw new ConfigError("Setting TARGET_REPO must look like owner/name", ["TARGET_REPO"]);
@@ -103,6 +108,7 @@ export function loadConfig(env: Env): Config {
     waitMs: number(env, "NIGHT_WAIT_MS", 60_000),
     stepDelayMs: number(env, "NIGHT_STEP_DELAY_MS", 0),
     minHours: number(env, "NIGHT_MIN_HOURS", 0),
+    coverageBelow,
   };
 }
 

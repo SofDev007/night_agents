@@ -31,6 +31,16 @@ describe("config", () => {
     const c = loadConfig({ ...ENV, GITHUB_API_URL: prefix, SONAR_API_URL: prefix + "///", OMEGA_MODEL_BASE_URL: ` ${prefix}/ ` });
     expect([c.githubApiUrl, c.sonarApiUrl, c.modelBaseUrl]).toEqual([prefix, prefix, prefix]);
   });
+  test("coverage threshold distinguishes unset from zero and accepts fractional percentages", () => {
+    expect(loadConfig(ENV).coverageBelow).toBeUndefined();
+    expect(loadConfig({ ...ENV, NIGHT_COVERAGE_BELOW: " " }).coverageBelow).toBeUndefined();
+    for (const value of [0, 47.5, 100]) {
+      expect(loadConfig({ ...ENV, NIGHT_COVERAGE_BELOW: String(value) }).coverageBelow).toBe(value);
+    }
+  });
+  test.each(["-1", "100.1", "NaN", "Infinity", "50%"])("rejects coverage threshold %s", (value) => {
+    expect(() => loadConfig({ ...ENV, NIGHT_COVERAGE_BELOW: value })).toThrow(/NIGHT_COVERAGE_BELOW/);
+  });
   test("an empty command means skip", () => {
     expect(loadConfig({ ...ENV, NIGHT_INSTALL_COMMAND: "" }).installCommand).toBe("");
   });
@@ -167,6 +177,17 @@ describe("tirion", () => {
     expect(parseTirionOutput('log line\n{"outcome":{"status":"failed"},"usage":{},"error":"boom"}', "", 1))
       .toMatchObject({ status: "failed", costUsd: 0, error: "boom" });
     expect(parseTirionOutput('{"outcome":{"status":"failed"}}', "", 0).status).toBe("failed");
+  });
+  test.each([
+    "quota exhausted; resets in 2h 14m (03:10)",
+    "quota exhausted; the stated reset (03:10) has passed",
+    "Your Claude plan's limit is reached — try again once it resets",
+    "5-hour limit reached",
+    "Weekly limit reached",
+  ])("only failed runs treat %s as a usage limit", (message) => {
+    expect(parseTirionOutput("", message, 1).status).toBe("usage-limit");
+    expect(parseTirionOutput(JSON.stringify({ outcome: { status: "failed", error: message } }), "", 0).status).toBe("usage-limit");
+    expect(parseTirionOutput(JSON.stringify({ outcome: "completed", final_text: message }), message, 0).status).toBe("completed");
   });
   test("maps exit codes", () => {
     expect(parseTirionOutput("", "lost", 75).status).toBe("provider-lost");

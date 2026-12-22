@@ -54,7 +54,7 @@ export function tirionEnv(env: Readonly<Record<string, string | undefined>>): Re
   return out;
 }
 
-const USAGE_LIMIT = /usage limit|rate limit|quota (exceeded|reached)|too many requests/i;
+const USAGE_LIMIT = /usage limit|rate limit|quota (?:exceeded|reached|exhausted)|too many requests|Claude plan['’]s limit is reached|(?:5-hour|weekly) limit reached/i;
 
 /** Reads Tirion's `result-json` output. `outcome` may be a string or `{ status }`. */
 export function parseTirionOutput(stdout: string, stderr: string, exitCode: number, timedOut = false): TirionResult {
@@ -80,7 +80,7 @@ export function parseTirionOutput(stdout: string, stderr: string, exitCode: numb
   let status: TirionStatus;
   if (timedOut || exitCode === 143) status = "timed-out";
   else if (exitCode === 75) status = "provider-lost";
-  else if (exitCode !== 0 && USAGE_LIMIT.test(`${error} ${text}`)) status = "usage-limit";
+  else if ((exitCode !== 0 || /^failed$/i.test(outcome)) && USAGE_LIMIT.test(`${error} ${text} ${stderr}`)) status = "usage-limit";
   else if (exitCode === 2) status = "bad-command";
   else if (exitCode === 0 && /^(completed|succeeded|success|ok)$/i.test(outcome || "completed")) status = "completed";
   else status = "failed";

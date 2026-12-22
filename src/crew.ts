@@ -252,12 +252,12 @@ export async function openCrew(config: Config, adapters: Adapters): Promise<Crew
       config, log, paths, adapters, runJob, unfinished,
       async scan() {
         const issues = await adapters.sonar.openIssues();
-        const files = await adapters.sonar.uncoveredFiles().catch((error: Error) => {
+        const files = await adapters.sonar.uncoveredFiles(config.coverageBelow).catch((error: Error) => {
           log("Scout", undefined, `could not read coverage: ${error.message}`);
           return [] as string[];
         });
         const jobs = [...issues.map(jobFromIssue), ...files.map(jobFromUncoveredFile)];
-        log("Scout", undefined, `found ${issues.length} open issue${issues.length === 1 ? "" : "s"} and ${files.length} uncovered file${files.length === 1 ? "" : "s"}`);
+        log("Scout", undefined, `found ${issues.length} open issue${issues.length === 1 ? "" : "s"} and ${files.length} low-coverage file${files.length === 1 ? "" : "s"}`);
         return jobs;
       },
       async resume() {
@@ -286,7 +286,7 @@ export async function openCrew(config: Config, adapters: Adapters): Promise<Crew
         const issue = issues.find((i) => `issue-${i.key}` === id);
         if (issue) return jobFromIssue(issue);
         if (id.startsWith("test-")) {
-          const file = (await adapters.sonar.uncoveredFiles()).find((f) => testJobId(f) === id);
+          const file = (await adapters.sonar.uncoveredFiles(config.coverageBelow)).find((f) => testJobId(f) === id);
           if (file) return jobFromUncoveredFile(file);
         }
         return null;
