@@ -1,5 +1,6 @@
 // Wires the adapters together and runs jobs. Every outside call goes through an adapter in `Adapters`.
-import { chatCompletionsModel, createOmega, runAgent } from "@future-agi/omega-core/framework";
+import { createModels } from "./adapters/models.ts";
+import { createOmega, runAgent } from "@future-agi/omega-core/framework";
 import type { AgentWorkflowCheckpoint, AgentWorkflowStreamEvent, ModelProvider } from "@future-agi/omega-core";
 import { closeSync, existsSync, mkdirSync, openSync, readFileSync, rmSync, writeSync } from "node:fs";
 import { writeAtomic } from "./state.ts";
@@ -30,7 +31,7 @@ export interface Adapters {
   tirion: Tirion;
   shell: RunShell;
   leftovers: Leftovers;
-  model: ModelProvider;
+  models: typeof createModels;
 }
 
 export function defaultAdapters(config: Config, env: NodeJS.ProcessEnv): Adapters {
@@ -42,11 +43,7 @@ export function defaultAdapters(config: Config, env: NodeJS.ProcessEnv): Adapter
     tirion: createTirion({ bin: config.tirionBin, env }),
     shell: runShell,
     leftovers: createLeftovers(),
-    model: chatCompletionsModel({
-      id: "night-model", baseUrl: config.modelBaseUrl, model: config.model,
-      ...(config.modelApiKey ? { apiKey: config.modelApiKey } : {}),
-      retry: { maxRetries: 2, maxDelayMs: 2000 },
-    }),
+    models: createModels,
   };
 }
 
@@ -163,21 +160,35 @@ export async function openCrew(config: Config, adapters: Adapters): Promise<Crew
     const heartbeat = setInterval(() => log("Crew", undefined, "heartbeat"), 5 * 60_000);
     heartbeat.unref();
 
-    const review = async (prompt: string) => {
-      const out = await runAgent({ id: "inspector", name: "Inspector", instructions: INSPECTOR_INSTRUCTIONS, model: adapters.model.id, tools: [] }, prompt, { providers: [adapters.model] });
+    const models = adapters.models(config, adapters.clock, log);
+    const review = async (prompt: string, job: string) => {
+      const model = models("Inspector", job);
+      const out = await runAgent({ id: "inspector", name: "Inspector", instructions: INSPECTOR_INSTRUCTIONS, model: model.id, tools: [] }, prompt, { providers: [model], maxTurns: 1 });
       return typeof out.content === "string" ? out.content : JSON.stringify(out.content);
     };
     const steps = createAttemptSteps({
       config, clock: adapters.clock, log, git: adapters.git, github: adapters.github, sonar: adapters.sonar, tirion: adapters.tirion,
       shell: adapters.shell, leftovers: adapters.leftovers, review, targetEnv: targetEnv(process.env), paths,
     });
-    const { workflow, agents, tools } = attemptWorkflow(steps, adapters.model);
-    const app = createOmega({ providers: [adapters.model], agents, tools });
     const checkpointFile = join(runDir, "checkpoint.json");
 
     if (lock.tookOver) log("Crew", undefined, "resumed after a stop: the last crew ended without closing");
 
     async function runAttempt(input: AttemptInput, from?: AgentWorkflowCheckpoint): Promise<AttemptState> {
+      // Persist only the answer. Retries still get a fresh attempt number and refusal in the Fixer brief.
+      const file = join(runDir, "briefs", `${input.job.id}.plan.json`);
+      const planner = models("Planner", input.job.id);
+      const cached: ModelProvider = {
+        ...planner,
+        async generate(request) {
+          if (existsSync(file)) return { content: JSON.parse(readFileSync(file, "utf8")) };
+          const answer = await planner.generate(request);
+          writeAtomic(file, JSON.stringify(answer.content));
+          return answer;
+        },
+      };
+      const { workflow, agents, tools } = attemptWorkflow(steps, cached);
+      const app = createOmega({ providers: [cached], agents, tools, maxTurns: 1 });
       // A step counts as done only once the checkpoint that holds it is on disk.
       const finished: StepName[] = [];
       const onEvent = async (event: AgentWorkflowStreamEvent) => {
@@ -286,10 +297,11 @@ export async function openCrew(config: Config, adapters: Adapters): Promise<Crew
           log: (message) => log("Reporter", undefined, message),
           post: config.discordWebhookUrl ? (body) => postDiscord(config.discordWebhookUrl, body) : undefined,
           wording: async (prompt) => {
+            const model = models("Reporter");
             const out = await runAgent({
-              id: "reporter", name: "Reporter", model: adapters.model.id, tools: [],
+              id: "reporter", name: "Reporter", model: model.id, tools: [],
               instructions: "You are the Reporter. Given the ledger totals, choose the most informative opening sentence from options. Return that sentence exactly and nothing else.",
-            }, prompt, { providers: [adapters.model] });
+            }, prompt, { providers: [model], maxTurns: 1 });
             return typeof out.content === "string" ? out.content : "";
           },
         });

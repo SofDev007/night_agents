@@ -15,6 +15,7 @@ export interface Config {
   tirionBin: string;
   modelBaseUrl: string;
   model: string;
+  modelFallbacks: string[];
   modelApiKey: string;
   discordWebhookUrl: string;
   stateDir: string;
@@ -91,6 +92,7 @@ export function loadConfig(env: Env): Config {
     tirionBin: text(env, "TIRION_BIN", "tirion") || "tirion",
     modelBaseUrl: baseUrl(env.OMEGA_MODEL_BASE_URL!.trim()),
     model: env.OMEGA_MODEL!.trim(),
+    modelFallbacks: text(env, "OMEGA_MODEL_FALLBACKS", "").split(",").map((s) => s.trim()).filter(Boolean),
     modelApiKey: text(env, "OMEGA_MODEL_API_KEY", ""),
     discordWebhookUrl: text(env, "DISCORD_WEBHOOK_URL", ""),
     stateDir: text(env, "NIGHT_STATE_DIR", "runs") || "runs",

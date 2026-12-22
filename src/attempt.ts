@@ -50,7 +50,7 @@ export interface AttemptDeps {
   shell: RunShell;
   leftovers: Leftovers;
   /** Asks the Inspector model; resolves to its raw answer. */
-  review(prompt: string): Promise<string>;
+  review(prompt: string, job: string): Promise<string>;
   /** Environment for the target's own install and test commands: no keys. */
   targetEnv: NodeJS.ProcessEnv;
   paths: Paths;
@@ -88,8 +88,6 @@ export interface AttemptState extends AttemptInput {
 }
 
 const STATE_SCHEMA = { type: "object", properties: { state: { type: "object" }, plan: {} }, required: ["state"], additionalProperties: true };
-
-const MAX_DIFF_CHARS = 20_000;
 
 // Omega checkpoints between steps. Keep the retry deadline within `fix` as well, so a
 // restart cannot reset the backoff or spend a second attempt on a provider outage.
@@ -205,15 +203,14 @@ export function createAttemptSteps(deps: AttemptDeps) {
       });
       if (!result.killed) return { ...s, outcome: "rejected", reason: `weak-tests: ${result.reason}` };
     }
-    let answer = "";
-    try {
-      answer = await deps.review([
-        `Job: ${s.job.id}`, `File: ${s.job.file}`, `Rule: ${s.job.rule}`, `Message: ${s.job.message}`,
-        `Goal: ${s.plan?.goal ?? ""}`, `Acceptance: ${s.plan?.acceptance ?? ""}`, "", "Diff:", diff.slice(0, MAX_DIFF_CHARS),
-      ].join("\n"));
-    } catch (error) {
-      log("Inspector", s.job.id, `review unavailable: ${(error as Error).message}`);
+    const prompt = [
+      `Job: ${s.job.id}`, `File: ${s.job.file}`, `Rule: ${s.job.rule}`, `Message: ${s.job.message}`,
+      `Goal: ${s.plan?.goal ?? ""}`, `Acceptance: ${s.plan?.acceptance ?? ""}`, "", "Diff:", diff,
+    ].join("\n");
+    if (prompt.length + INSPECTOR_INSTRUCTIONS.length >= 20_000) {
+      return { ...s, outcome: "rejected", reason: "too-large: diff does not fit the Inspector request" };
     }
+    const answer = await deps.review(prompt, s.job.id);
     const review = parseReview(answer);
     if (!review.approve) return { ...s, outcome: "rejected", reason: `Inspector: ${review.reason || "not approved"}` };
     log("Inspector", s.job.id, `approved ${s.sha.slice(0, 12)}: ${review.reason || "ok"}`);
@@ -313,8 +310,7 @@ export function attemptWorkflow(steps: AttemptSteps, model: ModelProvider) {
     name: "Night crew attempt",
     steps: [
       toolStep("claim", claimTool, { arguments: { input: "{{input}}" } }),
-      // A model outage or an unusable answer leaves the brief empty, which counts as "not safe".
-      agentStep("brief", planner, { input: "{{nodes.claim.content.plannerPrompt}}", onError: () => ({ update: { content: "" } }) }),
+      agentStep("brief", planner, { input: "{{nodes.claim.content.plannerPrompt}}" }),
       toolStep("fix", tools.fix, { arguments: { state: "{{nodes.claim.content}}", plan: "{{nodes.brief.content}}" } }),
       toolStep("inspect", tools.inspect, { arguments: { state: "{{nodes.fix.content}}" } }),
       toolStep("publish", tools.publish, { arguments: { state: "{{nodes.inspect.content}}" } }),

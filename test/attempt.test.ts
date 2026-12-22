@@ -7,6 +7,9 @@ import { loadConfig } from "../src/config.ts";
 import type { TirionResult } from "../src/adapters/tirion.ts";
 import type { PullRequest } from "../src/adapters/github.ts";
 import { readLedger } from "../src/ledger.ts";
+import { openCrew } from "../src/crew.ts";
+import { createModels } from "../src/adapters/models.ts";
+import { modelServer } from "./model-server.ts";
 
 const SHA = "c".repeat(40);
 const SAFE = '{"safe":true,"reason":"ok","goal":"g","acceptance":"a"}';
@@ -53,6 +56,30 @@ function setup(over: { tirion?: Partial<TirionResult>[]; changed?: string[]; tes
   return { runAll, logs, labels, deps };
 }
 
+test("waits inside each step, reuses the plan on retry and never sends a partial diff", async () => {
+  const server = await modelServer({ retry: 2 }, SAFE, { retry: 3 }, '{"approve":true}', 503);
+  const { deps } = setup();
+  const config = { ...deps.config, stateDir: deps.paths.runDir, modelBaseUrl: server.url };
+  let fixes = 0;
+  deps.git.diff = async () => ++fixes === 1 ? `+${'"'.repeat(11_000)}` : "+complete diff";
+  const crew = await openCrew(config, { ...deps, models: createModels });
+  try {
+    const lines = await crew.runJob(job);
+    expect(lines.map((line) => line.outcome)).toEqual(["rejected", "merged"]);
+    expect(lines[0].reason).toContain("too-large");
+    expect(fixes).toBe(2);
+    expect(server.calls).toHaveLength(4);
+    expect(server.calls.slice(0, 2).every((c) => c.body.includes("You are the Planner"))).toBe(true);
+    expect(server.calls.slice(2).every((c) => c.body.includes("+complete diff"))).toBe(true);
+    const log = readFileSync(join(crew.paths.runDir, "night-shift.log"), "utf8");
+    expect(log.split("waiting: usage limit (model)")).toHaveLength(3);
+    const before = deps.clock.now();
+    await crew.report();
+    expect(deps.clock.now()).toEqual(before);
+    expect(server.calls).toHaveLength(5);
+  } finally { crew.close(); }
+});
+
 describe("attempt steps", () => {
   test("a good change is merged and recorded once", async () => {
     const t = setup();
@@ -92,6 +119,14 @@ describe("attempt steps", () => {
     expect(state).toMatchObject({ attempt: 1, outcome: "merged", costUsd: 0.2 });
     expect(existsSync(`${state.briefPath}.wait.json`)).toBe(false);
     expect(t.logs.some((line) => line.includes("provider connection lost"))).toBe(true);
+  });
+  test("rejects oversized diffs and failed checks without asking the Inspector", async () => {
+    for (const tests of [0, 1]) {
+      const t = setup({ tests });
+      t.deps.git.diff = async () => tests ? "+valid" : `+${"x".repeat(20_000)}`;
+      t.deps.review = async () => { throw new Error("unexpected review"); };
+      expect((await t.runAll()).reason).toContain(tests ? "tests-failed" : "too-large");
+    }
   });
   test("Inspector refusals", async () => {
     expect((await setup({ changed: ["src/b.js"] }).runAll()).reason).toContain("outside-brief");
