@@ -20,7 +20,8 @@ export function issueJobId(key: string): string {
 
 /** `test-<path>` with every run of other characters as `-`, such as `test-src-shipping-js`. */
 export function testJobId(path: string): string {
-  return `test-${path.replace(/[^A-Za-z0-9]+/g, "-").replace(/^-+|-+$/g, "")}`;
+  const parts = path.match(/[A-Za-z0-9]+/g) ?? [];
+  return `test-${parts.join("-")}`;
 }
 
 export function branchOf(jobId: string): string {

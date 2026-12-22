@@ -73,6 +73,8 @@ describe("jobs", () => {
   test("ids", () => {
     expect(issueJobId("AX1")).toBe("issue-AX1");
     expect(testJobId("src/shipping.js")).toBe("test-src-shipping-js");
+    expect(testJobId("---src\\a_B.42---")).toBe("test-src-a-B-42");
+    expect(testJobId("---")).toBe("test-");
   });
   test("allowed files", () => {
     expect(allowedFiles(jobFromIssue(issue))).toEqual(["src/clamp.js"]);
