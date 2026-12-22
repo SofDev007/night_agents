@@ -4,6 +4,8 @@ import type { ModelProvider } from "@future-agi/omega-core";
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import type { Config } from "./config.ts";
+import { inspectDiff } from "./inspector/rules.ts";
+import { mutationCheck } from "./inspector/mutation.ts";
 import type { Clock, Logger, Role } from "./log.ts";
 import type { Git } from "./adapters/git.ts";
 import type { GitHub } from "./adapters/github.ts";
@@ -162,6 +164,12 @@ export function createAttemptSteps(deps: AttemptDeps) {
     if (s.outcome || !s.sha) return s;
     const start = s.buildOn ?? s.base;
     const allowed = allowedFiles(s.job);
+    const diff = await deps.git.diff(s.worktree, start, s.sha);
+    const inspection = inspectDiff({ diff, allowedFiles: allowed });
+    if (!inspection.ok) {
+      const reason = inspection.violations.map((v) => `${v.rule}: ${v.file} (${v.detail})`).join("; ");
+      return { ...s, outcome: "rejected", reason };
+    }
     const changed = await deps.git.changedFiles(s.worktree, start, s.sha);
     const outside = changed.filter((f) => !allowed.includes(f));
     if (outside.length > 0) return { ...s, outcome: "rejected", reason: `outside-brief: ${outside.join(", ")}` };
@@ -171,7 +179,13 @@ export function createAttemptSteps(deps: AttemptDeps) {
       if (tests.code !== 0) return { ...s, outcome: "rejected", reason: `tests-failed: the target's tests fail (exit ${tests.code})` };
     }
 
-    const diff = await deps.git.diff(s.worktree, start, s.sha);
+    if (s.job.kind === "test") {
+      const result = await mutationCheck({
+        cwd: s.worktree, file: s.job.file, testFile: allowed[0], testCommand: config.testCommand,
+        env: deps.targetEnv, shell: deps.shell,
+      });
+      if (!result.killed) return { ...s, outcome: "rejected", reason: `weak-tests: ${result.reason}` };
+    }
     let answer = "";
     try {
       answer = await deps.review([

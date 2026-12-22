@@ -35,10 +35,13 @@ jobs:
       - run: npm run typecheck
 
       # Coverage for the finished milestones only: the acceptance tests of milestones not built yet fail by design.
-      # When a milestone is finished, add its acceptance file to this list (for example `acceptance/m3`).
-      # Once all six pass, drop the list and run `npm run coverage` on its own.
-      - name: Tests with coverage (finished milestones M1, M2)
-        run: npm run coverage -- acceptance/m1 acceptance/m2 test/
+      # Add acceptance/m5 next; remove the path filters once all six milestones pass.
+      # Native imports and threads let c8 collect unit-test coverage on Windows too.
+      - name: Tests with coverage (M1–M4 and unit tests)
+        run: >-
+          npm run coverage -- acceptance/m1 acceptance/m2 acceptance/m3 acceptance/m4 test/
+          --pool=threads --experimental.viteModuleRunner=false --experimental.nodeLoader=false
+          --no-file-parallelism
 
       - name: SonarQube scan
         uses: SonarSource/sonarqube-scan-action@df8fcbf68e4d0aa897a60b23717c13dec6bfe079 # v9
