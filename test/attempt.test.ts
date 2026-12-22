@@ -1,0 +1,97 @@
+import { existsSync, mkdtempSync, readFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { describe, expect, test } from "vitest";
+import { createAttemptSteps, type AttemptDeps, type AttemptState } from "../src/attempt.ts";
+import { loadConfig } from "../src/config.ts";
+import type { TirionResult } from "../src/adapters/tirion.ts";
+import type { PullRequest } from "../src/adapters/github.ts";
+import { readLedger } from "../src/ledger.ts";
+
+const SHA = "c".repeat(40);
+const SAFE = '{"safe":true,"reason":"ok","goal":"g","acceptance":"a"}';
+const job = { id: "issue-A", kind: "issue" as const, file: "src/a.js", issueKey: "A", rule: "r", message: "m", line: 1 };
+
+function setup(over: { tirion?: Partial<TirionResult>[]; changed?: string[]; tests?: number; review?: string; gate?: string; conclusion?: string; merged?: boolean; mergeFails?: boolean } = {}) {
+  const dir = mkdtempSync(join(tmpdir(), "night-attempt-"));
+  const config = { ...loadConfig({ TARGET_REMOTE: "r", TARGET_REPO: "o/r", GITHUB_TOKEN: "t", SONAR_TOKEN: "t", SONAR_PROJECT_KEY: "k", SONAR_CHECK_NAME: "S", CI_CHECK_NAME: "C",
+    OMEGA_MODEL_BASE_URL: "http://m", OMEGA_MODEL: "m", NIGHT_INSTALL_COMMAND: "install" }), gateTimeoutMs: 50, gatePollMs: 1, waitMs: 1 };
+  const logs: string[] = [];
+  const labels: number[] = [];
+  let time = 0;
+  const tirionResults = [...(over.tirion ?? [{}])];
+  let pr: PullRequest = { number: 7, url: "u/7", state: "open", merged: over.merged ?? false, headSha: SHA, headRef: "night/issue-A", labels: [] };
+  const deps: AttemptDeps = {
+    config, log: (role, j, msg) => logs.push(`${role} ${j} ${msg}`),
+    clock: { now: () => new Date(time), sleep: async (ms) => { time += ms; } },
+    git: {
+      sync: async () => "b".repeat(40), worktree: async () => {}, commitAll: async () => SHA, diff: async () => "+x",
+      changedFiles: async () => over.changed ?? ["src/a.js"], push: async () => {}, revParse: async () => null, ownSha: async () => "x",
+    },
+    github: {
+      findPr: async () => null, openPr: async () => pr, getPr: async () => pr,
+      checkRuns: async (sha, names) => Object.fromEntries(names.map((n) => [n, { sha, status: "completed", conclusion: over.conclusion ?? "success" }])),
+      merge: async () => { if (over.mergeFails) throw new Error("409"); pr = { ...pr, merged: true }; },
+      addLabels: async (n) => { labels.push(n); }, comment: async () => {},
+    },
+    sonar: { openIssues: async () => [], uncoveredFiles: async () => [], gate: async () => ({ status: over.gate ?? "OK", failedConditions: [] }),
+      prIssues: async () => [{ key: "N", rule: "S125", severity: "", type: "", message: "dead code", file: "src/a.js", line: 5 }] },
+    tirion: { run: async () => ({ status: "completed", exitCode: 0, sessionId: "s1", costUsd: 0.05, text: "", error: "", ...(tirionResults.shift() ?? {}) }) },
+    shell: async (cmd) => ({ code: cmd === config.testCommand ? over.tests ?? 0 : 0, stdout: "", stderr: "" }),
+    leftovers: { stop: async () => 0 },
+    review: async () => over.review ?? '{"approve":true,"reason":"fine"}',
+    targetEnv: {},
+    paths: { runDir: dir, repoDir: join(dir, "repo"), worktreesDir: join(dir, "wt"), ledgerFile: join(dir, "ledger.jsonl") },
+  };
+  const steps = createAttemptSteps(deps);
+  const runAll = async (attempt = 1, plan: unknown = SAFE): Promise<AttemptState> => {
+    let s = await steps.claim({ job, attempt, lastRefusal: null, resumeSessionId: null, buildOn: null });
+    s = await steps.fix(s, plan);
+    for (const step of [steps.inspect, steps.publish, steps.gate, steps.settle, steps.record]) s = await step(s);
+    return s;
+  };
+  return { runAll, logs, labels, deps };
+}
+
+describe("attempt steps", () => {
+  test("a good change is merged and recorded once", async () => {
+    const t = setup();
+    const s = await t.runAll();
+    expect(s).toMatchObject({ outcome: "merged", gate: "OK", pr: 7, sha: SHA, costUsd: 0.05, sessionId: "s1" });
+    expect(existsSync(s.briefPath) && readFileSync(s.briefPath, "utf8")).toContain("Job: issue-A");
+    expect(readLedger(t.deps.paths.ledgerFile)).toHaveLength(1);
+    expect(t.logs.some((l) => l.includes("already recorded"))).toBe(false);
+  });
+  test("an unsafe plan parks the job", async () => {
+    const t = setup();
+    expect((await t.runAll(1, "nonsense")).outcome).toBe("parked");
+  });
+  test("a Tirion failure is rejected; after the last attempt it is parked", async () => {
+    expect((await setup({ tirion: [{ status: "failed", exitCode: 1, error: "boom" }] }).runAll()).outcome).toBe("rejected");
+    expect((await setup({ tirion: [{ status: "failed", exitCode: 1 }] }).runAll(3)).outcome).toBe("parked");
+  });
+  test("a usage limit waits and tries again", async () => {
+    const t = setup({ tirion: [{ status: "usage-limit", exitCode: 1 }, {}] });
+    expect((await t.runAll()).outcome).toBe("merged");
+    expect(t.logs.some((l) => l.includes("waiting: usage limit"))).toBe(true);
+  });
+  test("Inspector refusals", async () => {
+    expect((await setup({ changed: ["src/b.js"] }).runAll()).reason).toContain("outside-brief");
+    expect((await setup({ tests: 1 }).runAll()).reason).toContain("tests-failed");
+    expect((await setup({ review: "maybe" }).runAll()).outcome).toBe("rejected");
+  });
+  test("a failed gate asks for a retry with the PR's issues, and parks on the last attempt", async () => {
+    const s = await setup({ gate: "ERROR", conclusion: "failure" }).runAll();
+    expect(s).toMatchObject({ outcome: "retry", gate: "ERROR" });
+    expect(s.reason).toContain("S125");
+    const t = setup({ gate: "ERROR", conclusion: "failure" });
+    expect((await t.runAll(3)).outcome).toBe("parked");
+    expect(t.labels).toEqual([7]);
+  });
+  test("no result before the timeout parks", async () => {
+    expect((await setup({ gate: "NONE" }).runAll()).outcome).toBe("parked");
+  });
+  test("a refused merge is a retry", async () => {
+    expect((await setup({ mergeFails: true }).runAll()).outcome).toBe("retry");
+  });
+});
