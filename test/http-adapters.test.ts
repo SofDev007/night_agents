@@ -36,6 +36,7 @@ describe("github", () => {
     const { fetch, seen } = fakeFetch((method, url) => {
       if (url.pathname.endsWith("/pulls") && method === "GET") return [200, [pull(1, { state: "closed", merged_at: "t" }), pull(2), { ...pull(3), head: { ref: "other", sha: "z" } }]];
       if (url.pathname.endsWith("/pulls") && method === "POST") return [201, pull(4)];
+      if (method === "PUT") return [200, { merged: true }];
       if (url.pathname.endsWith("/pulls/2")) return [200, pull(2, { merged: true })];
       return [200, {}];
     });
@@ -48,6 +49,11 @@ describe("github", () => {
     await gh.comment(2, "hi");
     expect(seen.find((s) => s.method === "PUT")?.body).toMatchObject({ sha: "abc" });
     expect(seen[0]!.headers.authorization).toBe("Bearer tok");
+  });
+  test("a successful HTTP response must confirm the merge", async () => {
+    const { fetch } = fakeFetch(() => [200, { merged: false }]);
+    const gh = createGitHub({ apiUrl: "http://gh", token: "t", owner: "o", repo: "r", fetch });
+    await expect(gh.merge(2, "abc", "title")).rejects.toThrow(/did not confirm/);
   });
   test("openPr finds the open PR after a 422, and otherwise throws", async () => {
     let list: unknown[] = [pull(5)];

@@ -115,6 +115,15 @@ describe("decideMerge", () => {
     expect(decideMerge({ ...base, ciCheck: null }).action).toBe("wait");
     expect(decideMerge({ ...base, sonarCheck: null, gateStatus: "ERROR" }).action).toBe("wait");
     expect(decideMerge({ ...base, gateStatus: "NONE" }).action).toBe("wait");
+    expect(decideMerge({ ...base, gateStatus: "ERROR" }).action).toBe("wait");
+  });
+  test("missing PR state and unknown check conclusions fail closed", () => {
+    expect(decideMerge({ ...base, prState: "" })).toMatchObject({ action: "park", reason: expect.stringContaining("missing") });
+    for (const conclusion of [null, "unknown"]) {
+      const ciCheck = { ...done("success"), conclusion };
+      expect(decideMerge({ ...base, ciCheck }).action).toBe("wait");
+      expect(decideMerge({ ...base, ciCheck, waitedMs: 1000 }).action).toBe("park");
+    }
   });
   test("failures ask for a retry", () => {
     expect(decideMerge({ ...base, sonarCheck: done("failure"), gateStatus: "ERROR" })).toMatchObject({ action: "retry", reason: expect.stringContaining("quality gate ERROR") });

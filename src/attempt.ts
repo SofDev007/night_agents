@@ -11,7 +11,8 @@ import type { Sonar } from "./adapters/sonar.ts";
 import type { Tirion, TirionResult } from "./adapters/tirion.ts";
 import type { RunShell } from "./adapters/proc.ts";
 import type { Leftovers } from "./leftovers.ts";
-import { decideMerge, type GateAction } from "./gate/decide.ts";
+import type { GateAction } from "./gate/decide.ts";
+import { mergeApproved, waitForGate, type GatekeeperDeps } from "./gate/gatekeeper.ts";
 import { appendLedger, type GateResult, type Outcome } from "./ledger.ts";
 import { allowedFiles, branchOf, briefText, MAX_ATTEMPTS, parsePlan, parseReview, plannerPrompt, PLANNER_INSTRUCTIONS, type Job, type Plan } from "./jobs.ts";
 
@@ -101,6 +102,9 @@ async function withWaits(deps: AttemptDeps, job: string, run: () => Promise<Tiri
 
 export function createAttemptSteps(deps: AttemptDeps) {
   const { config, log } = deps;
+  const gatekeeper = (job: string): GatekeeperDeps => ({
+    config, clock: deps.clock, github: deps.github, sonar: deps.sonar, log: (message) => log("Gatekeeper", job, message),
+  });
 
   const claim = async (input: AttemptInput): Promise<AttemptState> => {
     const base = await deps.git.sync(config.targetRemote, deps.paths.repoDir);
@@ -200,42 +204,23 @@ export function createAttemptSteps(deps: AttemptDeps) {
 
   const gate = async (s: AttemptState): Promise<AttemptState> => {
     if (s.outcome || !s.pr || !s.sha) return s;
-    const started = deps.clock.now().getTime();
-    let gateResult: GateResult = "NONE";
-    for (;;) {
-      const waitedMs = deps.clock.now().getTime() - started;
-      let decision;
-      try {
-        const pr = await deps.github.getPr(s.pr);
-        const checks = pr.headSha ? await deps.github.checkRuns(pr.headSha, [config.sonarCheckName, config.ciCheckName]) : {};
-        const status = await deps.sonar.gate(s.pr).then((g) => g.status, () => "UNKNOWN");
-        decision = decideMerge({
-          headSha: pr.headSha, prState: pr.merged ? "merged" : pr.state,
-          sonarCheck: checks[config.sonarCheckName] ?? null, ciCheck: checks[config.ciCheckName] ?? null,
-          gateStatus: status, inspectorApprovedSha: s.approvedSha, waitedMs, timeoutMs: config.gateTimeoutMs,
-        });
-        if (status === "OK" || status === "ERROR") gateResult = status;
-      } catch (error) {
-        decision = waitedMs >= config.gateTimeoutMs
-          ? { action: "park" as const, reason: `no result: ${(error as Error).message}` }
-          : { action: "wait" as const, reason: `not passed yet: ${(error as Error).message}` };
-      }
-      if (decision.action === "wait") { await deps.clock.sleep(config.gatePollMs); continue; }
-      log("Gatekeeper", s.job.id, `gate: ${decision.action}, ${decision.reason}`);
-      let reason = decision.reason;
-      if (decision.action === "retry") {
-        const issues = await deps.sonar.prIssues(s.pr).catch(() => []);
-        if (issues.length) reason += `; SonarQube issues: ${issues.map((i) => `${i.rule} at ${i.file}:${i.line ?? "?"} ${i.message}`).join("; ")}`;
-      }
-      return { ...s, gate: decision.action === "merge" || decision.action === "done" ? "OK" : gateResult, decision: decision.action, reason };
-    }
+    const result = await waitForGate(gatekeeper(s.job.id), s.pr, s.sha, s.approvedSha);
+    return { ...s, gate: result.gate, decision: result.action, reason: result.reason };
   };
 
   const park = async (s: AttemptState, reason: string): Promise<AttemptState> => {
-    if (s.pr) {
-      await deps.github.addLabels(s.pr, ["needs-human"]).catch((e: Error) => log("Gatekeeper", s.job.id, `could not label PR #${s.pr}: ${e.message}`));
+    let { pr, prUrl } = s;
+    try {
+      if (!pr) {
+        // This attempt never got to publish, but an earlier one may have left its PR open.
+        const earlier = await deps.github.findPr(s.branch);
+        if (earlier?.state === "open") ({ number: pr, url: prUrl } = earlier);
+      }
+      if (pr) await deps.github.addLabels(pr, ["needs-human"]);
+    } catch (error) {
+      log("Gatekeeper", s.job.id, `could not label the PR: ${(error as Error).message}`);
     }
-    return { ...s, outcome: "parked", reason };
+    return { ...s, pr, prUrl, outcome: "parked", reason };
   };
 
   const settle = async (s: AttemptState): Promise<AttemptState> => {
@@ -243,15 +228,11 @@ export function createAttemptSteps(deps: AttemptDeps) {
     if (s.outcome === "rejected") return last ? park(s, s.reason) : s;
     if (s.outcome) return s.outcome === "parked" ? park(s, s.reason) : s;
     if (!s.pr || !s.sha) return park(s, "nothing to settle");
-    const pr = await deps.github.getPr(s.pr);
-    if (pr.merged || s.decision === "done") return { ...s, outcome: "merged" };
+    if (s.decision === "done") return { ...s, outcome: "merged" };
     if (s.decision === "merge") {
-      try {
-        await deps.github.merge(s.pr, s.sha, `night: ${s.job.rule} in ${s.job.file} (#${s.pr})`);
-      } catch (error) {
-        const again = await deps.github.getPr(s.pr);
-        if (!again.merged) return last ? park(s, `merge refused: ${(error as Error).message}`) : { ...s, outcome: "retry", reason: `merge refused: ${(error as Error).message}` };
-      }
+      const result = await mergeApproved(gatekeeper(s.job.id), s.pr, s.sha, `night: ${s.job.rule} in ${s.job.file} (#${s.pr})`);
+      // The code passed every check, so another Tirion attempt would not help: a person has to look.
+      if (!result.merged) return park(s, result.reason);
       log("Gatekeeper", s.job.id, `merged PR #${s.pr} at ${s.sha.slice(0, 12)}`);
       return { ...s, outcome: "merged" };
     }

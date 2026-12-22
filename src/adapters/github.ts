@@ -96,7 +96,8 @@ export function createGitHub(options: { apiUrl: string; token: string; owner: st
       return result;
     },
     async merge(number, sha, title) {
-      await client.request("PUT", `${base}/pulls/${number}/merge`, { sha, merge_method: "squash", commit_title: title });
+      const result = await client.request<{ merged: boolean }>("PUT", `${base}/pulls/${number}/merge`, { sha, merge_method: "squash", commit_title: title });
+      if (result?.merged !== true) throw new Error("GitHub did not confirm the merge");
     },
     async addLabels(number, labels) {
       await client.request("POST", `${base}/issues/${number}/labels`, { labels });

@@ -91,7 +91,21 @@ describe("attempt steps", () => {
   test("no result before the timeout parks", async () => {
     expect((await setup({ gate: "NONE" }).runAll()).outcome).toBe("parked");
   });
-  test("a refused merge is a retry", async () => {
-    expect((await setup({ mergeFails: true }).runAll()).outcome).toBe("retry");
+  test("a merge GitHub keeps refusing is parked and labelled", async () => {
+    const t = setup({ mergeFails: true });
+    expect(await t.runAll()).toMatchObject({ outcome: "parked", reason: expect.stringContaining("merge refused") });
+    expect(t.labels).toEqual([7]);
+  });
+  test("a last attempt refused before publish still labels the PR an earlier attempt opened", async () => {
+    const t = setup({ tests: 1 });
+    t.deps.github.findPr = async () => t.deps.github.getPr(7);
+    expect(await t.runAll(3)).toMatchObject({ outcome: "parked", pr: 7, prUrl: "u/7" });
+    expect(t.labels).toEqual([7]);
+  });
+  test("a job without a PR is parked even when GitHub is down", async () => {
+    const t = setup();
+    t.deps.github.findPr = async () => { throw new Error("outage"); };
+    expect(await t.runAll(1, "nonsense")).toMatchObject({ outcome: "parked", pr: null });
+    expect(t.logs.some((l) => l.includes("could not label the PR: outage"))).toBe(true);
   });
 });
