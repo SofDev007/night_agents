@@ -25,7 +25,7 @@ export function isoLocal(date: Date): string {
 
 /** Replaces every secret in `text` with `***`, and folds the text onto one line. */
 export function scrub(text: string, secrets: readonly string[]): string {
-  let out = text.replace(/\s*[\r\n]+\s*/g, " ").trim();
+  let out = text.split(/[\r\n]/).map((line) => line.trim()).filter(Boolean).join(" ");
   for (const secret of secrets) if (secret) out = out.split(secret).join("***");
   return out;
 }

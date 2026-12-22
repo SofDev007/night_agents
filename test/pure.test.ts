@@ -52,6 +52,8 @@ describe("log", () => {
   });
   test("scrub hides secrets and folds lines", () => {
     expect(scrub("a\nsecret b", ["secret"])).toBe("a *** b");
+    expect(scrub("  a  b \r\n \t\r secret \n", ["secret"])).toBe("a  b ***");
+    expect(scrub("a" + " ".repeat(20_000) + "b", [])).toHaveLength(20_002);
   });
   test("writes `time | role | job | message`", () => {
     const file = join(temp(), "sub", "log.txt");
