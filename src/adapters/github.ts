@@ -87,7 +87,10 @@ export function createGitHub(options: { apiUrl: string; token: string; owner: st
       const result: Record<string, Check | null> = {};
       for (const name of names) {
         const runs = (out?.check_runs ?? []).filter((r) => r.name === name && r.head_sha === sha);
-        const newest = runs.length ? runs.reduce((a, b) => ((b.id ?? 0) > (a.id ?? 0) ? b : a)) : null;
+        const newest = runs.reduce<typeof runs[number] | null>((latest, run) => {
+          if (!latest || (run.id ?? 0) > (latest.id ?? 0)) return run;
+          return latest;
+        }, null);
         result[name] = newest ? { sha: newest.head_sha, status: newest.status, conclusion: newest.conclusion } : null;
       }
       return result;
