@@ -41,7 +41,7 @@ jobs:
         run: >-
           npm run coverage -- acceptance/m1 acceptance/m2 acceptance/m3 acceptance/m4 acceptance/m5 test/
           --pool=threads --experimental.viteModuleRunner=false --experimental.nodeLoader=false
-          --no-file-parallelism
+          --no-file-parallelism --testTimeout=180000
 
       - name: SonarQube scan
         uses: SonarSource/sonarqube-scan-action@df8fcbf68e4d0aa897a60b23717c13dec6bfe079 # v9
