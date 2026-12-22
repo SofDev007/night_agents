@@ -3,7 +3,11 @@ import { dirname } from "node:path";
 import { runProcess, type RunProcess } from "./proc.ts";
 
 const IDENTITY = ["-c", "user.name=night-crew", "-c", "user.email=night-crew@users.noreply.github.com"];
-const SAFE = ["-c", "core.autocrlf=false", "-c", "core.longpaths=true"];
+// Override target-controlled helpers on every invocation, including credentialed remote operations.
+const SAFE = [
+  "-c", "core.hooksPath=/dev/null", "-c", "core.fsmonitor=false",
+  "-c", "core.autocrlf=false", "-c", "core.longpaths=true",
+];
 
 export interface Git {
   /** Clones the target once, or fetches it when the clone exists. Returns the SHA of `origin/main`. */
@@ -101,7 +105,7 @@ export function createGit(options: GitOptions = {}): Git {
       await git(dir, ["add", "-A"]);
       const status = await git(dir, ["status", "--porcelain"]);
       if (!status) return null;
-      await git(dir, [...IDENTITY, "commit", "-q", "--no-verify", "-m", message]);
+      await git(dir, [...IDENTITY, "commit", "-q", "-m", message]);
       return git(dir, ["rev-parse", "HEAD"]);
     },
     diff: (dir, from, to) => git(dir, ["diff", "--no-color", "--no-ext-diff", `${from}..${to}`]),
