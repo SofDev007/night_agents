@@ -60,13 +60,12 @@ export function createModels(config: Config, clock: Clock, log: Logger) {
   const routes = [...new Set([config.model, ...config.modelFallbacks])].map((name) => route(name, config));
   const now = () => clock.now().getTime();
   return (role: Role, job?: string): ModelProvider => {
-    const order = role === "Planner" ? [...routes].reverse() : routes;
     const report = (message: string) => log(role, job, message);
     return {
       id: "night-model", supports: ["text"],
       async generate(request) {
         for (;;) {
-          for (const model of order) {
+          for (const model of routes) {
             if (model.until > now()) continue;
             try {
               return await model.call(request, report);
@@ -80,7 +79,7 @@ export function createModels(config: Config, clock: Clock, log: Logger) {
           // Omega requires nonempty content. This is not an approved sentence,
           // so the report selects its own ledger-derived default.
           if (role === "Reporter") return { content: "Use ledger wording." };
-          const delay = Math.min(...order.map((model) => model.until)) - now();
+          const delay = Math.min(...routes.map((model) => model.until)) - now();
           report("waiting: usage limit (model)");
           if (delay > 0) await clock.sleep(Math.min(MAX_WAIT, delay));
         }

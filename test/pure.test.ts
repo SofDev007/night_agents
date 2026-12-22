@@ -90,6 +90,15 @@ describe("jobs", () => {
     expect(allowedFiles(jobFromIssue(issue))).toEqual(["src/clamp.js"]);
     expect(allowedFiles(jobFromUncoveredFile("src/shipping.js"))).toEqual(["test/shipping.test.js"]);
   });
+  test("Planner numbers the issue and 40 lines on either side, or the first 80 without a line", () => {
+    const source = Array.from({ length: 120 }, (_, i) => `line ${i + 1}`).join("\r\n");
+    const excerpt = (line: number | null) => plannerPrompt({ ...jobFromIssue(issue), line }, 1, null, source)
+      .split("\n").filter((s) => /^\d+: /.test(s));
+    expect(excerpt(60)).toEqual(Array.from({ length: 81 }, (_, i) => `${20 + i}: line ${20 + i}`));
+    expect(excerpt(null)).toEqual(Array.from({ length: 80 }, (_, i) => `${1 + i}: line ${1 + i}`));
+    expect(excerpt(1)).toHaveLength(41);
+    expect(excerpt(120)).toHaveLength(41);
+  });
   test("brief holds the contract lines and the last refusal", () => {
     const text = briefText(jobFromIssue(issue), 2, { safe: true, reason: "", goal: "g", acceptance: "a" }, "gate failed");
     for (const t of ["Job: issue-AX1", "File: src/clamp.js", "javascript:S1481", "Remove unused", "gate failed"]) expect(text).toContain(t);

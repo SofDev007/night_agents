@@ -127,6 +127,9 @@ export function createAttemptSteps(deps: AttemptDeps) {
 
   const claim = async (input: AttemptInput): Promise<AttemptState> => {
     const base = await deps.git.sync(config.targetRemote, deps.paths.repoDir);
+    const source = input.job.kind === "issue"
+      ? await deps.git.show(deps.paths.repoDir, base, input.job.file).catch(() => undefined)
+      : undefined;
     const briefDir = join(deps.paths.runDir, "briefs");
     mkdirSync(briefDir, { recursive: true });
     log("Crew", input.job.id, `attempt ${input.attempt} of ${MAX_ATTEMPTS} on ${input.job.file}, main is ${base.slice(0, 12)}`);
@@ -137,7 +140,7 @@ export function createAttemptSteps(deps: AttemptDeps) {
       branch: branchOf(input.job.id),
       worktree: join(deps.paths.worktreesDir, input.job.id),
       briefPath: join(briefDir, `${input.job.id}-attempt-${input.attempt}.md`),
-      plannerPrompt: plannerPrompt(input.job, input.attempt, input.lastRefusal),
+      plannerPrompt: plannerPrompt(input.job, input.attempt, input.lastRefusal, source),
       sha: null, sessionId: input.resumeSessionId, costUsd: 0, approvedSha: null, pr: null, prUrl: null, gate: "NONE", reason: "",
     };
   };

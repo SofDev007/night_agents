@@ -12,6 +12,7 @@ const SAFE = [
 export interface Git {
   /** Clones the target once, or fetches it when the clone exists. Returns the SHA of `origin/main`. */
   sync(remote: string, dir: string): Promise<string>;
+  show(dir: string, base: string, file: string): Promise<string>;
   /** A fresh worktree on `branch`, reset to `base`. Safe to call again. */
   worktree(repoDir: string, dir: string, branch: string, base: string): Promise<void>;
   /** Commits everything in the worktree. Returns the new SHA, or null when nothing changed. */
@@ -70,7 +71,8 @@ export function createGit(options: GitOptions = {}): Git {
     const env = remote && options.remoteEnv ? { ...baseEnv, ...options.remoteEnv() } : baseEnv;
     const result = await run("git", [...SAFE, ...args], { cwd, env });
     if (result.code !== 0) throw new GitError(args, result.stderr);
-    return result.stdout.trim();
+    // Source line numbers depend on preserving leading blank lines.
+    return args[0] === "show" ? result.stdout : result.stdout.trim();
   }
   return {
     async sync(remote, dir) {
@@ -86,6 +88,7 @@ export function createGit(options: GitOptions = {}): Git {
       }
       return git(dir, ["rev-parse", "origin/main"]);
     },
+    show: (dir, base, file) => git(dir, ["show", `${base}:${file}`]),
     async worktree(repoDir, dir, branch, base) {
       if (existsSync(dir)) {
         try {

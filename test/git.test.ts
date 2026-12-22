@@ -31,9 +31,11 @@ test("crew Git disables hooks and fsmonitor, including pre-push in a target clon
     git(work, "hook", "run", "pre-push");
     expect(existsSync(marker)).toBe(true);
     rmSync(marker);
-    writeFileSync(join(work, "change.txt"), "change\n");
+    writeFileSync(join(work, "change.txt"), "\n  change\n");
     const sha = await crew.commitAll(work, "change");
     expect(sha).toBeTruthy();
+    writeFileSync(join(work, "change.txt"), "uncommitted");
+    expect(await crew.show(clone, sha!, "change.txt")).toBe("\n  change\n");
     await crew.push(work, sha!, branch);
     expect(git(origin, "rev-parse", `refs/heads/${branch}`)).toBe(sha);
     expect(existsSync(marker)).toBe(false);

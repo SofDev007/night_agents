@@ -23,13 +23,13 @@ function setup(url: string) {
   return { ask, sleeps, logs };
 }
 
-test("Planner reverses priority; Inspector and Reporter share cooldowns, never the key in logs", async () => {
+test("Planner starts with primary; Inspector and Reporter share cooldowns, never the key in logs", async () => {
   const { calls, url } = await modelServer({ retry: 10 }, "plan", { retry: 5 }, "review", "wording");
   const { ask, sleeps, logs } = setup(url);
   expect(await ask("Planner")).toBe("plan");
   expect(await ask("Inspector")).toBe("review");
   expect(await ask("Reporter")).toBe("wording");
-  expect(calls.map((c) => c.model)).toEqual(["last", "backup", "primary", "backup", "backup"]);
+  expect(calls.map((c) => c.model)).toEqual(["primary", "backup", "backup", "last", "last"]);
   for (const { body, auth } of calls) {
     expect(auth).toBe("Bearer fake-key");
     expect(body.length).toBeLessThan(20_000);
@@ -39,7 +39,7 @@ test("Planner reverses priority; Inspector and Reporter share cooldowns, never t
   expect(sleeps).toEqual([]);
   expect(logs).toHaveLength(5);
   expect(logs.join(" ")).not.toContain("fake-key");
-  expect(logs[0]).toContain("model=last status=429");
+  expect(logs[0]).toContain("model=primary status=429");
   expect(logs[1]).toContain("tokens=13");
   expect(logs[1]).toContain("remaining requests=12");
 });

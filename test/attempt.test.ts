@@ -28,7 +28,7 @@ function setup(over: { tirion?: Partial<TirionResult>[]; changed?: string[]; tes
     config, log: (role, j, msg) => logs.push(`${role} ${j} ${msg}`),
     clock: { now: () => new Date(time), sleep: async (ms) => { time += ms; } },
     git: {
-      sync: async () => "b".repeat(40), worktree: async () => {}, commitAll: async () => SHA, diff: async () => "+x",
+      sync: async () => "b".repeat(40), show: async () => "", worktree: async () => {}, commitAll: async () => SHA, diff: async () => "+x",
       changedFiles: async () => over.changed ?? ["src/a.js"], push: async () => {}, revParse: async () => null, ownSha: async () => "x",
     },
     github: {
@@ -60,6 +60,7 @@ test("waits inside each step, reuses the plan on retry and never sends a partial
   const server = await modelServer({ retry: 2 }, SAFE, { retry: 3 }, '{"approve":true}', 503);
   const { deps } = setup();
   const config = { ...deps.config, stateDir: deps.paths.runDir, modelBaseUrl: server.url };
+  deps.git.show = async () => `const n = parseInt(input); ${'"'.repeat(30_000)}`;
   let fixes = 0;
   deps.git.diff = async () => ++fixes === 1 ? `+${'"'.repeat(11_000)}` : "+complete diff";
   const crew = await openCrew(config, { ...deps, models: createModels });
@@ -70,6 +71,9 @@ test("waits inside each step, reuses the plan on retry and never sends a partial
     expect(fixes).toBe(2);
     expect(server.calls).toHaveLength(4);
     expect(server.calls.slice(0, 2).every((c) => c.body.includes("You are the Planner"))).toBe(true);
+    expect(server.calls[0].body).toContain("1: const n = parseInt(input);");
+    expect(server.calls[0].body).toContain("Number.parseInt and Number.parseFloat");
+    expect(server.calls[0].body.length).toBeLessThan(20_000);
     expect(server.calls.slice(2).every((c) => c.body.includes("+complete diff"))).toBe(true);
     const log = readFileSync(join(crew.paths.runDir, "night-shift.log"), "utf8");
     expect(log.split("waiting: usage limit (model)")).toHaveLength(3);
@@ -103,7 +107,20 @@ describe("attempt steps", () => {
     expect(readLedger(t.deps.paths.ledgerFile)).toHaveLength(1);
     expect(t.logs.some((l) => l.includes("already recorded"))).toBe(false);
   });
+  test("claim reads issue source from base, tolerates missing files and skips test jobs", async () => {
+    const { deps } = setup();
+    const { claim } = createAttemptSteps(deps);
+    const calls: string[][] = [];
+    deps.git.show = async (...args) => { calls.push(args); throw new Error("missing"); };
+    const input = { job, attempt: 1, lastRefusal: null, resumeSessionId: null, buildOn: SHA };
+    const state = await claim(input);
+    expect(state.plannerPrompt).toContain("Job: issue-A");
+    expect(state.plannerPrompt).not.toContain("Source");
+    await claim({ ...input, job: { ...job, kind: "test" } });
+    expect(calls).toEqual([[deps.paths.repoDir, "b".repeat(40), job.file]]);
+  });
   test("an unsafe plan parks the job", async () => {
+    expect(await setup().runAll(1, '{"safe":false,"reason":"needs a second file"}')).toMatchObject({ outcome: "parked", reason: expect.stringContaining("needs a second file") });
     const t = setup();
     expect((await t.runAll(1, "nonsense")).outcome).toBe("parked");
   });
