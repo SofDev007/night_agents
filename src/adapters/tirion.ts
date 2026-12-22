@@ -1,9 +1,10 @@
 // Narrow subpath: the package root takes seconds to load, and every crew start (and restart after a crash) pays it.
 import { CommandSubagentRunner } from "@future-agi/omega-core/subagents";
 
-/** LocalSandbox lives only in the package root, so it is loaded the first time Tirion runs, not at start-up. */
-async function localSandbox(root: string) {
-  const { LocalSandbox } = await import("@future-agi/omega-core");
+/** Load the sandbox beside Omega's entry point without evaluating the package root. */
+export async function localSandbox(root: string) {
+  const url = new URL("./sandbox.js", import.meta.resolve("@future-agi/omega-core")).href;
+  const { LocalSandbox }: Pick<typeof import("@future-agi/omega-core"), "LocalSandbox"> = await import(url);
   return new LocalSandbox({ mode: "local", root, inheritEnv: false });
 }
 
