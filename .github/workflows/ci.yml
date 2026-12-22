@@ -35,11 +35,11 @@ jobs:
       - run: npm run typecheck
 
       # Coverage for the finished milestones only: the acceptance tests of milestones not built yet fail by design.
-      # Add acceptance/m5 next; remove the path filters once all six milestones pass.
+      # Remove the path filters once M6 passes.
       # Native imports and threads let c8 collect unit-test coverage on Windows too.
-      - name: Tests with coverage (M1–M4 and unit tests)
+      - name: Tests with coverage (M1–M5 and unit tests)
         run: >-
-          npm run coverage -- acceptance/m1 acceptance/m2 acceptance/m3 acceptance/m4 test/
+          npm run coverage -- acceptance/m1 acceptance/m2 acceptance/m3 acceptance/m4 acceptance/m5 test/
           --pool=threads --experimental.viteModuleRunner=false --experimental.nodeLoader=false
           --no-file-parallelism
 

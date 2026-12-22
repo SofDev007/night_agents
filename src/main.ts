@@ -2,6 +2,7 @@
 import { resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { loadConfig } from "./config.ts";
+import { runNight } from "./night.ts";
 import { defaultAdapters, openCrew, type Adapters } from "./crew.ts";
 
 export const USAGE = "usage: node src/main.ts night | once <job>";
@@ -13,18 +14,11 @@ export async function main(argv: readonly string[], env: NodeJS.ProcessEnv, make
   const config = loadConfig(env);
   const crew = await openCrew(config, makeAdapters(config, env));
   try {
-    // A stopped crew's unfinished attempt goes first, whichever command restarted it.
-    await crew.resume();
     if (command === "night") {
-      for (;;) {
-        const [next] = crew.unfinished(await crew.scan());
-        if (!next) break;
-        crew.log("Scout", next.id, `next job: ${next.rule} in ${next.file}`);
-        await crew.runJob(next);
-      }
-      crew.log("Crew", undefined, "no work left: the night is done");
+      await runNight(crew, crew.adapters.clock, crew.paths.runDir, config.minHours);
       return 0;
     }
+    await crew.resume();
     const job = await crew.findJob(jobId!);
     if (!job) {
       crew.log("Scout", jobId, "no open SonarQube issue or uncovered file has this job id");

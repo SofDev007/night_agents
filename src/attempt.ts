@@ -1,7 +1,8 @@
 // One attempt at one job, as an Omega workflow of eight checkpointed steps. See SPEC.md, "One attempt at one job".
 import { agent, agentStep, defineWorkflow, tool, toolStep } from "@future-agi/omega-core/framework";
 import type { ModelProvider } from "@future-agi/omega-core";
-import { mkdirSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { writeAtomic } from "./state.ts";
 import { join } from "node:path";
 import type { Config } from "./config.ts";
 import { inspectDiff } from "./inspector/rules.ts";
@@ -90,15 +91,33 @@ const STATE_SCHEMA = { type: "object", properties: { state: { type: "object" }, 
 
 const MAX_DIFF_CHARS = 20_000;
 
-async function withWaits(deps: AttemptDeps, job: string, run: () => Promise<TirionResult>): Promise<TirionResult> {
-  let wait = deps.config.waitMs;
+// Omega checkpoints between steps. Keep the retry deadline within `fix` as well, so a
+// restart cannot reset the backoff or spend a second attempt on a provider outage.
+async function withWaits(deps: AttemptDeps, state: AttemptState, run: () => Promise<TirionResult>): Promise<TirionResult> {
+  const file = `${state.briefPath}.wait.json`;
+  const cap = 30 * 60_000;
+  let delay = Math.min(deps.config.waitMs, cap);
+  let cost = 0;
+  if (existsSync(file)) {
+    const saved = JSON.parse(readFileSync(file, "utf8"));
+    delay = saved.nextDelay;
+    cost = saved.cost;
+    const remaining = saved.until - deps.clock.now().getTime();
+    if (remaining > 0) await deps.clock.sleep(remaining);
+  }
   for (;;) {
     const result = await run();
-    if (result.status !== "usage-limit" && result.status !== "provider-lost") return result;
-    const why = result.status === "usage-limit" ? "usage limit" : "provider connection lost";
-    deps.log("Fixer", job, `waiting: ${why}, trying again in ${Math.round(wait / 1000)}s`);
-    await deps.clock.sleep(wait);
-    wait = Math.min(wait * 2, 30 * 60_000);
+    cost += result.costUsd;
+    if (result.status !== "usage-limit" && result.status !== "provider-lost") {
+      rmSync(file, { force: true });
+      return { ...result, costUsd: cost };
+    }
+    const nextDelay = Math.min(delay * 2, cap);
+    writeAtomic(file, JSON.stringify({ until: deps.clock.now().getTime() + delay, nextDelay, cost }));
+    const why = result.status === "usage-limit" ? "limit reached" : "provider connection lost (exit 75)";
+    deps.log("Fixer", state.job.id, `waiting: usage limit or provider outage: ${why}; retry in ${delay / 1000}s`);
+    await deps.clock.sleep(delay);
+    delay = nextDelay;
   }
 }
 
@@ -147,7 +166,7 @@ export function createAttemptSteps(deps: AttemptDeps) {
     }
 
     log("Fixer", s.job.id, s.resumeSessionId ? `Tirion resumes session ${s.resumeSessionId}` : "Tirion starts");
-    const result = await withWaits(deps, s.job.id, () =>
+    const result = await withWaits(deps, s, () =>
       deps.tirion.run({ briefPath: s.briefPath, cwd: s.worktree, resumeSessionId: s.resumeSessionId, timeoutSec: 1200 }));
     if (result.status === "timed-out") await deps.leftovers.stop(s.briefPath);
     const after: AttemptState = { ...state, sessionId: result.sessionId ?? s.sessionId, costUsd: s.costUsd + result.costUsd };

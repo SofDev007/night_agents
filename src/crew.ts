@@ -1,7 +1,9 @@
 // Wires the adapters together and runs jobs. Every outside call goes through an adapter in `Adapters`.
 import { chatCompletionsModel, createOmega, runAgent } from "@future-agi/omega-core/framework";
 import type { AgentWorkflowCheckpoint, AgentWorkflowStreamEvent, ModelProvider } from "@future-agi/omega-core";
-import { closeSync, existsSync, mkdirSync, openSync, readFileSync, renameSync, rmSync, writeFileSync, writeSync } from "node:fs";
+import { closeSync, existsSync, mkdirSync, openSync, readFileSync, rmSync, writeSync } from "node:fs";
+import { writeAtomic } from "./state.ts";
+export { writeAtomic } from "./state.ts";
 import { join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { secretsOf, type Config } from "./config.ts";
@@ -92,21 +94,6 @@ export function takeLock(stateDir: string, pid = process.pid): Lock {
     }
   }
   throw new Error("could not take the lock on the state folder");
-}
-
-const sleepSync = (ms: number) => Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, ms);
-
-/** Writes a temp file, then renames it into place. Retries a rename a virus scanner holds up. */
-export function writeAtomic(file: string, text: string): void {
-  const temp = `${file}.${process.pid}.tmp`;
-  writeFileSync(temp, text);
-  for (let tries = 0; ; tries++) {
-    try { renameSync(temp, file); return; } catch (error) {
-      const code = (error as NodeJS.ErrnoException).code;
-      if (tries >= 10 || !["EPERM", "EACCES", "EBUSY"].includes(code ?? "")) throw error;
-      sleepSync(50 * (tries + 1));
-    }
-  }
 }
 
 /** The run folder: the unfinished one named in `current-run`, else a new one. */

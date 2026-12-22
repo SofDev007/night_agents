@@ -75,6 +75,24 @@ describe("attempt steps", () => {
     expect((await t.runAll()).outcome).toBe("merged");
     expect(t.logs.some((l) => l.includes("waiting: usage limit"))).toBe(true);
   });
+  test("provider waits survive restart, double up to 30 minutes and use one attempt", async () => {
+    const t = setup({ tirion: [{ status: "usage-limit" }, { status: "provider-lost" }, { status: "usage-limit" }, {}] });
+    const minute = 60_000;
+    t.deps.config.waitMs = 20 * minute;
+    let now = 0;
+    t.deps.clock.now = () => new Date(now);
+    t.deps.clock.sleep = async () => { throw new Error("stopped"); };
+    await expect(t.runAll()).rejects.toThrow("stopped");
+    expect(readLedger(t.deps.paths.ledgerFile)).toEqual([]);
+    now += 5 * minute;
+    const waits: number[] = [];
+    t.deps.clock.sleep = async (ms) => { waits.push(ms / minute); now += ms; };
+    const state = await t.runAll();
+    expect(waits).toEqual([15, 30, 30]);
+    expect(state).toMatchObject({ attempt: 1, outcome: "merged", costUsd: 0.2 });
+    expect(existsSync(`${state.briefPath}.wait.json`)).toBe(false);
+    expect(t.logs.some((line) => line.includes("provider connection lost"))).toBe(true);
+  });
   test("Inspector refusals", async () => {
     expect((await setup({ changed: ["src/b.js"] }).runAll()).reason).toContain("outside-brief");
     expect((await setup({ tests: 1 }).runAll()).reason).toContain("tests-failed");
