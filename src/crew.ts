@@ -1,5 +1,6 @@
 // Wires the adapters together and runs jobs. Every outside call goes through an adapter in `Adapters`.
-import { chatCompletionsModel, createOmega, runAgent, type AgentWorkflowCheckpoint, type AgentWorkflowStreamEvent, type ModelProvider } from "@future-agi/omega-core";
+import { chatCompletionsModel, createOmega, runAgent } from "@future-agi/omega-core/framework";
+import type { AgentWorkflowCheckpoint, AgentWorkflowStreamEvent, ModelProvider } from "@future-agi/omega-core";
 import { closeSync, existsSync, mkdirSync, openSync, readFileSync, renameSync, rmSync, writeFileSync, writeSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";

@@ -1,5 +1,6 @@
 // One attempt at one job, as an Omega workflow of eight checkpointed steps. See SPEC.md, "One attempt at one job".
-import { agent, agentStep, defineWorkflow, tool, toolStep, type ModelProvider } from "@future-agi/omega-core";
+import { agent, agentStep, defineWorkflow, tool, toolStep } from "@future-agi/omega-core/framework";
+import type { ModelProvider } from "@future-agi/omega-core";
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import type { Config } from "./config.ts";

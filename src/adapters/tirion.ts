@@ -1,4 +1,11 @@
-import { CommandSubagentRunner, LocalSandbox } from "@future-agi/omega-core";
+// Narrow subpath: the package root takes seconds to load, and every crew start (and restart after a crash) pays it.
+import { CommandSubagentRunner } from "@future-agi/omega-core/subagents";
+
+/** LocalSandbox lives only in the package root, so it is loaded the first time Tirion runs, not at start-up. */
+async function localSandbox(root: string) {
+  const { LocalSandbox } = await import("@future-agi/omega-core");
+  return new LocalSandbox({ mode: "local", root, inheritEnv: false });
+}
 
 /** Variables Tirion needs to find its login on Windows. None holds a key. */
 export const TIRION_ENV_NAMES = ["USERPROFILE", "APPDATA", "LOCALAPPDATA", "PROGRAMDATA", "ComSpec", "PATHEXT"] as const;
@@ -94,7 +101,7 @@ export function createTirion(options: { bin: string; env?: Readonly<Record<strin
   return {
     async run(request) {
       const { command, args } = tirionCommand(options.bin, tirionArgs(request));
-      const sandbox = new LocalSandbox({ mode: "local", root: request.cwd, inheritEnv: false });
+      const sandbox = await localSandbox(request.cwd);
       const timeoutMs = (request.timeoutSec + 60) * 1000;
       try {
         const result = await runner.run({
