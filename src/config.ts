@@ -55,6 +55,12 @@ function text(env: Env, name: string, fallback: string): string {
   return value === undefined ? fallback : value;
 }
 
+function baseUrl(value: string): string {
+  let end = value.length;
+  while (end > 0 && value[end - 1] === "/") end--;
+  return value.slice(0, end);
+}
+
 function number(env: Env, name: string, fallback: number): number {
   const raw = env[name];
   if (raw === undefined || raw.trim() === "") return fallback;
@@ -76,14 +82,14 @@ export function loadConfig(env: Env): Config {
     owner,
     repo,
     githubToken: env.GITHUB_TOKEN!,
-    githubApiUrl: text(env, "GITHUB_API_URL", "https://api.github.com").replace(/\/+$/, ""),
+    githubApiUrl: baseUrl(text(env, "GITHUB_API_URL", "https://api.github.com")),
     sonarToken: env.SONAR_TOKEN!,
     sonarProjectKey: env.SONAR_PROJECT_KEY!.trim(),
-    sonarApiUrl: text(env, "SONAR_API_URL", "https://sonarcloud.io").replace(/\/+$/, ""),
+    sonarApiUrl: baseUrl(text(env, "SONAR_API_URL", "https://sonarcloud.io")),
     sonarCheckName: env.SONAR_CHECK_NAME!,
     ciCheckName: env.CI_CHECK_NAME!,
     tirionBin: text(env, "TIRION_BIN", "tirion") || "tirion",
-    modelBaseUrl: env.OMEGA_MODEL_BASE_URL!.trim().replace(/\/+$/, ""),
+    modelBaseUrl: baseUrl(env.OMEGA_MODEL_BASE_URL!.trim()),
     model: env.OMEGA_MODEL!.trim(),
     modelApiKey: text(env, "OMEGA_MODEL_API_KEY", ""),
     discordWebhookUrl: text(env, "DISCORD_WEBHOOK_URL", ""),

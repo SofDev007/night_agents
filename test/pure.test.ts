@@ -26,6 +26,11 @@ describe("config", () => {
       modelBaseUrl: "http://m/v1", stateDir: "runs", installCommand: "npm ci", testCommand: "npm test", gatePollMs: 15000, gateTimeoutMs: 1200000, waitMs: 60000 });
     expect(secretsOf(c)).toEqual(["gh-secret", "sonar-secret"]);
   });
+  test("strips only trailing slashes from service URLs", () => {
+    const prefix = "https://example.org/" + "/".repeat(20_000) + "api";
+    const c = loadConfig({ ...ENV, GITHUB_API_URL: prefix, SONAR_API_URL: prefix + "///", OMEGA_MODEL_BASE_URL: ` ${prefix}/ ` });
+    expect([c.githubApiUrl, c.sonarApiUrl, c.modelBaseUrl]).toEqual([prefix, prefix, prefix]);
+  });
   test("an empty command means skip", () => {
     expect(loadConfig({ ...ENV, NIGHT_INSTALL_COMMAND: "" }).installCommand).toBe("");
   });
