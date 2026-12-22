@@ -1,0 +1,33 @@
+{
+  "name": "night-crew",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "night": "node src/main.ts night",
+    "once": "node src/main.ts once",
+    "m1": "vitest run acceptance/m1",
+    "m2": "vitest run acceptance/m2",
+    "plug-test": "vitest run acceptance/m2 --reporter=verbose",
+    "m3": "vitest run acceptance/m3",
+    "m4": "vitest run acceptance/m4",
+    "m5": "vitest run acceptance/m5",
+    "m6": "vitest run acceptance/m6",
+    "test": "vitest run",
+    "coverage": "c8 --all --src src --include \"src/**\" --reporter=text-summary --reporter=lcov vitest run",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "@future-agi/omega-core": "^1.9.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "c8": "^10.1.3",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}

@@ -1,0 +1,6 @@
+node_modules/
+coverage/
+.env
+runs/**/repo/
+runs/**/worktrees/
+runs/crew.lock
