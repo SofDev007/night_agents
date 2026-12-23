@@ -1,0 +1,1067 @@
+2026-12-23T16:39:35+05:30 | Crew | - | night crew 9390a8e89b7f on SofDev007/prompts; Planner, Inspector and Reporter use openai/gpt-oss-120b; Fixer is Tirion
+2026-12-23T16:39:36+05:30 | Scout | - | found 0 open issues and 24 low-coverage files
+2026-12-23T16:39:36+05:30 | Scout | test-index-js | next job: coverage in index.js
+2026-12-23T16:39:36+05:30 | Crew | test-index-js | step claim start
+2026-12-23T16:39:38+05:30 | Crew | test-index-js | attempt 1 of 3 on index.js, main is 8b17e30397d7
+2026-12-23T16:39:38+05:30 | Crew | test-index-js | step claim done
+2026-12-23T16:39:38+05:30 | Planner | test-index-js | step brief start
+2026-12-23T16:39:39+05:30 | Planner | test-index-js | model=openai/gpt-oss-120b status=200 tokens=448 input=348 output=78 remaining requests=98
+2026-12-23T16:39:39+05:30 | Planner | test-index-js | step brief done
+2026-12-23T16:39:39+05:30 | Fixer | test-index-js | step fix start
+2026-12-23T16:39:39+05:30 | Planner | test-index-js | brief: Create new test cases for index.js that exercise uncovered branches and increase overall test coverage.
+2026-12-23T16:39:49+05:30 | Fixer | test-index-js | Tirion starts
+2026-12-23T16:44:19+05:30 | Fixer | test-index-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T16:44:19+05:30 | Fixer | test-index-js | committed 21f7367b9ab9
+2026-12-23T16:44:19+05:30 | Fixer | test-index-js | step fix done
+2026-12-23T16:44:19+05:30 | Inspector | test-index-js | step inspect start
+2026-12-23T16:44:19+05:30 | Inspector | test-index-js | step inspect done
+2026-12-23T16:44:19+05:30 | Gatekeeper | test-index-js | step publish start
+2026-12-23T16:44:19+05:30 | Gatekeeper | test-index-js | step publish done
+2026-12-23T16:44:19+05:30 | Gatekeeper | test-index-js | step gate start
+2026-12-23T16:44:19+05:30 | Gatekeeper | test-index-js | step gate done
+2026-12-23T16:44:19+05:30 | Gatekeeper | test-index-js | step settle start
+2026-12-23T16:44:19+05:30 | Gatekeeper | test-index-js | step settle done
+2026-12-23T16:44:19+05:30 | Crew | test-index-js | step record start
+2026-12-23T16:44:19+05:30 | Crew | test-index-js | outcome rejected: too-large: * (157 changed lines exceeds 150)
+2026-12-23T16:44:19+05:30 | Crew | test-index-js | step record done
+2026-12-23T16:44:19+05:30 | Crew | test-index-js | attempt 1 ended: rejected
+2026-12-23T16:44:19+05:30 | Crew | test-index-js | step claim start
+2026-12-23T16:44:24+05:30 | Crew | test-index-js | attempt 2 of 3 on index.js, main is 8b17e30397d7
+2026-12-23T16:44:24+05:30 | Crew | test-index-js | step claim done
+2026-12-23T16:44:24+05:30 | Planner | test-index-js | step brief start
+2026-12-23T16:44:24+05:30 | Planner | test-index-js | step brief done
+2026-12-23T16:44:24+05:30 | Fixer | test-index-js | step fix start
+2026-12-23T16:44:24+05:30 | Planner | test-index-js | brief: Create new test cases for index.js that exercise uncovered branches and increase overall test coverage.
+2026-12-23T16:44:35+05:30 | Crew | - | heartbeat
+2026-12-23T16:44:35+05:30 | Fixer | test-index-js | Tirion resumes session sess_73cb14632298cbca
+2026-12-23T16:46:25+05:30 | Fixer | test-index-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T16:46:25+05:30 | Fixer | test-index-js | committed 3741e12d671d
+2026-12-23T16:46:25+05:30 | Fixer | test-index-js | step fix done
+2026-12-23T16:46:25+05:30 | Inspector | test-index-js | step inspect start
+2026-12-23T16:46:26+05:30 | Inspector | test-index-js | step inspect done
+2026-12-23T16:46:26+05:30 | Gatekeeper | test-index-js | step publish start
+2026-12-23T16:46:26+05:30 | Gatekeeper | test-index-js | step publish done
+2026-12-23T16:46:26+05:30 | Gatekeeper | test-index-js | step gate start
+2026-12-23T16:46:26+05:30 | Gatekeeper | test-index-js | step gate done
+2026-12-23T16:46:26+05:30 | Gatekeeper | test-index-js | step settle start
+2026-12-23T16:46:26+05:30 | Gatekeeper | test-index-js | step settle done
+2026-12-23T16:46:26+05:30 | Crew | test-index-js | step record start
+2026-12-23T16:46:26+05:30 | Crew | test-index-js | outcome rejected: weak-tests: no suitable mutation
+2026-12-23T16:46:26+05:30 | Crew | test-index-js | step record done
+2026-12-23T16:46:26+05:30 | Crew | test-index-js | attempt 2 ended: rejected
+2026-12-23T16:46:26+05:30 | Crew | test-index-js | step claim start
+2026-12-23T16:46:31+05:30 | Crew | test-index-js | attempt 3 of 3 on index.js, main is 8b17e30397d7
+2026-12-23T16:46:31+05:30 | Crew | test-index-js | step claim done
+2026-12-23T16:46:31+05:30 | Planner | test-index-js | step brief start
+2026-12-23T16:46:31+05:30 | Planner | test-index-js | step brief done
+2026-12-23T16:46:31+05:30 | Fixer | test-index-js | step fix start
+2026-12-23T16:46:31+05:30 | Planner | test-index-js | brief: Create new test cases for index.js that exercise uncovered branches and increase overall test coverage.
+2026-12-23T16:47:05+05:30 | Fixer | test-index-js | Tirion resumes session sess_73cb14632298cbca
+2026-12-23T16:48:30+05:30 | Fixer | test-index-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T16:48:31+05:30 | Fixer | test-index-js | committed d269be8f7a61
+2026-12-23T16:48:31+05:30 | Fixer | test-index-js | step fix done
+2026-12-23T16:48:31+05:30 | Inspector | test-index-js | step inspect start
+2026-12-23T16:48:33+05:30 | Inspector | test-index-js | step inspect done
+2026-12-23T16:48:33+05:30 | Gatekeeper | test-index-js | step publish start
+2026-12-23T16:48:33+05:30 | Gatekeeper | test-index-js | step publish done
+2026-12-23T16:48:33+05:30 | Gatekeeper | test-index-js | step gate start
+2026-12-23T16:48:33+05:30 | Gatekeeper | test-index-js | step gate done
+2026-12-23T16:48:33+05:30 | Gatekeeper | test-index-js | step settle start
+2026-12-23T16:48:38+05:30 | Gatekeeper | test-index-js | step settle done
+2026-12-23T16:48:38+05:30 | Crew | test-index-js | step record start
+2026-12-23T16:48:38+05:30 | Crew | test-index-js | outcome parked: weak-tests: no suitable mutation
+2026-12-23T16:48:38+05:30 | Crew | test-index-js | step record done
+2026-12-23T16:48:38+05:30 | Crew | test-index-js | attempt 3 ended: parked
+2026-12-23T16:48:48+05:30 | Scout | - | found 0 open issues and 24 low-coverage files
+2026-12-23T16:48:48+05:30 | Scout | test-lib-index-js | next job: coverage in lib/index.js
+2026-12-23T16:48:48+05:30 | Crew | test-lib-index-js | step claim start
+2026-12-23T16:48:54+05:30 | Crew | test-lib-index-js | attempt 1 of 3 on lib/index.js, main is 8b17e30397d7
+2026-12-23T16:48:54+05:30 | Crew | test-lib-index-js | step claim done
+2026-12-23T16:48:54+05:30 | Planner | test-lib-index-js | step brief start
+2026-12-23T16:49:06+05:30 | Planner | test-lib-index-js | model=openai/gpt-oss-120b status=200 tokens=469 input=351 output=77 remaining requests=97
+2026-12-23T16:49:06+05:30 | Planner | test-lib-index-js | step brief done
+2026-12-23T16:49:06+05:30 | Fixer | test-lib-index-js | step fix start
+2026-12-23T16:49:06+05:30 | Planner | test-lib-index-js | brief: Create additional test cases that execute the uncovered branches of lib/index.js to raise its test coverage.
+2026-12-23T16:49:24+05:30 | Fixer | test-lib-index-js | Tirion starts
+2026-12-23T16:49:35+05:30 | Crew | - | heartbeat
+2026-12-23T16:52:35+05:30 | Fixer | test-lib-index-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T16:52:37+05:30 | Fixer | test-lib-index-js | committed cecca33cf39d
+2026-12-23T16:52:37+05:30 | Fixer | test-lib-index-js | step fix done
+2026-12-23T16:52:37+05:30 | Inspector | test-lib-index-js | step inspect start
+2026-12-23T16:52:37+05:30 | Inspector | test-lib-index-js | step inspect done
+2026-12-23T16:52:37+05:30 | Gatekeeper | test-lib-index-js | step publish start
+2026-12-23T16:52:37+05:30 | Gatekeeper | test-lib-index-js | step publish done
+2026-12-23T16:52:37+05:30 | Gatekeeper | test-lib-index-js | step gate start
+2026-12-23T16:52:37+05:30 | Gatekeeper | test-lib-index-js | step gate done
+2026-12-23T16:52:37+05:30 | Gatekeeper | test-lib-index-js | step settle start
+2026-12-23T16:52:37+05:30 | Gatekeeper | test-lib-index-js | step settle done
+2026-12-23T16:52:37+05:30 | Crew | test-lib-index-js | step record start
+2026-12-23T16:52:37+05:30 | Crew | test-lib-index-js | outcome rejected: too-large: * (241 changed lines exceeds 150)
+2026-12-23T16:52:37+05:30 | Crew | test-lib-index-js | step record done
+2026-12-23T16:52:37+05:30 | Crew | test-lib-index-js | attempt 1 ended: rejected
+2026-12-23T16:52:37+05:30 | Crew | test-lib-index-js | step claim start
+2026-12-23T16:52:40+05:30 | Crew | test-lib-index-js | attempt 2 of 3 on lib/index.js, main is 8b17e30397d7
+2026-12-23T16:52:40+05:30 | Crew | test-lib-index-js | step claim done
+2026-12-23T16:52:40+05:30 | Planner | test-lib-index-js | step brief start
+2026-12-23T16:52:40+05:30 | Planner | test-lib-index-js | step brief done
+2026-12-23T16:52:40+05:30 | Fixer | test-lib-index-js | step fix start
+2026-12-23T16:52:40+05:30 | Planner | test-lib-index-js | brief: Create additional test cases that execute the uncovered branches of lib/index.js to raise its test coverage.
+2026-12-23T16:52:49+05:30 | Fixer | test-lib-index-js | Tirion resumes session sess_6efa4ae35f5fdd5d
+2026-12-23T16:53:51+05:30 | Fixer | test-lib-index-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T16:53:51+05:30 | Fixer | test-lib-index-js | committed 9ff1c1e0e204
+2026-12-23T16:53:51+05:30 | Fixer | test-lib-index-js | step fix done
+2026-12-23T16:53:51+05:30 | Inspector | test-lib-index-js | step inspect start
+2026-12-23T16:53:59+05:30 | Inspector | test-lib-index-js | model=openai/gpt-oss-120b status=200 tokens=2134 input=2077 output=40 remaining requests=96
+2026-12-23T16:53:59+05:30 | Inspector | test-lib-index-js | approved 9ff1c1e0e204: The added test file only introduces new tests to increase coverage without altering existing code behavior, satisfying the brief.
+2026-12-23T16:53:59+05:30 | Inspector | test-lib-index-js | step inspect done
+2026-12-23T16:53:59+05:30 | Gatekeeper | test-lib-index-js | step publish start
+2026-12-23T16:54:03+05:30 | Gatekeeper | test-lib-index-js | opened PR #25
+2026-12-23T16:54:03+05:30 | Gatekeeper | test-lib-index-js | step publish done
+2026-12-23T16:54:03+05:30 | Gatekeeper | test-lib-index-js | step gate start
+2026-12-23T16:54:04+05:30 | Gatekeeper | test-lib-index-js | gate: waiting for SonarQube check, CI check
+2026-12-23T16:54:35+05:30 | Crew | - | heartbeat
+2026-12-23T16:54:54+05:30 | Gatekeeper | test-lib-index-js | gate: merge, SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T16:54:54+05:30 | Gatekeeper | test-lib-index-js | step gate done
+2026-12-23T16:54:54+05:30 | Gatekeeper | test-lib-index-js | step settle start
+2026-12-23T16:54:57+05:30 | Gatekeeper | test-lib-index-js | merged PR #25 at 9ff1c1e0e204
+2026-12-23T16:54:57+05:30 | Gatekeeper | test-lib-index-js | step settle done
+2026-12-23T16:54:57+05:30 | Crew | test-lib-index-js | step record start
+2026-12-23T16:54:57+05:30 | Crew | test-lib-index-js | outcome merged: SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T16:54:57+05:30 | Crew | test-lib-index-js | step record done
+2026-12-23T16:54:57+05:30 | Crew | test-lib-index-js | attempt 2 ended: merged
+2026-12-23T16:54:58+05:30 | Scout | - | found 0 open issues and 24 low-coverage files
+2026-12-23T16:54:58+05:30 | Scout | test-lib-elements-text-js | next job: coverage in lib/elements/text.js
+2026-12-23T16:54:58+05:30 | Crew | test-lib-elements-text-js | step claim start
+2026-12-23T16:54:59+05:30 | Crew | test-lib-elements-text-js | attempt 1 of 3 on lib/elements/text.js, main is e81cd21101ce
+2026-12-23T16:54:59+05:30 | Crew | test-lib-elements-text-js | step claim done
+2026-12-23T16:54:59+05:30 | Planner | test-lib-elements-text-js | step brief start
+2026-12-23T16:55:00+05:30 | Planner | test-lib-elements-text-js | model=openai/gpt-oss-120b status=200 tokens=503 input=356 output=97 remaining requests=95
+2026-12-23T16:55:00+05:30 | Planner | test-lib-elements-text-js | step brief done
+2026-12-23T16:55:00+05:30 | Fixer | test-lib-elements-text-js | step fix start
+2026-12-23T16:55:00+05:30 | Planner | test-lib-elements-text-js | brief: Create a test suite that exercises all branches and edge cases of lib/elements/text.js to raise its coverage.
+2026-12-23T16:55:04+05:30 | Fixer | test-lib-elements-text-js | Tirion starts
+2026-12-23T16:57:36+05:30 | Fixer | test-lib-elements-text-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T16:57:37+05:30 | Fixer | test-lib-elements-text-js | committed 52c7fec2abf6
+2026-12-23T16:57:37+05:30 | Fixer | test-lib-elements-text-js | step fix done
+2026-12-23T16:57:37+05:30 | Inspector | test-lib-elements-text-js | step inspect start
+2026-12-23T16:57:37+05:30 | Inspector | test-lib-elements-text-js | step inspect done
+2026-12-23T16:57:37+05:30 | Gatekeeper | test-lib-elements-text-js | step publish start
+2026-12-23T16:57:37+05:30 | Gatekeeper | test-lib-elements-text-js | step publish done
+2026-12-23T16:57:37+05:30 | Gatekeeper | test-lib-elements-text-js | step gate start
+2026-12-23T16:57:37+05:30 | Gatekeeper | test-lib-elements-text-js | step gate done
+2026-12-23T16:57:37+05:30 | Gatekeeper | test-lib-elements-text-js | step settle start
+2026-12-23T16:57:37+05:30 | Gatekeeper | test-lib-elements-text-js | step settle done
+2026-12-23T16:57:37+05:30 | Crew | test-lib-elements-text-js | step record start
+2026-12-23T16:57:37+05:30 | Crew | test-lib-elements-text-js | outcome rejected: too-large: * (260 changed lines exceeds 150)
+2026-12-23T16:57:37+05:30 | Crew | test-lib-elements-text-js | step record done
+2026-12-23T16:57:37+05:30 | Crew | test-lib-elements-text-js | attempt 1 ended: rejected
+2026-12-23T16:57:37+05:30 | Crew | test-lib-elements-text-js | step claim start
+2026-12-23T16:57:40+05:30 | Crew | test-lib-elements-text-js | attempt 2 of 3 on lib/elements/text.js, main is e81cd21101ce
+2026-12-23T16:57:40+05:30 | Crew | test-lib-elements-text-js | step claim done
+2026-12-23T16:57:40+05:30 | Planner | test-lib-elements-text-js | step brief start
+2026-12-23T16:57:40+05:30 | Planner | test-lib-elements-text-js | step brief done
+2026-12-23T16:57:40+05:30 | Fixer | test-lib-elements-text-js | step fix start
+2026-12-23T16:57:40+05:30 | Planner | test-lib-elements-text-js | brief: Create a test suite that exercises all branches and edge cases of lib/elements/text.js to raise its coverage.
+2026-12-23T16:57:46+05:30 | Fixer | test-lib-elements-text-js | Tirion resumes session sess_fd957274aa8628c7
+2026-12-23T16:59:30+05:30 | Fixer | test-lib-elements-text-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T16:59:30+05:30 | Fixer | test-lib-elements-text-js | committed 201472974107
+2026-12-23T16:59:30+05:30 | Fixer | test-lib-elements-text-js | step fix done
+2026-12-23T16:59:30+05:30 | Inspector | test-lib-elements-text-js | step inspect start
+2026-12-23T16:59:34+05:30 | Inspector | test-lib-elements-text-js | model=openai/gpt-oss-120b status=200 tokens=2687 input=2616 output=53 remaining requests=94
+2026-12-23T16:59:34+05:30 | Inspector | test-lib-elements-text-js | approved 201472974107: The diff only adds a comprehensive test suite for lib/elements/text.js, improving coverage without altering production code. It aligns with the brief and does not introduce behavioral changes.
+2026-12-23T16:59:34+05:30 | Inspector | test-lib-elements-text-js | step inspect done
+2026-12-23T16:59:34+05:30 | Gatekeeper | test-lib-elements-text-js | step publish start
+2026-12-23T16:59:35+05:30 | Crew | - | heartbeat
+2026-12-23T16:59:38+05:30 | Gatekeeper | test-lib-elements-text-js | opened PR #26
+2026-12-23T16:59:38+05:30 | Gatekeeper | test-lib-elements-text-js | step publish done
+2026-12-23T16:59:38+05:30 | Gatekeeper | test-lib-elements-text-js | step gate start
+2026-12-23T16:59:39+05:30 | Gatekeeper | test-lib-elements-text-js | gate: waiting for SonarQube check, CI check
+2026-12-23T17:00:45+05:30 | Gatekeeper | test-lib-elements-text-js | gate: merge, SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T17:00:45+05:30 | Gatekeeper | test-lib-elements-text-js | step gate done
+2026-12-23T17:00:45+05:30 | Gatekeeper | test-lib-elements-text-js | step settle start
+2026-12-23T17:00:49+05:30 | Gatekeeper | test-lib-elements-text-js | merged PR #26 at 201472974107
+2026-12-23T17:00:49+05:30 | Gatekeeper | test-lib-elements-text-js | step settle done
+2026-12-23T17:00:49+05:30 | Crew | test-lib-elements-text-js | step record start
+2026-12-23T17:00:49+05:30 | Crew | test-lib-elements-text-js | outcome merged: SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T17:00:49+05:30 | Crew | test-lib-elements-text-js | step record done
+2026-12-23T17:00:49+05:30 | Crew | test-lib-elements-text-js | attempt 2 ended: merged
+2026-12-23T17:00:50+05:30 | Scout | - | found 0 open issues and 24 low-coverage files
+2026-12-23T17:00:50+05:30 | Scout | test-lib-dateparts-milliseconds-js | next job: coverage in lib/dateparts/milliseconds.js
+2026-12-23T17:00:50+05:30 | Crew | test-lib-dateparts-milliseconds-js | step claim start
+2026-12-23T17:00:52+05:30 | Crew | test-lib-dateparts-milliseconds-js | attempt 1 of 3 on lib/dateparts/milliseconds.js, main is c0c903245e5e
+2026-12-23T17:00:52+05:30 | Crew | test-lib-dateparts-milliseconds-js | step claim done
+2026-12-23T17:00:52+05:30 | Planner | test-lib-dateparts-milliseconds-js | step brief start
+2026-12-23T17:00:52+05:30 | Planner | test-lib-dateparts-milliseconds-js | model=openai/gpt-oss-120b status=200 tokens=481 input=360 output=95 remaining requests=93
+2026-12-23T17:00:52+05:30 | Planner | test-lib-dateparts-milliseconds-js | step brief done
+2026-12-23T17:00:52+05:30 | Fixer | test-lib-dateparts-milliseconds-js | step fix start
+2026-12-23T17:00:52+05:30 | Planner | test-lib-dateparts-milliseconds-js | brief: Create tests that exercise all branches and edge cases in lib/dateparts/milliseconds.js to increase its coverage.
+2026-12-23T17:00:57+05:30 | Fixer | test-lib-dateparts-milliseconds-js | Tirion starts
+2026-12-23T17:01:38+05:30 | Fixer | test-lib-dateparts-milliseconds-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T17:01:38+05:30 | Fixer | test-lib-dateparts-milliseconds-js | committed b2ff24a37272
+2026-12-23T17:01:38+05:30 | Fixer | test-lib-dateparts-milliseconds-js | step fix done
+2026-12-23T17:01:38+05:30 | Inspector | test-lib-dateparts-milliseconds-js | step inspect start
+2026-12-23T17:01:39+05:30 | Inspector | test-lib-dateparts-milliseconds-js | step inspect done
+2026-12-23T17:01:39+05:30 | Gatekeeper | test-lib-dateparts-milliseconds-js | step publish start
+2026-12-23T17:01:39+05:30 | Gatekeeper | test-lib-dateparts-milliseconds-js | step publish done
+2026-12-23T17:01:39+05:30 | Gatekeeper | test-lib-dateparts-milliseconds-js | step gate start
+2026-12-23T17:01:39+05:30 | Gatekeeper | test-lib-dateparts-milliseconds-js | step gate done
+2026-12-23T17:01:39+05:30 | Gatekeeper | test-lib-dateparts-milliseconds-js | step settle start
+2026-12-23T17:01:39+05:30 | Gatekeeper | test-lib-dateparts-milliseconds-js | step settle done
+2026-12-23T17:01:39+05:30 | Crew | test-lib-dateparts-milliseconds-js | step record start
+2026-12-23T17:01:39+05:30 | Crew | test-lib-dateparts-milliseconds-js | outcome rejected: weak-tests: no suitable mutation
+2026-12-23T17:01:39+05:30 | Crew | test-lib-dateparts-milliseconds-js | step record done
+2026-12-23T17:01:39+05:30 | Crew | test-lib-dateparts-milliseconds-js | attempt 1 ended: rejected
+2026-12-23T17:01:39+05:30 | Crew | test-lib-dateparts-milliseconds-js | step claim start
+2026-12-23T17:01:41+05:30 | Crew | test-lib-dateparts-milliseconds-js | attempt 2 of 3 on lib/dateparts/milliseconds.js, main is c0c903245e5e
+2026-12-23T17:01:41+05:30 | Crew | test-lib-dateparts-milliseconds-js | step claim done
+2026-12-23T17:01:41+05:30 | Planner | test-lib-dateparts-milliseconds-js | step brief start
+2026-12-23T17:01:41+05:30 | Planner | test-lib-dateparts-milliseconds-js | step brief done
+2026-12-23T17:01:41+05:30 | Fixer | test-lib-dateparts-milliseconds-js | step fix start
+2026-12-23T17:01:41+05:30 | Planner | test-lib-dateparts-milliseconds-js | brief: Create tests that exercise all branches and edge cases in lib/dateparts/milliseconds.js to increase its coverage.
+2026-12-23T17:01:45+05:30 | Fixer | test-lib-dateparts-milliseconds-js | Tirion resumes session sess_2ee8c88bb75ee0c5
+2026-12-23T17:02:42+05:30 | Fixer | test-lib-dateparts-milliseconds-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T17:02:42+05:30 | Fixer | test-lib-dateparts-milliseconds-js | committed 1f1e35bb3ef6
+2026-12-23T17:02:42+05:30 | Fixer | test-lib-dateparts-milliseconds-js | step fix done
+2026-12-23T17:02:42+05:30 | Inspector | test-lib-dateparts-milliseconds-js | step inspect start
+2026-12-23T17:02:43+05:30 | Inspector | test-lib-dateparts-milliseconds-js | step inspect done
+2026-12-23T17:02:43+05:30 | Gatekeeper | test-lib-dateparts-milliseconds-js | step publish start
+2026-12-23T17:02:43+05:30 | Gatekeeper | test-lib-dateparts-milliseconds-js | step publish done
+2026-12-23T17:02:43+05:30 | Gatekeeper | test-lib-dateparts-milliseconds-js | step gate start
+2026-12-23T17:02:43+05:30 | Gatekeeper | test-lib-dateparts-milliseconds-js | step gate done
+2026-12-23T17:02:43+05:30 | Gatekeeper | test-lib-dateparts-milliseconds-js | step settle start
+2026-12-23T17:02:43+05:30 | Gatekeeper | test-lib-dateparts-milliseconds-js | step settle done
+2026-12-23T17:02:43+05:30 | Crew | test-lib-dateparts-milliseconds-js | step record start
+2026-12-23T17:02:43+05:30 | Crew | test-lib-dateparts-milliseconds-js | outcome rejected: weak-tests: no suitable mutation
+2026-12-23T17:02:43+05:30 | Crew | test-lib-dateparts-milliseconds-js | step record done
+2026-12-23T17:02:43+05:30 | Crew | test-lib-dateparts-milliseconds-js | attempt 2 ended: rejected
+2026-12-23T17:02:43+05:30 | Crew | test-lib-dateparts-milliseconds-js | step claim start
+2026-12-23T17:02:44+05:30 | Crew | test-lib-dateparts-milliseconds-js | attempt 3 of 3 on lib/dateparts/milliseconds.js, main is c0c903245e5e
+2026-12-23T17:02:44+05:30 | Crew | test-lib-dateparts-milliseconds-js | step claim done
+2026-12-23T17:02:44+05:30 | Planner | test-lib-dateparts-milliseconds-js | step brief start
+2026-12-23T17:02:44+05:30 | Planner | test-lib-dateparts-milliseconds-js | step brief done
+2026-12-23T17:02:44+05:30 | Fixer | test-lib-dateparts-milliseconds-js | step fix start
+2026-12-23T17:02:44+05:30 | Planner | test-lib-dateparts-milliseconds-js | brief: Create tests that exercise all branches and edge cases in lib/dateparts/milliseconds.js to increase its coverage.
+2026-12-23T17:02:49+05:30 | Fixer | test-lib-dateparts-milliseconds-js | Tirion resumes session sess_2ee8c88bb75ee0c5
+2026-12-23T17:04:27+05:30 | Fixer | test-lib-dateparts-milliseconds-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T17:04:28+05:30 | Fixer | test-lib-dateparts-milliseconds-js | committed 1e51f21c1cda
+2026-12-23T17:04:28+05:30 | Fixer | test-lib-dateparts-milliseconds-js | step fix done
+2026-12-23T17:04:28+05:30 | Inspector | test-lib-dateparts-milliseconds-js | step inspect start
+2026-12-23T17:04:29+05:30 | Inspector | test-lib-dateparts-milliseconds-js | step inspect done
+2026-12-23T17:04:29+05:30 | Gatekeeper | test-lib-dateparts-milliseconds-js | step publish start
+2026-12-23T17:04:29+05:30 | Gatekeeper | test-lib-dateparts-milliseconds-js | step publish done
+2026-12-23T17:04:29+05:30 | Gatekeeper | test-lib-dateparts-milliseconds-js | step gate start
+2026-12-23T17:04:29+05:30 | Gatekeeper | test-lib-dateparts-milliseconds-js | step gate done
+2026-12-23T17:04:29+05:30 | Gatekeeper | test-lib-dateparts-milliseconds-js | step settle start
+2026-12-23T17:04:30+05:30 | Gatekeeper | test-lib-dateparts-milliseconds-js | step settle done
+2026-12-23T17:04:30+05:30 | Crew | test-lib-dateparts-milliseconds-js | step record start
+2026-12-23T17:04:30+05:30 | Crew | test-lib-dateparts-milliseconds-js | outcome parked: weak-tests: no suitable mutation
+2026-12-23T17:04:30+05:30 | Crew | test-lib-dateparts-milliseconds-js | step record done
+2026-12-23T17:04:30+05:30 | Crew | test-lib-dateparts-milliseconds-js | attempt 3 ended: parked
+2026-12-23T17:04:31+05:30 | Scout | - | found 0 open issues and 23 low-coverage files
+2026-12-23T17:04:31+05:30 | Scout | test-lib-dateparts-hours-js | next job: coverage in lib/dateparts/hours.js
+2026-12-23T17:04:31+05:30 | Crew | test-lib-dateparts-hours-js | step claim start
+2026-12-23T17:04:33+05:30 | Crew | test-lib-dateparts-hours-js | attempt 1 of 3 on lib/dateparts/hours.js, main is c0c903245e5e
+2026-12-23T17:04:33+05:30 | Crew | test-lib-dateparts-hours-js | step claim done
+2026-12-23T17:04:33+05:30 | Planner | test-lib-dateparts-hours-js | step brief start
+2026-12-23T17:04:34+05:30 | Planner | test-lib-dateparts-hours-js | model=openai/gpt-oss-120b status=200 tokens=484 input=359 output=96 remaining requests=92
+2026-12-23T17:04:34+05:30 | Planner | test-lib-dateparts-hours-js | step brief done
+2026-12-23T17:04:34+05:30 | Fixer | test-lib-dateparts-hours-js | step fix start
+2026-12-23T17:04:34+05:30 | Planner | test-lib-dateparts-hours-js | brief: Create tests that cover all branches and edge cases in lib/dateparts/hours.js to increase its test coverage.
+2026-12-23T17:04:35+05:30 | Crew | - | heartbeat
+2026-12-23T17:04:37+05:30 | Fixer | test-lib-dateparts-hours-js | Tirion starts
+2026-12-23T17:05:21+05:30 | Fixer | test-lib-dateparts-hours-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T17:05:21+05:30 | Fixer | test-lib-dateparts-hours-js | committed 4af721e1cf60
+2026-12-23T17:05:21+05:30 | Fixer | test-lib-dateparts-hours-js | step fix done
+2026-12-23T17:05:21+05:30 | Inspector | test-lib-dateparts-hours-js | step inspect start
+2026-12-23T17:05:24+05:30 | Inspector | test-lib-dateparts-hours-js | model=openai/gpt-oss-120b status=200 tokens=1324 input=1248 output=44 remaining requests=91
+2026-12-23T17:05:24+05:30 | Inspector | test-lib-dateparts-hours-js | approved 4af721e1cf60: The diff only adds a new test suite covering lib/dateparts/hours.js without modifying existing code, fulfilling the coverage goal.
+2026-12-23T17:05:24+05:30 | Inspector | test-lib-dateparts-hours-js | step inspect done
+2026-12-23T17:05:24+05:30 | Gatekeeper | test-lib-dateparts-hours-js | step publish start
+2026-12-23T17:05:28+05:30 | Gatekeeper | test-lib-dateparts-hours-js | opened PR #27
+2026-12-23T17:05:28+05:30 | Gatekeeper | test-lib-dateparts-hours-js | step publish done
+2026-12-23T17:05:28+05:30 | Gatekeeper | test-lib-dateparts-hours-js | step gate start
+2026-12-23T17:05:29+05:30 | Gatekeeper | test-lib-dateparts-hours-js | gate: waiting for SonarQube check, CI check
+2026-12-23T17:06:35+05:30 | Gatekeeper | test-lib-dateparts-hours-js | gate: waiting for SonarQube check, CI check
+2026-12-23T17:06:52+05:30 | Gatekeeper | test-lib-dateparts-hours-js | gate: merge, SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T17:06:52+05:30 | Gatekeeper | test-lib-dateparts-hours-js | step gate done
+2026-12-23T17:06:52+05:30 | Gatekeeper | test-lib-dateparts-hours-js | step settle start
+2026-12-23T17:06:55+05:30 | Gatekeeper | test-lib-dateparts-hours-js | merged PR #27 at 4af721e1cf60
+2026-12-23T17:06:55+05:30 | Gatekeeper | test-lib-dateparts-hours-js | step settle done
+2026-12-23T17:06:55+05:30 | Crew | test-lib-dateparts-hours-js | step record start
+2026-12-23T17:06:55+05:30 | Crew | test-lib-dateparts-hours-js | outcome merged: SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T17:06:55+05:30 | Crew | test-lib-dateparts-hours-js | step record done
+2026-12-23T17:06:55+05:30 | Crew | test-lib-dateparts-hours-js | attempt 1 ended: merged
+2026-12-23T17:06:56+05:30 | Scout | - | found 0 open issues and 23 low-coverage files
+2026-12-23T17:06:56+05:30 | Scout | test-lib-dateparts-minutes-js | next job: coverage in lib/dateparts/minutes.js
+2026-12-23T17:06:56+05:30 | Crew | test-lib-dateparts-minutes-js | step claim start
+2026-12-23T17:06:57+05:30 | Crew | test-lib-dateparts-minutes-js | attempt 1 of 3 on lib/dateparts/minutes.js, main is 9c5563c43574
+2026-12-23T17:06:57+05:30 | Crew | test-lib-dateparts-minutes-js | step claim done
+2026-12-23T17:06:57+05:30 | Planner | test-lib-dateparts-minutes-js | step brief start
+2026-12-23T17:06:58+05:30 | Planner | test-lib-dateparts-minutes-js | model=openai/gpt-oss-120b status=200 tokens=473 input=360 output=89 remaining requests=90
+2026-12-23T17:06:58+05:30 | Planner | test-lib-dateparts-minutes-js | step brief done
+2026-12-23T17:06:58+05:30 | Fixer | test-lib-dateparts-minutes-js | step fix start
+2026-12-23T17:06:58+05:30 | Planner | test-lib-dateparts-minutes-js | brief: Write new test cases that exercise all branches and edge cases in lib/dateparts/minutes.js to increase its test coverage.
+2026-12-23T17:07:03+05:30 | Fixer | test-lib-dateparts-minutes-js | Tirion starts
+2026-12-23T17:07:44+05:30 | Fixer | test-lib-dateparts-minutes-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T17:07:44+05:30 | Fixer | test-lib-dateparts-minutes-js | committed 5c507b8c8d07
+2026-12-23T17:07:44+05:30 | Fixer | test-lib-dateparts-minutes-js | step fix done
+2026-12-23T17:07:44+05:30 | Inspector | test-lib-dateparts-minutes-js | step inspect start
+2026-12-23T17:07:47+05:30 | Inspector | test-lib-dateparts-minutes-js | model=openai/gpt-oss-120b status=200 tokens=1281 input=1181 output=69 remaining requests=89
+2026-12-23T17:07:47+05:30 | Inspector | test-lib-dateparts-minutes-js | approved 5c507b8c8d07: The diff only adds new test cases for lib/dateparts/minutes.js, exercising constructors, up/down, setTo, and toString without altering production code. It aligns with the brief to increase coverage and does not introduce behavior changes or hide issues.
+2026-12-23T17:07:47+05:30 | Inspector | test-lib-dateparts-minutes-js | step inspect done
+2026-12-23T17:07:47+05:30 | Gatekeeper | test-lib-dateparts-minutes-js | step publish start
+2026-12-23T17:07:52+05:30 | Gatekeeper | test-lib-dateparts-minutes-js | opened PR #28
+2026-12-23T17:07:52+05:30 | Gatekeeper | test-lib-dateparts-minutes-js | step publish done
+2026-12-23T17:07:52+05:30 | Gatekeeper | test-lib-dateparts-minutes-js | step gate start
+2026-12-23T17:07:53+05:30 | Gatekeeper | test-lib-dateparts-minutes-js | gate: waiting for SonarQube check, CI check
+2026-12-23T17:08:59+05:30 | Gatekeeper | test-lib-dateparts-minutes-js | gate: waiting for SonarQube check, CI check
+2026-12-23T17:09:16+05:30 | Gatekeeper | test-lib-dateparts-minutes-js | gate: merge, SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T17:09:16+05:30 | Gatekeeper | test-lib-dateparts-minutes-js | step gate done
+2026-12-23T17:09:16+05:30 | Gatekeeper | test-lib-dateparts-minutes-js | step settle start
+2026-12-23T17:09:19+05:30 | Gatekeeper | test-lib-dateparts-minutes-js | merged PR #28 at 5c507b8c8d07
+2026-12-23T17:09:19+05:30 | Gatekeeper | test-lib-dateparts-minutes-js | step settle done
+2026-12-23T17:09:19+05:30 | Crew | test-lib-dateparts-minutes-js | step record start
+2026-12-23T17:09:19+05:30 | Crew | test-lib-dateparts-minutes-js | outcome merged: SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T17:09:19+05:30 | Crew | test-lib-dateparts-minutes-js | step record done
+2026-12-23T17:09:19+05:30 | Crew | test-lib-dateparts-minutes-js | attempt 1 ended: merged
+2026-12-23T17:09:20+05:30 | Scout | - | found 0 open issues and 22 low-coverage files
+2026-12-23T17:09:20+05:30 | Scout | test-lib-dateparts-seconds-js | next job: coverage in lib/dateparts/seconds.js
+2026-12-23T17:09:20+05:30 | Crew | test-lib-dateparts-seconds-js | step claim start
+2026-12-23T17:09:21+05:30 | Crew | test-lib-dateparts-seconds-js | attempt 1 of 3 on lib/dateparts/seconds.js, main is f3126b9536f3
+2026-12-23T17:09:21+05:30 | Crew | test-lib-dateparts-seconds-js | step claim done
+2026-12-23T17:09:21+05:30 | Planner | test-lib-dateparts-seconds-js | step brief start
+2026-12-23T17:09:22+05:30 | Planner | test-lib-dateparts-seconds-js | model=openai/gpt-oss-120b status=200 tokens=495 input=360 output=98 remaining requests=88
+2026-12-23T17:09:22+05:30 | Planner | test-lib-dateparts-seconds-js | step brief done
+2026-12-23T17:09:22+05:30 | Fixer | test-lib-dateparts-seconds-js | step fix start
+2026-12-23T17:09:22+05:30 | Planner | test-lib-dateparts-seconds-js | brief: Create tests that exercise all branches and edge cases in lib/dateparts/seconds.js to increase its coverage.
+2026-12-23T17:09:26+05:30 | Fixer | test-lib-dateparts-seconds-js | Tirion starts
+2026-12-23T17:09:35+05:30 | Crew | - | heartbeat
+2026-12-23T17:10:46+05:30 | Fixer | test-lib-dateparts-seconds-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T17:10:46+05:30 | Fixer | test-lib-dateparts-seconds-js | committed eeb839202fe5
+2026-12-23T17:10:46+05:30 | Fixer | test-lib-dateparts-seconds-js | step fix done
+2026-12-23T17:10:46+05:30 | Inspector | test-lib-dateparts-seconds-js | step inspect start
+2026-12-23T17:10:49+05:30 | Inspector | test-lib-dateparts-seconds-js | model=openai/gpt-oss-120b status=200 tokens=1289 input=1194 output=71 remaining requests=87
+2026-12-23T17:10:49+05:30 | Inspector | test-lib-dateparts-seconds-js | approved eeb839202fe5: The diff adds a comprehensive test suite for lib/dateparts/seconds.js, covering constructor behavior, up/down methods including edge cases, setTo parsing, and toString formatting. No code changes are introduced, and the tests align with the brief to improve coverage.
+2026-12-23T17:10:49+05:30 | Inspector | test-lib-dateparts-seconds-js | step inspect done
+2026-12-23T17:10:49+05:30 | Gatekeeper | test-lib-dateparts-seconds-js | step publish start
+2026-12-23T17:10:53+05:30 | Gatekeeper | test-lib-dateparts-seconds-js | opened PR #29
+2026-12-23T17:10:53+05:30 | Gatekeeper | test-lib-dateparts-seconds-js | step publish done
+2026-12-23T17:10:53+05:30 | Gatekeeper | test-lib-dateparts-seconds-js | step gate start
+2026-12-23T17:10:55+05:30 | Gatekeeper | test-lib-dateparts-seconds-js | gate: waiting for SonarQube check, CI check
+2026-12-23T17:12:02+05:30 | Gatekeeper | test-lib-dateparts-seconds-js | gate: merge, SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T17:12:02+05:30 | Gatekeeper | test-lib-dateparts-seconds-js | step gate done
+2026-12-23T17:12:02+05:30 | Gatekeeper | test-lib-dateparts-seconds-js | step settle start
+2026-12-23T17:12:05+05:30 | Gatekeeper | test-lib-dateparts-seconds-js | merged PR #29 at eeb839202fe5
+2026-12-23T17:12:05+05:30 | Gatekeeper | test-lib-dateparts-seconds-js | step settle done
+2026-12-23T17:12:05+05:30 | Crew | test-lib-dateparts-seconds-js | step record start
+2026-12-23T17:12:05+05:30 | Crew | test-lib-dateparts-seconds-js | outcome merged: SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T17:12:05+05:30 | Crew | test-lib-dateparts-seconds-js | step record done
+2026-12-23T17:12:05+05:30 | Crew | test-lib-dateparts-seconds-js | attempt 1 ended: merged
+2026-12-23T17:12:06+05:30 | Scout | - | found 0 open issues and 21 low-coverage files
+2026-12-23T17:12:06+05:30 | Scout | test-lib-prompts-js | next job: coverage in lib/prompts.js
+2026-12-23T17:12:06+05:30 | Crew | test-lib-prompts-js | step claim start
+2026-12-23T17:12:08+05:30 | Crew | test-lib-prompts-js | attempt 1 of 3 on lib/prompts.js, main is 199c0eface67
+2026-12-23T17:12:08+05:30 | Crew | test-lib-prompts-js | step claim done
+2026-12-23T17:12:08+05:30 | Planner | test-lib-prompts-js | step brief start
+2026-12-23T17:12:09+05:30 | Planner | test-lib-prompts-js | model=openai/gpt-oss-120b status=200 tokens=722 input=610 output=84 remaining requests=86
+2026-12-23T17:12:09+05:30 | Planner | test-lib-prompts-js | step brief done
+2026-12-23T17:12:09+05:30 | Fixer | test-lib-prompts-js | step fix start
+2026-12-23T17:12:09+05:30 | Planner | test-lib-prompts-js | brief: Create new test cases that exercise all branches and edge cases in lib/prompts.js to raise its test coverage.
+2026-12-23T17:12:13+05:30 | Fixer | test-lib-prompts-js | Tirion starts
+2026-12-23T17:13:56+05:30 | Fixer | test-lib-prompts-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T17:13:56+05:30 | Fixer | test-lib-prompts-js | committed 9659b63a722b
+2026-12-23T17:13:56+05:30 | Fixer | test-lib-prompts-js | step fix done
+2026-12-23T17:13:56+05:30 | Inspector | test-lib-prompts-js | step inspect start
+2026-12-23T17:13:56+05:30 | Inspector | test-lib-prompts-js | step inspect done
+2026-12-23T17:13:56+05:30 | Gatekeeper | test-lib-prompts-js | step publish start
+2026-12-23T17:13:56+05:30 | Gatekeeper | test-lib-prompts-js | step publish done
+2026-12-23T17:13:56+05:30 | Gatekeeper | test-lib-prompts-js | step gate start
+2026-12-23T17:13:56+05:30 | Gatekeeper | test-lib-prompts-js | step gate done
+2026-12-23T17:13:56+05:30 | Gatekeeper | test-lib-prompts-js | step settle start
+2026-12-23T17:13:56+05:30 | Gatekeeper | test-lib-prompts-js | step settle done
+2026-12-23T17:13:56+05:30 | Crew | test-lib-prompts-js | step record start
+2026-12-23T17:13:56+05:30 | Crew | test-lib-prompts-js | outcome rejected: too-large: * (283 changed lines exceeds 150)
+2026-12-23T17:13:56+05:30 | Crew | test-lib-prompts-js | step record done
+2026-12-23T17:13:56+05:30 | Crew | test-lib-prompts-js | attempt 1 ended: rejected
+2026-12-23T17:13:56+05:30 | Crew | test-lib-prompts-js | step claim start
+2026-12-23T17:13:58+05:30 | Crew | test-lib-prompts-js | attempt 2 of 3 on lib/prompts.js, main is 199c0eface67
+2026-12-23T17:13:58+05:30 | Crew | test-lib-prompts-js | step claim done
+2026-12-23T17:13:58+05:30 | Planner | test-lib-prompts-js | step brief start
+2026-12-23T17:13:58+05:30 | Planner | test-lib-prompts-js | step brief done
+2026-12-23T17:13:58+05:30 | Fixer | test-lib-prompts-js | step fix start
+2026-12-23T17:13:58+05:30 | Planner | test-lib-prompts-js | brief: Create new test cases that exercise all branches and edge cases in lib/prompts.js to raise its test coverage.
+2026-12-23T17:14:03+05:30 | Fixer | test-lib-prompts-js | Tirion resumes session sess_1a634342a6a508b5
+2026-12-23T17:14:35+05:30 | Crew | - | heartbeat
+2026-12-23T17:15:00+05:30 | Fixer | test-lib-prompts-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T17:15:01+05:30 | Fixer | test-lib-prompts-js | committed 74a16529436b
+2026-12-23T17:15:01+05:30 | Fixer | test-lib-prompts-js | step fix done
+2026-12-23T17:15:01+05:30 | Inspector | test-lib-prompts-js | step inspect start
+2026-12-23T17:15:06+05:30 | Inspector | test-lib-prompts-js | model=openai/gpt-oss-120b status=200 tokens=2143 input=2084 output=44 remaining requests=85
+2026-12-23T17:15:06+05:30 | Inspector | test-lib-prompts-js | approved 74a16529436b: The diff only adds new test cases to improve coverage of lib/prompts.js without modifying any production code, meeting the brief.
+2026-12-23T17:15:06+05:30 | Inspector | test-lib-prompts-js | step inspect done
+2026-12-23T17:15:06+05:30 | Gatekeeper | test-lib-prompts-js | step publish start
+2026-12-23T17:15:11+05:30 | Gatekeeper | test-lib-prompts-js | opened PR #30
+2026-12-23T17:15:11+05:30 | Gatekeeper | test-lib-prompts-js | step publish done
+2026-12-23T17:15:11+05:30 | Gatekeeper | test-lib-prompts-js | step gate start
+2026-12-23T17:15:12+05:30 | Gatekeeper | test-lib-prompts-js | gate: waiting for SonarQube check, CI check
+2026-12-23T17:16:19+05:30 | Gatekeeper | test-lib-prompts-js | gate: waiting for CI check
+2026-12-23T17:16:36+05:30 | Gatekeeper | test-lib-prompts-js | gate: merge, SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T17:16:36+05:30 | Gatekeeper | test-lib-prompts-js | step gate done
+2026-12-23T17:16:36+05:30 | Gatekeeper | test-lib-prompts-js | step settle start
+2026-12-23T17:16:39+05:30 | Gatekeeper | test-lib-prompts-js | merged PR #30 at 74a16529436b
+2026-12-23T17:16:39+05:30 | Gatekeeper | test-lib-prompts-js | step settle done
+2026-12-23T17:16:39+05:30 | Crew | test-lib-prompts-js | step record start
+2026-12-23T17:16:39+05:30 | Crew | test-lib-prompts-js | outcome merged: SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T17:16:39+05:30 | Crew | test-lib-prompts-js | step record done
+2026-12-23T17:16:39+05:30 | Crew | test-lib-prompts-js | attempt 2 ended: merged
+2026-12-23T17:16:40+05:30 | Scout | - | found 0 open issues and 20 low-coverage files
+2026-12-23T17:16:40+05:30 | Scout | test-lib-dateparts-meridiem-js | next job: coverage in lib/dateparts/meridiem.js
+2026-12-23T17:16:40+05:30 | Crew | test-lib-dateparts-meridiem-js | step claim start
+2026-12-23T17:16:41+05:30 | Crew | test-lib-dateparts-meridiem-js | attempt 1 of 3 on lib/dateparts/meridiem.js, main is b5b5782db826
+2026-12-23T17:16:41+05:30 | Crew | test-lib-dateparts-meridiem-js | step claim done
+2026-12-23T17:16:41+05:30 | Planner | test-lib-dateparts-meridiem-js | step brief start
+2026-12-23T17:16:42+05:30 | Planner | test-lib-dateparts-meridiem-js | model=openai/gpt-oss-120b status=200 tokens=489 input=365 output=96 remaining requests=84
+2026-12-23T17:16:42+05:30 | Planner | test-lib-dateparts-meridiem-js | step brief done
+2026-12-23T17:16:42+05:30 | Fixer | test-lib-dateparts-meridiem-js | step fix start
+2026-12-23T17:16:42+05:30 | Planner | test-lib-dateparts-meridiem-js | brief: Create tests that cover all branches and edge cases of lib/dateparts/meridiem.js to increase its coverage.
+2026-12-23T17:16:46+05:30 | Fixer | test-lib-dateparts-meridiem-js | Tirion starts
+2026-12-23T17:17:29+05:30 | Fixer | test-lib-dateparts-meridiem-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T17:17:29+05:30 | Fixer | test-lib-dateparts-meridiem-js | committed 66d734352d5e
+2026-12-23T17:17:29+05:30 | Fixer | test-lib-dateparts-meridiem-js | step fix done
+2026-12-23T17:17:29+05:30 | Inspector | test-lib-dateparts-meridiem-js | step inspect start
+2026-12-23T17:17:35+05:30 | Inspector | test-lib-dateparts-meridiem-js | model=openai/gpt-oss-120b status=200 tokens=1189 input=1133 output=39 remaining requests=83
+2026-12-23T17:17:35+05:30 | Inspector | test-lib-dateparts-meridiem-js | approved 66d734352d5e: The added tests only introduce new test code to increase coverage without modifying existing functionality, meeting the brief.
+2026-12-23T17:17:35+05:30 | Inspector | test-lib-dateparts-meridiem-js | step inspect done
+2026-12-23T17:17:35+05:30 | Gatekeeper | test-lib-dateparts-meridiem-js | step publish start
+2026-12-23T17:17:39+05:30 | Gatekeeper | test-lib-dateparts-meridiem-js | opened PR #31
+2026-12-23T17:17:39+05:30 | Gatekeeper | test-lib-dateparts-meridiem-js | step publish done
+2026-12-23T17:17:39+05:30 | Gatekeeper | test-lib-dateparts-meridiem-js | step gate start
+2026-12-23T17:17:40+05:30 | Gatekeeper | test-lib-dateparts-meridiem-js | gate: waiting for SonarQube check, CI check
+2026-12-23T17:18:47+05:30 | Gatekeeper | test-lib-dateparts-meridiem-js | gate: merge, SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T17:18:47+05:30 | Gatekeeper | test-lib-dateparts-meridiem-js | step gate done
+2026-12-23T17:18:47+05:30 | Gatekeeper | test-lib-dateparts-meridiem-js | step settle start
+2026-12-23T17:18:50+05:30 | Gatekeeper | test-lib-dateparts-meridiem-js | merged PR #31 at 66d734352d5e
+2026-12-23T17:18:50+05:30 | Gatekeeper | test-lib-dateparts-meridiem-js | step settle done
+2026-12-23T17:18:50+05:30 | Crew | test-lib-dateparts-meridiem-js | step record start
+2026-12-23T17:18:50+05:30 | Crew | test-lib-dateparts-meridiem-js | outcome merged: SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T17:18:50+05:30 | Crew | test-lib-dateparts-meridiem-js | step record done
+2026-12-23T17:18:50+05:30 | Crew | test-lib-dateparts-meridiem-js | attempt 1 ended: merged
+2026-12-23T17:18:51+05:30 | Scout | - | found 0 open issues and 19 low-coverage files
+2026-12-23T17:18:51+05:30 | Scout | test-lib-util-lines-js | next job: coverage in lib/util/lines.js
+2026-12-23T17:18:51+05:30 | Crew | test-lib-util-lines-js | step claim start
+2026-12-23T17:18:53+05:30 | Crew | test-lib-util-lines-js | attempt 1 of 3 on lib/util/lines.js, main is 8af46d34b3cb
+2026-12-23T17:18:53+05:30 | Crew | test-lib-util-lines-js | step claim done
+2026-12-23T17:18:53+05:30 | Planner | test-lib-util-lines-js | step brief start
+2026-12-23T17:18:54+05:30 | Planner | test-lib-util-lines-js | model=openai/gpt-oss-120b status=200 tokens=535 input=356 output=122 remaining requests=82
+2026-12-23T17:18:54+05:30 | Planner | test-lib-util-lines-js | step brief done
+2026-12-23T17:18:54+05:30 | Fixer | test-lib-util-lines-js | step fix start
+2026-12-23T17:18:54+05:30 | Planner | test-lib-util-lines-js | brief: Create tests that exercise all branches of lib/util/lines.js, including empty input, single line, multiple lines, and line ending variations, to raise its test coverage.
+2026-12-23T17:18:58+05:30 | Fixer | test-lib-util-lines-js | Tirion starts
+2026-12-23T17:19:35+05:30 | Crew | - | heartbeat
+2026-12-23T17:19:44+05:30 | Fixer | test-lib-util-lines-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T17:19:44+05:30 | Fixer | test-lib-util-lines-js | committed d1064927c5bf
+2026-12-23T17:19:44+05:30 | Fixer | test-lib-util-lines-js | step fix done
+2026-12-23T17:19:44+05:30 | Inspector | test-lib-util-lines-js | step inspect start
+2026-12-23T17:19:53+05:30 | Inspector | test-lib-util-lines-js | model=openai/gpt-oss-120b status=200 tokens=1002 input=935 output=53 remaining requests=81
+2026-12-23T17:19:53+05:30 | Inspector | test-lib-util-lines-js | approved d1064927c5bf: The diff only adds new test cases for lib/util/lines.js, exercising various branches and edge cases as requested, without modifying existing code. It aligns with the brief.
+2026-12-23T17:19:53+05:30 | Inspector | test-lib-util-lines-js | step inspect done
+2026-12-23T17:19:53+05:30 | Gatekeeper | test-lib-util-lines-js | step publish start
+2026-12-23T17:19:58+05:30 | Gatekeeper | test-lib-util-lines-js | opened PR #32
+2026-12-23T17:19:58+05:30 | Gatekeeper | test-lib-util-lines-js | step publish done
+2026-12-23T17:19:58+05:30 | Gatekeeper | test-lib-util-lines-js | step gate start
+2026-12-23T17:20:00+05:30 | Gatekeeper | test-lib-util-lines-js | gate: waiting for SonarQube check, CI check
+2026-12-23T17:21:08+05:30 | Gatekeeper | test-lib-util-lines-js | gate: merge, SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T17:21:08+05:30 | Gatekeeper | test-lib-util-lines-js | step gate done
+2026-12-23T17:21:08+05:30 | Gatekeeper | test-lib-util-lines-js | step settle start
+2026-12-23T17:21:11+05:30 | Gatekeeper | test-lib-util-lines-js | merged PR #32 at d1064927c5bf
+2026-12-23T17:21:11+05:30 | Gatekeeper | test-lib-util-lines-js | step settle done
+2026-12-23T17:21:11+05:30 | Crew | test-lib-util-lines-js | step record start
+2026-12-23T17:21:11+05:30 | Crew | test-lib-util-lines-js | outcome merged: SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T17:21:11+05:30 | Crew | test-lib-util-lines-js | step record done
+2026-12-23T17:21:11+05:30 | Crew | test-lib-util-lines-js | attempt 1 ended: merged
+2026-12-23T17:21:12+05:30 | Scout | - | found 0 open issues and 18 low-coverage files
+2026-12-23T17:21:12+05:30 | Scout | test-lib-util-action-js | next job: coverage in lib/util/action.js
+2026-12-23T17:21:12+05:30 | Crew | test-lib-util-action-js | step claim start
+2026-12-23T17:21:14+05:30 | Crew | test-lib-util-action-js | attempt 1 of 3 on lib/util/action.js, main is 091f596a0928
+2026-12-23T17:21:14+05:30 | Crew | test-lib-util-action-js | step claim done
+2026-12-23T17:21:14+05:30 | Planner | test-lib-util-action-js | step brief start
+2026-12-23T17:21:15+05:30 | Planner | test-lib-util-action-js | model=openai/gpt-oss-120b status=200 tokens=486 input=354 output=85 remaining requests=80
+2026-12-23T17:21:15+05:30 | Planner | test-lib-util-action-js | step brief done
+2026-12-23T17:21:15+05:30 | Fixer | test-lib-util-action-js | step fix start
+2026-12-23T17:21:15+05:30 | Planner | test-lib-util-action-js | brief: Create tests that execute all branches and edge cases in lib/util/action.js to raise its coverage.
+2026-12-23T17:21:19+05:30 | Fixer | test-lib-util-action-js | Tirion starts
+2026-12-23T17:22:06+05:30 | Fixer | test-lib-util-action-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T17:22:06+05:30 | Fixer | test-lib-util-action-js | committed a5eeab7feba4
+2026-12-23T17:22:06+05:30 | Fixer | test-lib-util-action-js | step fix done
+2026-12-23T17:22:06+05:30 | Inspector | test-lib-util-action-js | step inspect start
+2026-12-23T17:22:10+05:30 | Inspector | test-lib-util-action-js | model=openai/gpt-oss-120b status=200 tokens=1202 input=1137 output=40 remaining requests=79
+2026-12-23T17:22:10+05:30 | Inspector | test-lib-util-action-js | approved a5eeab7feba4: The added test file only introduces new tests to increase coverage without modifying existing code behavior, satisfying the brief.
+2026-12-23T17:22:10+05:30 | Inspector | test-lib-util-action-js | step inspect done
+2026-12-23T17:22:10+05:30 | Gatekeeper | test-lib-util-action-js | step publish start
+2026-12-23T17:22:15+05:30 | Gatekeeper | test-lib-util-action-js | opened PR #33
+2026-12-23T17:22:15+05:30 | Gatekeeper | test-lib-util-action-js | step publish done
+2026-12-23T17:22:15+05:30 | Gatekeeper | test-lib-util-action-js | step gate start
+2026-12-23T17:22:16+05:30 | Gatekeeper | test-lib-util-action-js | gate: waiting for SonarQube check, CI check
+2026-12-23T17:23:22+05:30 | Gatekeeper | test-lib-util-action-js | gate: merge, SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T17:23:22+05:30 | Gatekeeper | test-lib-util-action-js | step gate done
+2026-12-23T17:23:22+05:30 | Gatekeeper | test-lib-util-action-js | step settle start
+2026-12-23T17:23:26+05:30 | Gatekeeper | test-lib-util-action-js | merged PR #33 at a5eeab7feba4
+2026-12-23T17:23:26+05:30 | Gatekeeper | test-lib-util-action-js | step settle done
+2026-12-23T17:23:26+05:30 | Crew | test-lib-util-action-js | step record start
+2026-12-23T17:23:26+05:30 | Crew | test-lib-util-action-js | outcome merged: SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T17:23:26+05:30 | Crew | test-lib-util-action-js | step record done
+2026-12-23T17:23:26+05:30 | Crew | test-lib-util-action-js | attempt 1 ended: merged
+2026-12-23T17:23:27+05:30 | Scout | - | found 0 open issues and 16 low-coverage files
+2026-12-23T17:23:27+05:30 | Scout | test-lib-elements-prompt-js | next job: coverage in lib/elements/prompt.js
+2026-12-23T17:23:27+05:30 | Crew | test-lib-elements-prompt-js | step claim start
+2026-12-23T17:23:28+05:30 | Crew | test-lib-elements-prompt-js | attempt 1 of 3 on lib/elements/prompt.js, main is 5dc97343a52c
+2026-12-23T17:23:28+05:30 | Crew | test-lib-elements-prompt-js | step claim done
+2026-12-23T17:23:28+05:30 | Planner | test-lib-elements-prompt-js | step brief start
+2026-12-23T17:23:29+05:30 | Planner | test-lib-elements-prompt-js | model=openai/gpt-oss-120b status=200 tokens=773 input=615 output=123 remaining requests=78
+2026-12-23T17:23:29+05:30 | Planner | test-lib-elements-prompt-js | step brief done
+2026-12-23T17:23:29+05:30 | Fixer | test-lib-elements-prompt-js | step fix start
+2026-12-23T17:23:29+05:30 | Planner | test-lib-elements-prompt-js | brief: Create tests that exercise all branches and edge cases in lib/elements/prompt.js to increase its test coverage without changing its behavior.
+2026-12-23T17:23:33+05:30 | Fixer | test-lib-elements-prompt-js | Tirion starts
+2026-12-23T17:24:35+05:30 | Crew | - | heartbeat
+2026-12-23T17:24:47+05:30 | Fixer | test-lib-elements-prompt-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T17:24:47+05:30 | Fixer | test-lib-elements-prompt-js | committed 05d29dc479d6
+2026-12-23T17:24:47+05:30 | Fixer | test-lib-elements-prompt-js | step fix done
+2026-12-23T17:24:47+05:30 | Inspector | test-lib-elements-prompt-js | step inspect start
+2026-12-23T17:24:47+05:30 | Inspector | test-lib-elements-prompt-js | step inspect done
+2026-12-23T17:24:47+05:30 | Gatekeeper | test-lib-elements-prompt-js | step publish start
+2026-12-23T17:24:47+05:30 | Gatekeeper | test-lib-elements-prompt-js | step publish done
+2026-12-23T17:24:47+05:30 | Gatekeeper | test-lib-elements-prompt-js | step gate start
+2026-12-23T17:24:47+05:30 | Gatekeeper | test-lib-elements-prompt-js | step gate done
+2026-12-23T17:24:47+05:30 | Gatekeeper | test-lib-elements-prompt-js | step settle start
+2026-12-23T17:24:47+05:30 | Gatekeeper | test-lib-elements-prompt-js | step settle done
+2026-12-23T17:24:47+05:30 | Crew | test-lib-elements-prompt-js | step record start
+2026-12-23T17:24:47+05:30 | Crew | test-lib-elements-prompt-js | outcome rejected: too-large: * (187 changed lines exceeds 150)
+2026-12-23T17:24:47+05:30 | Crew | test-lib-elements-prompt-js | step record done
+2026-12-23T17:24:47+05:30 | Crew | test-lib-elements-prompt-js | attempt 1 ended: rejected
+2026-12-23T17:24:47+05:30 | Crew | test-lib-elements-prompt-js | step claim start
+2026-12-23T17:24:49+05:30 | Crew | test-lib-elements-prompt-js | attempt 2 of 3 on lib/elements/prompt.js, main is 5dc97343a52c
+2026-12-23T17:24:49+05:30 | Crew | test-lib-elements-prompt-js | step claim done
+2026-12-23T17:24:49+05:30 | Planner | test-lib-elements-prompt-js | step brief start
+2026-12-23T17:24:49+05:30 | Planner | test-lib-elements-prompt-js | step brief done
+2026-12-23T17:24:49+05:30 | Fixer | test-lib-elements-prompt-js | step fix start
+2026-12-23T17:24:49+05:30 | Planner | test-lib-elements-prompt-js | brief: Create tests that exercise all branches and edge cases in lib/elements/prompt.js to increase its test coverage without changing its behavior.
+2026-12-23T17:24:55+05:30 | Fixer | test-lib-elements-prompt-js | Tirion resumes session sess_7695a43db726d0a2
+2026-12-23T17:25:40+05:30 | Fixer | test-lib-elements-prompt-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T17:25:41+05:30 | Fixer | test-lib-elements-prompt-js | committed a67313f7918b
+2026-12-23T17:25:41+05:30 | Fixer | test-lib-elements-prompt-js | step fix done
+2026-12-23T17:25:41+05:30 | Inspector | test-lib-elements-prompt-js | step inspect start
+2026-12-23T17:25:45+05:30 | Inspector | test-lib-elements-prompt-js | model=openai/gpt-oss-120b status=200 tokens=1798 input=1743 output=40 remaining requests=77
+2026-12-23T17:25:45+05:30 | Inspector | test-lib-elements-prompt-js | approved a67313f7918b: The added test file only introduces new tests to increase coverage without modifying existing code behavior, meeting the brief.
+2026-12-23T17:25:45+05:30 | Inspector | test-lib-elements-prompt-js | step inspect done
+2026-12-23T17:25:45+05:30 | Gatekeeper | test-lib-elements-prompt-js | step publish start
+2026-12-23T17:25:50+05:30 | Gatekeeper | test-lib-elements-prompt-js | opened PR #34
+2026-12-23T17:25:50+05:30 | Gatekeeper | test-lib-elements-prompt-js | step publish done
+2026-12-23T17:25:50+05:30 | Gatekeeper | test-lib-elements-prompt-js | step gate start
+2026-12-23T17:25:51+05:30 | Gatekeeper | test-lib-elements-prompt-js | gate: waiting for SonarQube check, CI check
+2026-12-23T17:26:58+05:30 | Gatekeeper | test-lib-elements-prompt-js | gate: merge, SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T17:26:58+05:30 | Gatekeeper | test-lib-elements-prompt-js | step gate done
+2026-12-23T17:26:58+05:30 | Gatekeeper | test-lib-elements-prompt-js | step settle start
+2026-12-23T17:27:01+05:30 | Gatekeeper | test-lib-elements-prompt-js | merged PR #34 at a67313f7918b
+2026-12-23T17:27:01+05:30 | Gatekeeper | test-lib-elements-prompt-js | step settle done
+2026-12-23T17:27:01+05:30 | Crew | test-lib-elements-prompt-js | step record start
+2026-12-23T17:27:01+05:30 | Crew | test-lib-elements-prompt-js | outcome merged: SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T17:27:01+05:30 | Crew | test-lib-elements-prompt-js | step record done
+2026-12-23T17:27:01+05:30 | Crew | test-lib-elements-prompt-js | attempt 2 ended: merged
+2026-12-23T17:27:02+05:30 | Scout | - | found 0 open issues and 15 low-coverage files
+2026-12-23T17:27:02+05:30 | Scout | test-lib-util-wrap-js | next job: coverage in lib/util/wrap.js
+2026-12-23T17:27:02+05:30 | Crew | test-lib-util-wrap-js | step claim start
+2026-12-23T17:27:04+05:30 | Crew | test-lib-util-wrap-js | attempt 1 of 3 on lib/util/wrap.js, main is d6234bb75333
+2026-12-23T17:27:04+05:30 | Crew | test-lib-util-wrap-js | step claim done
+2026-12-23T17:27:04+05:30 | Planner | test-lib-util-wrap-js | step brief start
+2026-12-23T17:27:05+05:30 | Planner | test-lib-util-wrap-js | model=openai/gpt-oss-120b status=200 tokens=480 input=356 output=101 remaining requests=76
+2026-12-23T17:27:05+05:30 | Planner | test-lib-util-wrap-js | step brief done
+2026-12-23T17:27:05+05:30 | Fixer | test-lib-util-wrap-js | step fix start
+2026-12-23T17:27:05+05:30 | Planner | test-lib-util-wrap-js | brief: Create new test cases that exercise all branches and edge cases of lib/util/wrap.js to raise its test coverage.
+2026-12-23T17:27:08+05:30 | Fixer | test-lib-util-wrap-js | Tirion starts
+2026-12-23T17:28:27+05:30 | Fixer | test-lib-util-wrap-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T17:28:27+05:30 | Fixer | test-lib-util-wrap-js | committed 2c142aa73c8a
+2026-12-23T17:28:27+05:30 | Fixer | test-lib-util-wrap-js | step fix done
+2026-12-23T17:28:27+05:30 | Inspector | test-lib-util-wrap-js | step inspect start
+2026-12-23T17:28:32+05:30 | Inspector | test-lib-util-wrap-js | model=openai/gpt-oss-120b status=200 tokens=1141 input=1072 output=52 remaining requests=75
+2026-12-23T17:28:32+05:30 | Inspector | test-lib-util-wrap-js | approved 2c142aa73c8a: The diff only adds new test cases for lib/util/wrap.js, exercising various branches and edge cases as requested, without altering existing code. It meets the brief.
+2026-12-23T17:28:32+05:30 | Inspector | test-lib-util-wrap-js | step inspect done
+2026-12-23T17:28:32+05:30 | Gatekeeper | test-lib-util-wrap-js | step publish start
+2026-12-23T17:28:36+05:30 | Gatekeeper | test-lib-util-wrap-js | opened PR #35
+2026-12-23T17:28:36+05:30 | Gatekeeper | test-lib-util-wrap-js | step publish done
+2026-12-23T17:28:36+05:30 | Gatekeeper | test-lib-util-wrap-js | step gate start
+2026-12-23T17:28:37+05:30 | Gatekeeper | test-lib-util-wrap-js | gate: waiting for SonarQube check, CI check
+2026-12-23T17:29:35+05:30 | Crew | - | heartbeat
+2026-12-23T17:29:44+05:30 | Gatekeeper | test-lib-util-wrap-js | gate: merge, SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T17:29:44+05:30 | Gatekeeper | test-lib-util-wrap-js | step gate done
+2026-12-23T17:29:44+05:30 | Gatekeeper | test-lib-util-wrap-js | step settle start
+2026-12-23T17:29:47+05:30 | Gatekeeper | test-lib-util-wrap-js | merged PR #35 at 2c142aa73c8a
+2026-12-23T17:29:47+05:30 | Gatekeeper | test-lib-util-wrap-js | step settle done
+2026-12-23T17:29:47+05:30 | Crew | test-lib-util-wrap-js | step record start
+2026-12-23T17:29:47+05:30 | Crew | test-lib-util-wrap-js | outcome merged: SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T17:29:47+05:30 | Crew | test-lib-util-wrap-js | step record done
+2026-12-23T17:29:47+05:30 | Crew | test-lib-util-wrap-js | attempt 1 ended: merged
+2026-12-23T17:29:48+05:30 | Scout | - | found 0 open issues and 14 low-coverage files
+2026-12-23T17:29:48+05:30 | Scout | test-lib-dateparts-year-js | next job: coverage in lib/dateparts/year.js
+2026-12-23T17:29:48+05:30 | Crew | test-lib-dateparts-year-js | step claim start
+2026-12-23T17:29:50+05:30 | Crew | test-lib-dateparts-year-js | attempt 1 of 3 on lib/dateparts/year.js, main is 1ca0a6745c43
+2026-12-23T17:29:50+05:30 | Crew | test-lib-dateparts-year-js | step claim done
+2026-12-23T17:29:50+05:30 | Planner | test-lib-dateparts-year-js | step brief start
+2026-12-23T17:29:51+05:30 | Planner | test-lib-dateparts-year-js | model=openai/gpt-oss-120b status=200 tokens=764 input=613 output=105 remaining requests=74
+2026-12-23T17:29:51+05:30 | Planner | test-lib-dateparts-year-js | step brief done
+2026-12-23T17:29:51+05:30 | Fixer | test-lib-dateparts-year-js | step fix start
+2026-12-23T17:29:51+05:30 | Planner | test-lib-dateparts-year-js | brief: Create tests that exercise all branches and edge cases of the functions in lib/dateparts/year.js to increase its test coverage.
+2026-12-23T17:29:55+05:30 | Fixer | test-lib-dateparts-year-js | Tirion starts
+2026-12-23T17:30:43+05:30 | Fixer | test-lib-dateparts-year-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T17:30:43+05:30 | Fixer | test-lib-dateparts-year-js | committed c45b0f716b68
+2026-12-23T17:30:43+05:30 | Fixer | test-lib-dateparts-year-js | step fix done
+2026-12-23T17:30:43+05:30 | Inspector | test-lib-dateparts-year-js | step inspect start
+2026-12-23T17:30:48+05:30 | Inspector | test-lib-dateparts-year-js | model=openai/gpt-oss-120b status=200 tokens=1178 input=1116 output=47 remaining requests=73
+2026-12-23T17:30:48+05:30 | Inspector | test-lib-dateparts-year-js | approved c45b0f716b68: The diff only adds new tests covering all branches and edge cases of lib/dateparts/year.js without modifying existing code, satisfying the coverage rule.
+2026-12-23T17:30:48+05:30 | Inspector | test-lib-dateparts-year-js | step inspect done
+2026-12-23T17:30:48+05:30 | Gatekeeper | test-lib-dateparts-year-js | step publish start
+2026-12-23T17:30:53+05:30 | Gatekeeper | test-lib-dateparts-year-js | opened PR #36
+2026-12-23T17:30:53+05:30 | Gatekeeper | test-lib-dateparts-year-js | step publish done
+2026-12-23T17:30:53+05:30 | Gatekeeper | test-lib-dateparts-year-js | step gate start
+2026-12-23T17:30:54+05:30 | Gatekeeper | test-lib-dateparts-year-js | gate: waiting for SonarQube check, CI check
+2026-12-23T17:32:02+05:30 | Gatekeeper | test-lib-dateparts-year-js | gate: merge, SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T17:32:02+05:30 | Gatekeeper | test-lib-dateparts-year-js | step gate done
+2026-12-23T17:32:02+05:30 | Gatekeeper | test-lib-dateparts-year-js | step settle start
+2026-12-23T17:32:05+05:30 | Gatekeeper | test-lib-dateparts-year-js | merged PR #36 at c45b0f716b68
+2026-12-23T17:32:05+05:30 | Gatekeeper | test-lib-dateparts-year-js | step settle done
+2026-12-23T17:32:05+05:30 | Crew | test-lib-dateparts-year-js | step record start
+2026-12-23T17:32:05+05:30 | Crew | test-lib-dateparts-year-js | outcome merged: SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T17:32:05+05:30 | Crew | test-lib-dateparts-year-js | step record done
+2026-12-23T17:32:05+05:30 | Crew | test-lib-dateparts-year-js | attempt 1 ended: merged
+2026-12-23T17:32:06+05:30 | Scout | - | found 0 open issues and 13 low-coverage files
+2026-12-23T17:32:06+05:30 | Scout | test-lib-dateparts-datepart-js | next job: coverage in lib/dateparts/datepart.js
+2026-12-23T17:32:06+05:30 | Crew | test-lib-dateparts-datepart-js | step claim start
+2026-12-23T17:32:08+05:30 | Crew | test-lib-dateparts-datepart-js | attempt 1 of 3 on lib/dateparts/datepart.js, main is ad07279becc5
+2026-12-23T17:32:08+05:30 | Crew | test-lib-dateparts-datepart-js | step claim done
+2026-12-23T17:32:08+05:30 | Planner | test-lib-dateparts-datepart-js | step brief start
+2026-12-23T17:32:09+05:30 | Planner | test-lib-dateparts-datepart-js | model=openai/gpt-oss-120b status=200 tokens=495 input=360 output=98 remaining requests=72
+2026-12-23T17:32:09+05:30 | Planner | test-lib-dateparts-datepart-js | step brief done
+2026-12-23T17:32:09+05:30 | Fixer | test-lib-dateparts-datepart-js | step fix start
+2026-12-23T17:32:09+05:30 | Planner | test-lib-dateparts-datepart-js | brief: Create tests that exercise all branches and edge cases in lib/dateparts/datepart.js to increase its coverage.
+2026-12-23T17:32:12+05:30 | Fixer | test-lib-dateparts-datepart-js | Tirion starts
+2026-12-23T17:33:05+05:30 | Fixer | test-lib-dateparts-datepart-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T17:33:05+05:30 | Fixer | test-lib-dateparts-datepart-js | committed 69a075808577
+2026-12-23T17:33:05+05:30 | Fixer | test-lib-dateparts-datepart-js | step fix done
+2026-12-23T17:33:05+05:30 | Inspector | test-lib-dateparts-datepart-js | step inspect start
+2026-12-23T17:33:10+05:30 | Inspector | test-lib-dateparts-datepart-js | model=openai/gpt-oss-120b status=200 tokens=1280 input=1227 output=38 remaining requests=71
+2026-12-23T17:33:10+05:30 | Inspector | test-lib-dateparts-datepart-js | approved 69a075808577: The change only adds new test cases to increase coverage without modifying production code, fulfilling the brief.
+2026-12-23T17:33:10+05:30 | Inspector | test-lib-dateparts-datepart-js | step inspect done
+2026-12-23T17:33:10+05:30 | Gatekeeper | test-lib-dateparts-datepart-js | step publish start
+2026-12-23T17:33:15+05:30 | Gatekeeper | test-lib-dateparts-datepart-js | opened PR #37
+2026-12-23T17:33:15+05:30 | Gatekeeper | test-lib-dateparts-datepart-js | step publish done
+2026-12-23T17:33:15+05:30 | Gatekeeper | test-lib-dateparts-datepart-js | step gate start
+2026-12-23T17:33:16+05:30 | Gatekeeper | test-lib-dateparts-datepart-js | gate: waiting for SonarQube check, CI check
+2026-12-23T17:34:29+05:30 | Gatekeeper | test-lib-dateparts-datepart-js | gate: merge, SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T17:34:29+05:30 | Gatekeeper | test-lib-dateparts-datepart-js | step gate done
+2026-12-23T17:34:29+05:30 | Gatekeeper | test-lib-dateparts-datepart-js | step settle start
+2026-12-23T17:34:35+05:30 | Crew | - | heartbeat
+2026-12-23T17:34:44+05:30 | Gatekeeper | test-lib-dateparts-datepart-js | merged PR #37 at 69a075808577
+2026-12-23T17:34:44+05:30 | Gatekeeper | test-lib-dateparts-datepart-js | step settle done
+2026-12-23T17:34:44+05:30 | Crew | test-lib-dateparts-datepart-js | step record start
+2026-12-23T17:34:44+05:30 | Crew | test-lib-dateparts-datepart-js | outcome merged: SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T17:34:44+05:30 | Crew | test-lib-dateparts-datepart-js | step record done
+2026-12-23T17:34:44+05:30 | Crew | test-lib-dateparts-datepart-js | attempt 1 ended: merged
+2026-12-23T17:34:46+05:30 | Scout | - | found 0 open issues and 12 low-coverage files
+2026-12-23T17:34:46+05:30 | Scout | test-lib-dateparts-day-js | next job: coverage in lib/dateparts/day.js
+2026-12-23T17:34:46+05:30 | Crew | test-lib-dateparts-day-js | step claim start
+2026-12-23T17:34:47+05:30 | Crew | test-lib-dateparts-day-js | attempt 1 of 3 on lib/dateparts/day.js, main is 19b3acbcc7c1
+2026-12-23T17:34:47+05:30 | Crew | test-lib-dateparts-day-js | step claim done
+2026-12-23T17:34:47+05:30 | Planner | test-lib-dateparts-day-js | step brief start
+2026-12-23T17:34:48+05:30 | Planner | test-lib-dateparts-day-js | model=openai/gpt-oss-120b status=200 tokens=487 input=357 output=92 remaining requests=70
+2026-12-23T17:34:48+05:30 | Planner | test-lib-dateparts-day-js | step brief done
+2026-12-23T17:34:48+05:30 | Fixer | test-lib-dateparts-day-js | step fix start
+2026-12-23T17:34:48+05:30 | Planner | test-lib-dateparts-day-js | brief: Create tests that exercise all functions and edge cases in lib/dateparts/day.js to raise its test coverage.
+2026-12-23T17:34:52+05:30 | Fixer | test-lib-dateparts-day-js | Tirion starts
+2026-12-23T17:36:03+05:30 | Fixer | test-lib-dateparts-day-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T17:36:03+05:30 | Fixer | test-lib-dateparts-day-js | committed d498072a3d63
+2026-12-23T17:36:03+05:30 | Fixer | test-lib-dateparts-day-js | step fix done
+2026-12-23T17:36:03+05:30 | Inspector | test-lib-dateparts-day-js | step inspect start
+2026-12-23T17:36:08+05:30 | Inspector | test-lib-dateparts-day-js | model=openai/gpt-oss-120b status=200 tokens=1610 input=1522 output=64 remaining requests=69
+2026-12-23T17:36:08+05:30 | Inspector | test-lib-dateparts-day-js | approved d498072a3d63: The diff only adds new test cases for lib/dateparts/day.js without modifying implementation. The tests target all functions and edge cases as described, aligning with the brief to improve coverage. No behavior changes or hidden issues are introduced.
+2026-12-23T17:36:09+05:30 | Inspector | test-lib-dateparts-day-js | step inspect done
+2026-12-23T17:36:09+05:30 | Gatekeeper | test-lib-dateparts-day-js | step publish start
+2026-12-23T17:36:13+05:30 | Gatekeeper | test-lib-dateparts-day-js | opened PR #38
+2026-12-23T17:36:13+05:30 | Gatekeeper | test-lib-dateparts-day-js | step publish done
+2026-12-23T17:36:13+05:30 | Gatekeeper | test-lib-dateparts-day-js | step gate start
+2026-12-23T17:36:14+05:30 | Gatekeeper | test-lib-dateparts-day-js | gate: waiting for SonarQube check, CI check
+2026-12-23T17:37:22+05:30 | Gatekeeper | test-lib-dateparts-day-js | gate: merge, SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T17:37:22+05:30 | Gatekeeper | test-lib-dateparts-day-js | step gate done
+2026-12-23T17:37:22+05:30 | Gatekeeper | test-lib-dateparts-day-js | step settle start
+2026-12-23T17:37:26+05:30 | Gatekeeper | test-lib-dateparts-day-js | merged PR #38 at d498072a3d63
+2026-12-23T17:37:26+05:30 | Gatekeeper | test-lib-dateparts-day-js | step settle done
+2026-12-23T17:37:26+05:30 | Crew | test-lib-dateparts-day-js | step record start
+2026-12-23T17:37:26+05:30 | Crew | test-lib-dateparts-day-js | outcome merged: SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T17:37:26+05:30 | Crew | test-lib-dateparts-day-js | step record done
+2026-12-23T17:37:26+05:30 | Crew | test-lib-dateparts-day-js | attempt 1 ended: merged
+2026-12-23T17:37:27+05:30 | Scout | - | found 0 open issues and 11 low-coverage files
+2026-12-23T17:37:27+05:30 | Scout | test-lib-util-figures-js | next job: coverage in lib/util/figures.js
+2026-12-23T17:37:27+05:30 | Crew | test-lib-util-figures-js | step claim start
+2026-12-23T17:37:28+05:30 | Crew | test-lib-util-figures-js | attempt 1 of 3 on lib/util/figures.js, main is 2ddf28c80bf7
+2026-12-23T17:37:28+05:30 | Crew | test-lib-util-figures-js | step claim done
+2026-12-23T17:37:28+05:30 | Planner | test-lib-util-figures-js | step brief start
+2026-12-23T17:37:29+05:30 | Planner | test-lib-util-figures-js | model=openai/gpt-oss-120b status=200 tokens=492 input=360 output=91 remaining requests=68
+2026-12-23T17:37:29+05:30 | Planner | test-lib-util-figures-js | step brief done
+2026-12-23T17:37:29+05:30 | Fixer | test-lib-util-figures-js | step fix start
+2026-12-23T17:37:29+05:30 | Planner | test-lib-util-figures-js | brief: Create tests that exercise all branches and edge cases in lib/util/figures.js to raise its test coverage.
+2026-12-23T17:37:34+05:30 | Fixer | test-lib-util-figures-js | Tirion starts
+2026-12-23T17:38:54+05:30 | Fixer | test-lib-util-figures-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T17:38:54+05:30 | Fixer | test-lib-util-figures-js | committed bd0c7be71792
+2026-12-23T17:38:54+05:30 | Fixer | test-lib-util-figures-js | step fix done
+2026-12-23T17:38:54+05:30 | Inspector | test-lib-util-figures-js | step inspect start
+2026-12-23T17:38:59+05:30 | Inspector | test-lib-util-figures-js | model=openai/gpt-oss-120b status=200 tokens=1128 input=1074 output=37 remaining requests=67
+2026-12-23T17:38:59+05:30 | Inspector | test-lib-util-figures-js | approved bd0c7be71792: The change only adds new tests to increase coverage without modifying production code, fulfilling the brief.
+2026-12-23T17:38:59+05:30 | Inspector | test-lib-util-figures-js | step inspect done
+2026-12-23T17:38:59+05:30 | Gatekeeper | test-lib-util-figures-js | step publish start
+2026-12-23T17:39:04+05:30 | Gatekeeper | test-lib-util-figures-js | opened PR #39
+2026-12-23T17:39:04+05:30 | Gatekeeper | test-lib-util-figures-js | step publish done
+2026-12-23T17:39:04+05:30 | Gatekeeper | test-lib-util-figures-js | step gate start
+2026-12-23T17:39:05+05:30 | Gatekeeper | test-lib-util-figures-js | gate: waiting for SonarQube check, CI check
+2026-12-23T17:39:35+05:30 | Crew | - | heartbeat
+2026-12-23T17:40:11+05:30 | Gatekeeper | test-lib-util-figures-js | gate: waiting for CI check
+2026-12-23T17:40:29+05:30 | Gatekeeper | test-lib-util-figures-js | gate: merge, SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T17:40:29+05:30 | Gatekeeper | test-lib-util-figures-js | step gate done
+2026-12-23T17:40:29+05:30 | Gatekeeper | test-lib-util-figures-js | step settle start
+2026-12-23T17:40:32+05:30 | Gatekeeper | test-lib-util-figures-js | merged PR #39 at bd0c7be71792
+2026-12-23T17:40:32+05:30 | Gatekeeper | test-lib-util-figures-js | step settle done
+2026-12-23T17:40:32+05:30 | Crew | test-lib-util-figures-js | step record start
+2026-12-23T17:40:32+05:30 | Crew | test-lib-util-figures-js | outcome merged: SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T17:40:32+05:30 | Crew | test-lib-util-figures-js | step record done
+2026-12-23T17:40:32+05:30 | Crew | test-lib-util-figures-js | attempt 1 ended: merged
+2026-12-23T17:40:33+05:30 | Scout | - | found 0 open issues and 10 low-coverage files
+2026-12-23T17:40:33+05:30 | Scout | test-lib-dateparts-month-js | next job: coverage in lib/dateparts/month.js
+2026-12-23T17:40:33+05:30 | Crew | test-lib-dateparts-month-js | step claim start
+2026-12-23T17:40:35+05:30 | Crew | test-lib-dateparts-month-js | attempt 1 of 3 on lib/dateparts/month.js, main is 82d3d44b6262
+2026-12-23T17:40:35+05:30 | Crew | test-lib-dateparts-month-js | step claim done
+2026-12-23T17:40:35+05:30 | Planner | test-lib-dateparts-month-js | step brief start
+2026-12-23T17:40:35+05:30 | Planner | test-lib-dateparts-month-js | model=openai/gpt-oss-120b status=200 tokens=480 input=357 output=94 remaining requests=66
+2026-12-23T17:40:35+05:30 | Planner | test-lib-dateparts-month-js | step brief done
+2026-12-23T17:40:35+05:30 | Fixer | test-lib-dateparts-month-js | step fix start
+2026-12-23T17:40:35+05:30 | Planner | test-lib-dateparts-month-js | brief: Create tests that exercise all branches and edge cases in lib/dateparts/month.js to increase its coverage.
+2026-12-23T17:40:39+05:30 | Fixer | test-lib-dateparts-month-js | Tirion starts
+2026-12-23T17:41:23+05:30 | Fixer | test-lib-dateparts-month-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T17:41:23+05:30 | Fixer | test-lib-dateparts-month-js | committed dc3e709b3a36
+2026-12-23T17:41:23+05:30 | Fixer | test-lib-dateparts-month-js | step fix done
+2026-12-23T17:41:23+05:30 | Inspector | test-lib-dateparts-month-js | step inspect start
+2026-12-23T17:41:29+05:30 | Inspector | test-lib-dateparts-month-js | model=openai/gpt-oss-120b status=200 tokens=1461 input=1399 output=48 remaining requests=65
+2026-12-23T17:41:29+05:30 | Inspector | test-lib-dateparts-month-js | approved dc3e709b3a36: The diff only adds new test files exercising all branches and edge cases of lib/dateparts/month.js, without modifying existing code, matching the brief.
+2026-12-23T17:41:29+05:30 | Inspector | test-lib-dateparts-month-js | step inspect done
+2026-12-23T17:41:29+05:30 | Gatekeeper | test-lib-dateparts-month-js | step publish start
+2026-12-23T17:41:33+05:30 | Gatekeeper | test-lib-dateparts-month-js | opened PR #40
+2026-12-23T17:41:33+05:30 | Gatekeeper | test-lib-dateparts-month-js | step publish done
+2026-12-23T17:41:33+05:30 | Gatekeeper | test-lib-dateparts-month-js | step gate start
+2026-12-23T17:41:34+05:30 | Gatekeeper | test-lib-dateparts-month-js | gate: waiting for SonarQube check, CI check
+2026-12-23T17:42:41+05:30 | Gatekeeper | test-lib-dateparts-month-js | gate: merge, SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T17:42:41+05:30 | Gatekeeper | test-lib-dateparts-month-js | step gate done
+2026-12-23T17:42:41+05:30 | Gatekeeper | test-lib-dateparts-month-js | step settle start
+2026-12-23T17:42:45+05:30 | Gatekeeper | test-lib-dateparts-month-js | merged PR #40 at dc3e709b3a36
+2026-12-23T17:42:45+05:30 | Gatekeeper | test-lib-dateparts-month-js | step settle done
+2026-12-23T17:42:45+05:30 | Crew | test-lib-dateparts-month-js | step record start
+2026-12-23T17:42:45+05:30 | Crew | test-lib-dateparts-month-js | outcome merged: SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T17:42:45+05:30 | Crew | test-lib-dateparts-month-js | step record done
+2026-12-23T17:42:45+05:30 | Crew | test-lib-dateparts-month-js | attempt 1 ended: merged
+2026-12-23T17:42:46+05:30 | Scout | - | found 0 open issues and 9 low-coverage files
+2026-12-23T17:42:46+05:30 | Scout | test-lib-elements-autocompleteMultiselect-js | next job: coverage in lib/elements/autocompleteMultiselect.js
+2026-12-23T17:42:46+05:30 | Crew | test-lib-elements-autocompleteMultiselect-js | step claim start
+2026-12-23T17:42:49+05:30 | Crew | test-lib-elements-autocompleteMultiselect-js | attempt 1 of 3 on lib/elements/autocompleteMultiselect.js, main is 4dfe6bf07187
+2026-12-23T17:42:49+05:30 | Crew | test-lib-elements-autocompleteMultiselect-js | step claim done
+2026-12-23T17:42:49+05:30 | Planner | test-lib-elements-autocompleteMultiselect-js | step brief start
+2026-12-23T17:42:50+05:30 | Planner | test-lib-elements-autocompleteMultiselect-js | model=openai/gpt-oss-120b status=200 tokens=487 input=365 output=103 remaining requests=64
+2026-12-23T17:42:50+05:30 | Planner | test-lib-elements-autocompleteMultiselect-js | step brief done
+2026-12-23T17:42:50+05:30 | Fixer | test-lib-elements-autocompleteMultiselect-js | step fix start
+2026-12-23T17:42:50+05:30 | Planner | test-lib-elements-autocompleteMultiselect-js | brief: Create tests that exercise the various branches and edge cases in autocompleteMultiselect.js to raise its code coverage.
+2026-12-23T17:42:56+05:30 | Fixer | test-lib-elements-autocompleteMultiselect-js | Tirion starts
+2026-12-23T17:44:35+05:30 | Crew | - | heartbeat
+2026-12-23T17:44:48+05:30 | Fixer | test-lib-elements-autocompleteMultiselect-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T17:44:48+05:30 | Fixer | test-lib-elements-autocompleteMultiselect-js | committed 4ffa3f621399
+2026-12-23T17:44:48+05:30 | Fixer | test-lib-elements-autocompleteMultiselect-js | step fix done
+2026-12-23T17:44:48+05:30 | Inspector | test-lib-elements-autocompleteMultiselect-js | step inspect start
+2026-12-23T17:44:58+05:30 | Inspector | test-lib-elements-autocompleteMultiselect-js | model=openai/gpt-oss-120b status=200 tokens=732 input=678 output=38 remaining requests=63
+2026-12-23T17:44:58+05:30 | Inspector | test-lib-elements-autocompleteMultiselect-js | approved 4ffa3f621399: The diff only adds new tests to increase coverage without altering existing code behavior, fulfilling the brief.
+2026-12-23T17:44:58+05:30 | Inspector | test-lib-elements-autocompleteMultiselect-js | step inspect done
+2026-12-23T17:44:58+05:30 | Gatekeeper | test-lib-elements-autocompleteMultiselect-js | step publish start
+2026-12-23T17:45:24+05:30 | Gatekeeper | test-lib-elements-autocompleteMultiselect-js | opened PR #41
+2026-12-23T17:45:24+05:30 | Gatekeeper | test-lib-elements-autocompleteMultiselect-js | step publish done
+2026-12-23T17:45:24+05:30 | Gatekeeper | test-lib-elements-autocompleteMultiselect-js | step gate start
+2026-12-23T17:45:32+05:30 | Gatekeeper | test-lib-elements-autocompleteMultiselect-js | gate: waiting for SonarQube check, CI check
+2026-12-23T17:46:36+05:30 | Gatekeeper | test-lib-elements-autocompleteMultiselect-js | gate: merge, SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T17:46:36+05:30 | Gatekeeper | test-lib-elements-autocompleteMultiselect-js | step gate done
+2026-12-23T17:46:36+05:30 | Gatekeeper | test-lib-elements-autocompleteMultiselect-js | step settle start
+2026-12-23T17:46:40+05:30 | Gatekeeper | test-lib-elements-autocompleteMultiselect-js | merged PR #41 at 4ffa3f621399
+2026-12-23T17:46:40+05:30 | Gatekeeper | test-lib-elements-autocompleteMultiselect-js | step settle done
+2026-12-23T17:46:40+05:30 | Crew | test-lib-elements-autocompleteMultiselect-js | step record start
+2026-12-23T17:46:40+05:30 | Crew | test-lib-elements-autocompleteMultiselect-js | outcome merged: SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T17:46:40+05:30 | Crew | test-lib-elements-autocompleteMultiselect-js | step record done
+2026-12-23T17:46:40+05:30 | Crew | test-lib-elements-autocompleteMultiselect-js | attempt 1 ended: merged
+2026-12-23T17:46:40+05:30 | Scout | - | found 0 open issues and 8 low-coverage files
+2026-12-23T17:46:40+05:30 | Scout | test-lib-elements-number-js | next job: coverage in lib/elements/number.js
+2026-12-23T17:46:40+05:30 | Crew | test-lib-elements-number-js | step claim start
+2026-12-23T17:46:42+05:30 | Crew | test-lib-elements-number-js | attempt 1 of 3 on lib/elements/number.js, main is 157d91a2a191
+2026-12-23T17:46:42+05:30 | Crew | test-lib-elements-number-js | step claim done
+2026-12-23T17:46:42+05:30 | Planner | test-lib-elements-number-js | step brief start
+2026-12-23T17:46:42+05:30 | Planner | test-lib-elements-number-js | model=openai/gpt-oss-120b status=200 tokens=505 input=358 output=96 remaining requests=62
+2026-12-23T17:46:42+05:30 | Planner | test-lib-elements-number-js | step brief done
+2026-12-23T17:46:42+05:30 | Fixer | test-lib-elements-number-js | step fix start
+2026-12-23T17:46:43+05:30 | Planner | test-lib-elements-number-js | brief: Write tests that cover all branches and edge cases in lib/elements/number.js to increase its test coverage.
+2026-12-23T17:46:57+05:30 | Fixer | test-lib-elements-number-js | Tirion starts
+2026-12-23T17:48:19+05:30 | Fixer | test-lib-elements-number-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T17:48:19+05:30 | Fixer | test-lib-elements-number-js | committed b9b4efdcc61a
+2026-12-23T17:48:19+05:30 | Fixer | test-lib-elements-number-js | step fix done
+2026-12-23T17:48:19+05:30 | Inspector | test-lib-elements-number-js | step inspect start
+2026-12-23T17:48:30+05:30 | Inspector | test-lib-elements-number-js | model=openai/gpt-oss-120b status=200 tokens=785 input=696 output=50 remaining requests=61
+2026-12-23T17:48:30+05:30 | Inspector | test-lib-elements-number-js | approved b9b4efdcc61a: The diff only adds new tests that exercise additional branches and edge cases in lib/elements/number.js without modifying production code, fulfilling the coverage improvement request.
+2026-12-23T17:48:30+05:30 | Inspector | test-lib-elements-number-js | step inspect done
+2026-12-23T17:48:30+05:30 | Gatekeeper | test-lib-elements-number-js | step publish start
+2026-12-23T17:48:50+05:30 | Gatekeeper | test-lib-elements-number-js | opened PR #42
+2026-12-23T17:48:50+05:30 | Gatekeeper | test-lib-elements-number-js | step publish done
+2026-12-23T17:48:50+05:30 | Gatekeeper | test-lib-elements-number-js | step gate start
+2026-12-23T17:48:58+05:30 | Gatekeeper | test-lib-elements-number-js | gate: waiting for SonarQube check, CI check
+2026-12-23T17:49:35+05:30 | Crew | - | heartbeat
+2026-12-23T17:50:24+05:30 | Gatekeeper | test-lib-elements-number-js | gate: merge, SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T17:50:24+05:30 | Gatekeeper | test-lib-elements-number-js | step gate done
+2026-12-23T17:50:24+05:30 | Gatekeeper | test-lib-elements-number-js | step settle start
+2026-12-23T17:50:39+05:30 | Gatekeeper | test-lib-elements-number-js | merged PR #42 at b9b4efdcc61a
+2026-12-23T17:50:39+05:30 | Gatekeeper | test-lib-elements-number-js | step settle done
+2026-12-23T17:50:39+05:30 | Crew | test-lib-elements-number-js | step record start
+2026-12-23T17:50:39+05:30 | Crew | test-lib-elements-number-js | outcome merged: SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T17:50:39+05:30 | Crew | test-lib-elements-number-js | step record done
+2026-12-23T17:50:39+05:30 | Crew | test-lib-elements-number-js | attempt 1 ended: merged
+2026-12-23T17:50:48+05:30 | Scout | - | found 0 open issues and 8 low-coverage files
+2026-12-23T17:50:48+05:30 | Scout | test-lib-elements-select-js | next job: coverage in lib/elements/select.js
+2026-12-23T17:50:48+05:30 | Crew | test-lib-elements-select-js | step claim start
+2026-12-23T17:50:57+05:30 | Crew | test-lib-elements-select-js | attempt 1 of 3 on lib/elements/select.js, main is 6dff67b28f2a
+2026-12-23T17:50:57+05:30 | Crew | test-lib-elements-select-js | step claim done
+2026-12-23T17:50:57+05:30 | Planner | test-lib-elements-select-js | step brief start
+2026-12-23T17:51:03+05:30 | Planner | test-lib-elements-select-js | model=openai/gpt-oss-120b status=200 tokens=494 input=356 output=82 remaining requests=60
+2026-12-23T17:51:03+05:30 | Planner | test-lib-elements-select-js | step brief done
+2026-12-23T17:51:03+05:30 | Fixer | test-lib-elements-select-js | step fix start
+2026-12-23T17:51:03+05:30 | Planner | test-lib-elements-select-js | brief: Create additional tests for lib/elements/select.js that cover untested branches and edge cases, ensuring behavior remains unchanged.
+2026-12-23T17:51:21+05:30 | Fixer | test-lib-elements-select-js | Tirion starts
+2026-12-23T17:52:32+05:30 | Fixer | test-lib-elements-select-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T17:52:32+05:30 | Fixer | test-lib-elements-select-js | committed 89879fcb9fc7
+2026-12-23T17:52:32+05:30 | Fixer | test-lib-elements-select-js | step fix done
+2026-12-23T17:52:32+05:30 | Inspector | test-lib-elements-select-js | step inspect start
+2026-12-23T17:52:37+05:30 | Inspector | test-lib-elements-select-js | model=openai/gpt-oss-120b status=200 tokens=892 input=830 output=46 remaining requests=59
+2026-12-23T17:52:37+05:30 | Inspector | test-lib-elements-select-js | approved 89879fcb9fc7: The changes only add tests to increase coverage for lib/elements/select.js without modifying the source code or its behavior, satisfying the brief.
+2026-12-23T17:52:37+05:30 | Inspector | test-lib-elements-select-js | step inspect done
+2026-12-23T17:52:37+05:30 | Gatekeeper | test-lib-elements-select-js | step publish start
+2026-12-23T17:52:42+05:30 | Gatekeeper | test-lib-elements-select-js | opened PR #43
+2026-12-23T17:52:42+05:30 | Gatekeeper | test-lib-elements-select-js | step publish done
+2026-12-23T17:52:42+05:30 | Gatekeeper | test-lib-elements-select-js | step gate start
+2026-12-23T17:52:43+05:30 | Gatekeeper | test-lib-elements-select-js | gate: waiting for SonarQube check, CI check
+2026-12-23T17:53:50+05:30 | Gatekeeper | test-lib-elements-select-js | gate: merge, SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T17:53:50+05:30 | Gatekeeper | test-lib-elements-select-js | step gate done
+2026-12-23T17:53:50+05:30 | Gatekeeper | test-lib-elements-select-js | step settle start
+2026-12-23T17:53:53+05:30 | Gatekeeper | test-lib-elements-select-js | merged PR #43 at 89879fcb9fc7
+2026-12-23T17:53:53+05:30 | Gatekeeper | test-lib-elements-select-js | step settle done
+2026-12-23T17:53:53+05:30 | Crew | test-lib-elements-select-js | step record start
+2026-12-23T17:53:53+05:30 | Crew | test-lib-elements-select-js | outcome merged: SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T17:53:53+05:30 | Crew | test-lib-elements-select-js | step record done
+2026-12-23T17:53:53+05:30 | Crew | test-lib-elements-select-js | attempt 1 ended: merged
+2026-12-23T17:53:54+05:30 | Scout | - | found 0 open issues and 8 low-coverage files
+2026-12-23T17:53:54+05:30 | Scout | test-lib-elements-date-js | next job: coverage in lib/elements/date.js
+2026-12-23T17:53:54+05:30 | Crew | test-lib-elements-date-js | step claim start
+2026-12-23T17:53:56+05:30 | Crew | test-lib-elements-date-js | attempt 1 of 3 on lib/elements/date.js, main is b6d59d7fc29b
+2026-12-23T17:53:56+05:30 | Crew | test-lib-elements-date-js | step claim done
+2026-12-23T17:53:56+05:30 | Planner | test-lib-elements-date-js | step brief start
+2026-12-23T17:53:57+05:30 | Planner | test-lib-elements-date-js | model=openai/gpt-oss-120b status=200 tokens=740 input=612 output=100 remaining requests=58
+2026-12-23T17:53:57+05:30 | Planner | test-lib-elements-date-js | step brief done
+2026-12-23T17:53:57+05:30 | Fixer | test-lib-elements-date-js | step fix start
+2026-12-23T17:53:57+05:30 | Planner | test-lib-elements-date-js | brief: Create tests that exercise all branches and edge cases in lib/elements/date.js to increase its code coverage.
+2026-12-23T17:54:01+05:30 | Fixer | test-lib-elements-date-js | Tirion starts
+2026-12-23T17:54:35+05:30 | Crew | - | heartbeat
+2026-12-23T17:55:27+05:30 | Fixer | test-lib-elements-date-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T17:55:27+05:30 | Fixer | test-lib-elements-date-js | step fix done
+2026-12-23T17:55:27+05:30 | Inspector | test-lib-elements-date-js | step inspect start
+2026-12-23T17:55:27+05:30 | Inspector | test-lib-elements-date-js | step inspect done
+2026-12-23T17:55:27+05:30 | Gatekeeper | test-lib-elements-date-js | step publish start
+2026-12-23T17:55:27+05:30 | Gatekeeper | test-lib-elements-date-js | step publish done
+2026-12-23T17:55:27+05:30 | Gatekeeper | test-lib-elements-date-js | step gate start
+2026-12-23T17:55:27+05:30 | Gatekeeper | test-lib-elements-date-js | step gate done
+2026-12-23T17:55:27+05:30 | Gatekeeper | test-lib-elements-date-js | step settle start
+2026-12-23T17:55:27+05:30 | Gatekeeper | test-lib-elements-date-js | step settle done
+2026-12-23T17:55:27+05:30 | Crew | test-lib-elements-date-js | step record start
+2026-12-23T17:55:27+05:30 | Crew | test-lib-elements-date-js | outcome rejected: Tirion changed nothing
+2026-12-23T17:55:27+05:30 | Crew | test-lib-elements-date-js | step record done
+2026-12-23T17:55:27+05:30 | Crew | test-lib-elements-date-js | attempt 1 ended: rejected
+2026-12-23T17:55:27+05:30 | Crew | test-lib-elements-date-js | step claim start
+2026-12-23T17:55:30+05:30 | Crew | test-lib-elements-date-js | attempt 2 of 3 on lib/elements/date.js, main is b6d59d7fc29b
+2026-12-23T17:55:30+05:30 | Crew | test-lib-elements-date-js | step claim done
+2026-12-23T17:55:30+05:30 | Planner | test-lib-elements-date-js | step brief start
+2026-12-23T17:55:30+05:30 | Planner | test-lib-elements-date-js | step brief done
+2026-12-23T17:55:30+05:30 | Fixer | test-lib-elements-date-js | step fix start
+2026-12-23T17:55:30+05:30 | Planner | test-lib-elements-date-js | brief: Create tests that exercise all branches and edge cases in lib/elements/date.js to increase its code coverage.
+2026-12-23T17:55:34+05:30 | Fixer | test-lib-elements-date-js | Tirion resumes session sess_2010618ac51afa68
+2026-12-23T17:56:12+05:30 | Fixer | test-lib-elements-date-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T17:56:12+05:30 | Fixer | test-lib-elements-date-js | committed 8323eb7b627a
+2026-12-23T17:56:12+05:30 | Fixer | test-lib-elements-date-js | step fix done
+2026-12-23T17:56:12+05:30 | Inspector | test-lib-elements-date-js | step inspect start
+2026-12-23T17:56:17+05:30 | Inspector | test-lib-elements-date-js | model=openai/gpt-oss-120b status=200 tokens=749 input=673 output=48 remaining requests=57
+2026-12-23T17:56:17+05:30 | Inspector | test-lib-elements-date-js | approved 8323eb7b627a: The diff adds comprehensive tests covering edge cases for lib/elements/date.js, increasing branch coverage without altering production code. It aligns with the brief.
+2026-12-23T17:56:17+05:30 | Inspector | test-lib-elements-date-js | step inspect done
+2026-12-23T17:56:17+05:30 | Gatekeeper | test-lib-elements-date-js | step publish start
+2026-12-23T17:56:22+05:30 | Gatekeeper | test-lib-elements-date-js | opened PR #44
+2026-12-23T17:56:22+05:30 | Gatekeeper | test-lib-elements-date-js | step publish done
+2026-12-23T17:56:22+05:30 | Gatekeeper | test-lib-elements-date-js | step gate start
+2026-12-23T17:56:23+05:30 | Gatekeeper | test-lib-elements-date-js | gate: waiting for SonarQube check, CI check
+2026-12-23T17:57:31+05:30 | Gatekeeper | test-lib-elements-date-js | gate: merge, SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T17:57:31+05:30 | Gatekeeper | test-lib-elements-date-js | step gate done
+2026-12-23T17:57:31+05:30 | Gatekeeper | test-lib-elements-date-js | step settle start
+2026-12-23T17:57:35+05:30 | Gatekeeper | test-lib-elements-date-js | merged PR #44 at 8323eb7b627a
+2026-12-23T17:57:35+05:30 | Gatekeeper | test-lib-elements-date-js | step settle done
+2026-12-23T17:57:35+05:30 | Crew | test-lib-elements-date-js | step record start
+2026-12-23T17:57:35+05:30 | Crew | test-lib-elements-date-js | outcome merged: SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T17:57:35+05:30 | Crew | test-lib-elements-date-js | step record done
+2026-12-23T17:57:35+05:30 | Crew | test-lib-elements-date-js | attempt 2 ended: merged
+2026-12-23T17:57:35+05:30 | Scout | - | found 0 open issues and 7 low-coverage files
+2026-12-23T17:57:35+05:30 | Scout | test-lib-elements-multiselect-js | next job: coverage in lib/elements/multiselect.js
+2026-12-23T17:57:35+05:30 | Crew | test-lib-elements-multiselect-js | step claim start
+2026-12-23T17:57:37+05:30 | Crew | test-lib-elements-multiselect-js | attempt 1 of 3 on lib/elements/multiselect.js, main is 3103b331d719
+2026-12-23T17:57:37+05:30 | Crew | test-lib-elements-multiselect-js | step claim done
+2026-12-23T17:57:37+05:30 | Planner | test-lib-elements-multiselect-js | step brief start
+2026-12-23T17:57:38+05:30 | Planner | test-lib-elements-multiselect-js | model=openai/gpt-oss-120b status=200 tokens=504 input=362 output=111 remaining requests=56
+2026-12-23T17:57:38+05:30 | Planner | test-lib-elements-multiselect-js | step brief done
+2026-12-23T17:57:38+05:30 | Fixer | test-lib-elements-multiselect-js | step fix start
+2026-12-23T17:57:38+05:30 | Planner | test-lib-elements-multiselect-js | brief: Create additional unit tests for lib/elements/multiselect.js that exercise untested branches and edge cases to increase coverage.
+2026-12-23T17:57:44+05:30 | Fixer | test-lib-elements-multiselect-js | Tirion starts
+2026-12-23T17:58:42+05:30 | Fixer | test-lib-elements-multiselect-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T17:58:43+05:30 | Fixer | test-lib-elements-multiselect-js | committed 1902d3e22d35
+2026-12-23T17:58:43+05:30 | Fixer | test-lib-elements-multiselect-js | step fix done
+2026-12-23T17:58:43+05:30 | Inspector | test-lib-elements-multiselect-js | step inspect start
+2026-12-23T17:58:47+05:30 | Inspector | test-lib-elements-multiselect-js | model=openai/gpt-oss-120b status=200 tokens=1175 input=1102 output=56 remaining requests=55
+2026-12-23T17:58:47+05:30 | Inspector | test-lib-elements-multiselect-js | approved 1902d3e22d35: The diff only adds new test cases to increase coverage as requested, without altering existing code behavior. It aligns with the brief to improve test coverage for lib/elements/multiselect.js.
+2026-12-23T17:58:47+05:30 | Inspector | test-lib-elements-multiselect-js | step inspect done
+2026-12-23T17:58:47+05:30 | Gatekeeper | test-lib-elements-multiselect-js | step publish start
+2026-12-23T17:58:52+05:30 | Gatekeeper | test-lib-elements-multiselect-js | opened PR #45
+2026-12-23T17:58:52+05:30 | Gatekeeper | test-lib-elements-multiselect-js | step publish done
+2026-12-23T17:58:52+05:30 | Gatekeeper | test-lib-elements-multiselect-js | step gate start
+2026-12-23T17:58:53+05:30 | Gatekeeper | test-lib-elements-multiselect-js | gate: waiting for SonarQube check, CI check
+2026-12-23T17:59:35+05:30 | Crew | - | heartbeat
+2026-12-23T17:59:43+05:30 | Gatekeeper | test-lib-elements-multiselect-js | gate: merge, SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T17:59:43+05:30 | Gatekeeper | test-lib-elements-multiselect-js | step gate done
+2026-12-23T17:59:43+05:30 | Gatekeeper | test-lib-elements-multiselect-js | step settle start
+2026-12-23T17:59:47+05:30 | Gatekeeper | test-lib-elements-multiselect-js | merged PR #45 at 1902d3e22d35
+2026-12-23T17:59:47+05:30 | Gatekeeper | test-lib-elements-multiselect-js | step settle done
+2026-12-23T17:59:47+05:30 | Crew | test-lib-elements-multiselect-js | step record start
+2026-12-23T17:59:47+05:30 | Crew | test-lib-elements-multiselect-js | outcome merged: SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T17:59:47+05:30 | Crew | test-lib-elements-multiselect-js | step record done
+2026-12-23T17:59:47+05:30 | Crew | test-lib-elements-multiselect-js | attempt 1 ended: merged
+2026-12-23T17:59:48+05:30 | Scout | - | found 0 open issues and 7 low-coverage files
+2026-12-23T17:59:48+05:30 | Scout | - | queue empty; scanning again in 600s
+2026-12-23T18:04:35+05:30 | Crew | - | heartbeat
+2026-12-23T18:09:35+05:30 | Crew | - | heartbeat
+2026-12-23T18:09:49+05:30 | Scout | - | found 0 open issues and 7 low-coverage files
+2026-12-23T18:09:49+05:30 | Scout | - | queue empty; scanning again in 600s
+2026-12-23T18:14:35+05:30 | Crew | - | heartbeat
+2026-12-23T18:19:35+05:30 | Crew | - | heartbeat
+2026-12-23T18:19:50+05:30 | Scout | - | found 0 open issues and 7 low-coverage files
+2026-12-23T18:19:50+05:30 | Scout | - | queue empty; scanning again in 600s
+2026-12-23T18:24:35+05:30 | Crew | - | heartbeat
+2026-12-23T18:29:35+05:30 | Crew | - | heartbeat
+2026-12-23T18:29:51+05:30 | Scout | - | found 0 open issues and 7 low-coverage files
+2026-12-23T18:29:51+05:30 | Scout | - | queue empty; scanning again in 600s
+2026-12-23T18:34:35+05:30 | Crew | - | heartbeat
+2026-12-23T18:39:35+05:30 | Crew | - | heartbeat
+2026-12-23T18:39:52+05:30 | Scout | - | found 0 open issues and 7 low-coverage files
+2026-12-23T18:39:52+05:30 | Scout | - | queue empty; scanning again in 600s
+2026-12-23T18:44:35+05:30 | Crew | - | heartbeat
+2026-12-23T18:49:35+05:30 | Crew | - | heartbeat
+2026-12-23T18:49:53+05:30 | Scout | - | found 0 open issues and 7 low-coverage files
+2026-12-23T18:49:53+05:30 | Scout | - | queue empty; scanning again in 600s
+2026-12-23T18:54:35+05:30 | Crew | - | heartbeat
+2026-12-23T18:59:35+05:30 | Crew | - | heartbeat
+2026-12-23T18:59:54+05:30 | Scout | - | found 0 open issues and 7 low-coverage files
+2026-12-23T18:59:54+05:30 | Scout | - | queue empty; scanning again in 600s
+2026-12-23T19:04:35+05:30 | Crew | - | heartbeat
+2026-12-23T19:09:35+05:30 | Crew | - | heartbeat
+2026-12-23T19:09:56+05:30 | Scout | - | found 0 open issues and 7 low-coverage files
+2026-12-23T19:09:56+05:30 | Scout | - | queue empty; scanning again in 600s
+2026-12-23T19:14:35+05:30 | Crew | - | heartbeat
+2026-12-23T19:19:35+05:30 | Crew | - | heartbeat
+2026-12-23T19:19:57+05:30 | Scout | - | found 0 open issues and 7 low-coverage files
+2026-12-23T19:19:57+05:30 | Scout | - | queue empty; scanning again in 600s
+2026-12-23T19:24:35+05:30 | Crew | - | heartbeat
+2026-12-23T19:29:35+05:30 | Crew | - | heartbeat
+2026-12-23T19:29:59+05:30 | Scout | - | found 0 open issues and 7 low-coverage files
+2026-12-23T19:29:59+05:30 | Scout | - | queue empty; scanning again in 600s
+2026-12-23T19:34:35+05:30 | Crew | - | heartbeat
+2026-12-23T19:39:35+05:30 | Crew | - | heartbeat
+2026-12-23T19:40:01+05:30 | Scout | - | found 0 open issues and 7 low-coverage files
+2026-12-23T19:40:01+05:30 | Scout | - | queue empty; scanning again in 600s
+2026-12-23T19:44:35+05:30 | Crew | - | heartbeat
+2026-12-23T19:49:35+05:30 | Crew | - | heartbeat
+2026-12-23T19:50:02+05:30 | Scout | - | found 0 open issues and 7 low-coverage files
+2026-12-23T19:50:02+05:30 | Scout | - | queue empty; scanning again in 600s
+2026-12-23T19:54:35+05:30 | Crew | - | heartbeat
+2026-12-23T19:59:35+05:30 | Crew | - | heartbeat
+2026-12-23T20:00:03+05:30 | Scout | - | found 0 open issues and 7 low-coverage files
+2026-12-23T20:00:03+05:30 | Scout | - | queue empty; scanning again in 600s
+2026-12-23T20:04:35+05:30 | Crew | - | heartbeat
+2026-12-23T20:09:35+05:30 | Crew | - | heartbeat
+2026-12-23T20:10:04+05:30 | Scout | - | found 0 open issues and 7 low-coverage files
+2026-12-23T20:10:04+05:30 | Scout | - | queue empty; scanning again in 600s
+2026-12-23T20:14:35+05:30 | Crew | - | heartbeat
+2026-12-23T20:19:35+05:30 | Crew | - | heartbeat
+2026-12-23T20:20:05+05:30 | Scout | - | found 0 open issues and 7 low-coverage files
+2026-12-23T20:20:05+05:30 | Scout | - | queue empty; scanning again in 600s
+2026-12-23T20:24:35+05:30 | Crew | - | heartbeat
+2026-12-23T20:29:36+05:30 | Crew | - | heartbeat
+2026-12-23T20:30:06+05:30 | Scout | - | found 0 open issues and 7 low-coverage files
+2026-12-23T20:30:06+05:30 | Scout | - | queue empty; scanning again in 600s
+2026-12-23T20:34:36+05:30 | Crew | - | heartbeat
+2026-12-23T20:39:36+05:30 | Crew | - | heartbeat
+2026-12-23T20:40:10+05:30 | Scout | - | found 0 open issues and 7 low-coverage files
+2026-12-23T20:40:10+05:30 | Scout | - | queue empty; scanning again in 600s
+2026-12-23T20:44:36+05:30 | Crew | - | heartbeat
+2026-12-23T20:49:36+05:30 | Crew | - | heartbeat
+2026-12-23T20:50:11+05:30 | Scout | - | found 0 open issues and 7 low-coverage files
+2026-12-23T20:50:11+05:30 | Scout | - | queue empty; scanning again in 600s
+2026-12-23T20:54:36+05:30 | Crew | - | heartbeat
+2026-12-23T20:59:36+05:30 | Crew | - | heartbeat
+2026-12-23T21:00:12+05:30 | Scout | - | found 0 open issues and 7 low-coverage files
+2026-12-23T21:00:12+05:30 | Scout | - | queue empty; scanning again in 600s
+2026-12-23T21:04:36+05:30 | Crew | - | heartbeat
+2026-12-23T21:09:36+05:30 | Crew | - | heartbeat
+2026-12-23T21:10:13+05:30 | Scout | - | found 0 open issues and 7 low-coverage files
+2026-12-23T21:10:13+05:30 | Scout | - | queue empty; scanning again in 600s
+2026-12-23T21:14:36+05:30 | Crew | - | heartbeat
+2026-12-23T21:19:36+05:30 | Crew | - | heartbeat
+2026-12-23T21:20:14+05:30 | Scout | - | found 0 open issues and 7 low-coverage files
+2026-12-23T21:20:14+05:30 | Scout | - | queue empty; scanning again in 600s
+2026-12-23T21:24:36+05:30 | Crew | - | heartbeat
+2026-12-23T21:29:36+05:30 | Crew | - | heartbeat
+2026-12-23T21:30:15+05:30 | Scout | - | found 0 open issues and 7 low-coverage files
+2026-12-23T21:30:15+05:30 | Scout | - | queue empty; scanning again in 600s
+2026-12-23T21:34:36+05:30 | Crew | - | heartbeat
+2026-12-23T21:39:36+05:30 | Crew | - | heartbeat
+2026-12-23T21:40:17+05:30 | Scout | - | found 0 open issues and 7 low-coverage files
+2026-12-23T21:40:17+05:30 | Scout | - | queue empty; scanning again in 600s
+2026-12-23T21:44:36+05:30 | Crew | - | heartbeat
+2026-12-23T21:49:36+05:30 | Crew | - | heartbeat
+2026-12-23T21:50:18+05:30 | Scout | - | found 0 open issues and 7 low-coverage files
+2026-12-23T21:50:18+05:30 | Scout | - | queue empty; scanning again in 600s
+2026-12-23T21:54:36+05:30 | Crew | - | heartbeat
+2026-12-23T21:59:36+05:30 | Crew | - | heartbeat
+2026-12-23T22:00:19+05:30 | Scout | - | found 0 open issues and 7 low-coverage files
+2026-12-23T22:00:19+05:30 | Scout | - | queue empty; scanning again in 600s
+2026-12-23T22:04:36+05:30 | Crew | - | heartbeat
+2026-12-23T22:09:36+05:30 | Crew | - | heartbeat
+2026-12-23T22:10:20+05:30 | Scout | - | found 0 open issues and 7 low-coverage files
+2026-12-23T22:10:20+05:30 | Scout | - | queue empty; scanning again in 600s
+2026-12-23T22:14:36+05:30 | Crew | - | heartbeat
+2026-12-23T22:19:36+05:30 | Crew | - | heartbeat
+2026-12-23T22:20:21+05:30 | Scout | - | found 0 open issues and 7 low-coverage files
+2026-12-23T22:20:21+05:30 | Scout | - | queue empty; scanning again in 600s
+2026-12-23T22:24:36+05:30 | Crew | - | heartbeat
+2026-12-23T22:29:36+05:30 | Crew | - | heartbeat
+2026-12-23T22:30:23+05:30 | Scout | - | found 0 open issues and 7 low-coverage files
+2026-12-23T22:30:23+05:30 | Scout | - | queue empty; scanning again in 552.226s
+2026-12-23T22:34:36+05:30 | Crew | - | heartbeat
+2026-12-23T22:39:36+05:30 | Crew | - | heartbeat
+2026-12-23T22:39:37+05:30 | Scout | - | found 0 open issues and 7 low-coverage files
+2026-12-23T22:39:37+05:30 | Crew | - | no work left: the night is done
+2026-12-23T22:39:38+05:30 | Reporter | - | model=openai/gpt-oss-120b status=200 tokens=224 input=139 output=16 remaining requests=73
+2026-12-23T22:39:38+05:30 | Reporter | - | wrote morning-report.md
