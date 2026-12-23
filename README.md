@@ -64,12 +64,12 @@ npm run plug-test
 
 The test kills the crew with `SIGKILL` in each of the eight steps, restarts it, and checks that no finished step ran twice. GitHub, SonarQube, Tirion and the model are stand-ins here. The crew, git and the kill are real. Run it on Windows: the clean-up of a leftover Tirion uses Windows tools, so that one test out of 14 fails on Linux.
 
-## Results so far
+## Results
 
-| | Before | After night 1, trials included |
-| --- | --- | --- |
-| Open SonarQube issues in `prompts` | 19 | 0 |
-| Test coverage in `prompts` | 48.6% | 93.9% |
+| | Before | After night 1, trials included | After run 2 |
+| --- | --- | --- | --- |
+| Open SonarQube issues in `prompts` | 19 | 0 | 0 |
+| Test coverage in `prompts` | 48.6% | 93.9% | 99.5% |
 
 **Trials, 23 December.** Three jobs, run one at a time, merged as pull requests [1](https://github.com/SofDev007/prompts/pull/1), [2](https://github.com/SofDev007/prompts/pull/2) and [3](https://github.com/SofDev007/prompts/pull/3).
 
@@ -81,7 +81,13 @@ The test kills the crew with `SIGKILL` in each of the eight steps, restarts it, 
 - Its [morning report](runs/2026-12-23T02-20-15/morning-report.md) says "Restarts: 0" and doesn't mention the early stop, because the crew counts only what is in its own log. I closed that run by hand the next afternoon.
 
 <!-- run-2 -->
-**Run 2, 23 December, started 16:39 IST.** This is the 6-hour run. It is still going, and its log and results will be added here when it ends.
+**Run 2, 23 December, 16:39 to 22:39 IST. The full 6 hours, without a restart.**
+
+- 32 attempts on 23 jobs. 21 merged ([25](https://github.com/SofDev007/prompts/pull/25) to [45](https://github.com/SofDev007/prompts/pull/45)), all of them added tests. Night 1 had already closed every open issue.
+- 11 attempts were refused, counting the last try on each of the 2 parked jobs. Five were over the 150-line limit, five had tests that couldn't be proven by breaking the code, and in one Tirion changed nothing.
+- The fixing took 1 hour 20 minutes. The queue was empty at 17:59, and for the rest of the 6 hours the crew scanned SonarQube about every 10 minutes and found no new work.
+- The laptop's lid was closed at about 19:35 and it slept on and off for under two minutes. The crew carried on by itself.
+- Its [log](runs/2026-12-23T16-39-35/night-shift.log) and [morning report](runs/2026-12-23T16-39-35/morning-report.md) are in the repo.
 <!-- /run-2 -->
 
 Reports show a cost of $0.00 because Tirion reports no cost on a Claude subscription. The usage is not free.
