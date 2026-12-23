@@ -77,8 +77,8 @@ The test kills the crew with `SIGKILL` in each of the eight steps, restarts it, 
 
 - 50 attempts on 25 jobs. 21 merged ([4](https://github.com/SofDev007/prompts/pull/4) to [24](https://github.com/SofDev007/prompts/pull/24)): 14 issue fixes and 7 sets of tests.
 - 25 attempts were refused and 4 jobs were parked.
-- It ran for 2 hours 42 minutes, not the 6 we planned. The laptop lost charger power at 04:21 and went to sleep, and the crew stopped when it woke for a moment at 05:02. By then the queue had been empty since 03:48.
-- Its [morning report](runs/2026-12-23T02-20-15/morning-report.md) says "Restarts: 0" and doesn't mention the early stop, because the crew counts only what is in its own log. We closed that run by hand the next afternoon.
+- It ran for 2 hours 42 minutes, not the planned 6. The laptop lost charger power at 04:21 and went to sleep, and the crew stopped when it woke for a moment at 05:02. By then the queue had been empty since 03:48.
+- Its [morning report](runs/2026-12-23T02-20-15/morning-report.md) says "Restarts: 0" and doesn't mention the early stop, because the crew counts only what is in its own log. I closed that run by hand the next afternoon.
 
 <!-- run-2 -->
 **Run 2, 23 December, started 16:39 IST.** This is the 6-hour run. It is still going, and its log and results will be added here when it ends.
@@ -130,12 +130,12 @@ A tip from night 1: keep the charger in and turn sleep off.
 - **SonarQube** checks each push. When it found issues in the crew's own code, Tirion fixed them in commits that name the rule, such as [`998e55b`](https://github.com/SofDev007/night_agents/commit/998e55b), [`08dc449`](https://github.com/SofDev007/night_agents/commit/08dc449) and [`faea78b`](https://github.com/SofDev007/night_agents/commit/faea78b).
 - At commit `9390a8e` the quality gate passes with 96.4% coverage, 0 bugs, 0 vulnerabilities and 1 open issue.
 
-**Other AI tools used.** Claude wrote the spec, the acceptance tests in `acceptance/` and the stand-ins in `stand-ins/`. It also helped with reviews, debugging, longer CI time limits, the script that starts the crew on our laptop, this README and the demo video. Inside Tirion we used Claude and ChatGPT models. The Planner, Inspector and Reporter ran on open models hosted by Groq.
+**Other AI tools used.** Claude wrote the spec, the acceptance tests in `acceptance/` and the stand-ins in `stand-ins/`. It also helped with reviews, debugging, longer CI time limits, the script that starts the crew on the laptop, this README and the demo video. Inside Tirion I used Claude and ChatGPT models. The Planner, Inspector and Reporter ran on open models hosted by Groq.
 
 ## Known limits
 
 - It runs one job at a time, on Windows only.
-- If a scan loses the network, the crew stops. For run 2 our start script starts it again, and it resumes the same run.
+- If a scan loses the network, the crew stops. For run 2 the start script starts it again, and it resumes the same run.
 - `weak-tests: no suitable mutation` parks files with nothing to break on purpose, such as a file that only re-exports others.
 
 ## License
