@@ -1,0 +1,1400 @@
+2026-12-23T02:20:15+05:30 | Crew | - | night crew 9390a8e89b7f on SofDev007/prompts; Planner, Inspector and Reporter use openai/gpt-oss-120b; Fixer is Tirion
+2026-12-23T02:20:16+05:30 | Scout | - | found 17 open issues and 13 low-coverage files
+2026-12-23T02:20:16+05:30 | Scout | issue-AaKfK_8bh3OA-4qSKBwA | next job: javascript:S7773 in lib/elements/autocomplete.js
+2026-12-23T02:20:16+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwA | step claim start
+2026-12-23T02:20:20+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwA | attempt 1 of 3 on lib/elements/autocomplete.js, main is 1130cc53cb27
+2026-12-23T02:20:20+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwA | step claim done
+2026-12-23T02:20:20+05:30 | Planner | issue-AaKfK_8bh3OA-4qSKBwA | step brief start
+2026-12-23T02:20:21+05:30 | Planner | issue-AaKfK_8bh3OA-4qSKBwA | model=openai/gpt-oss-120b status=200 tokens=1410 input=1308 output=73 remaining requests=95
+2026-12-23T02:20:21+05:30 | Planner | issue-AaKfK_8bh3OA-4qSKBwA | step brief done
+2026-12-23T02:20:21+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBwA | step fix start
+2026-12-23T02:20:21+05:30 | Planner | issue-AaKfK_8bh3OA-4qSKBwA | brief: Replace parseInt with Number.parseInt in the fallback setter.
+2026-12-23T02:20:26+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBwA | Tirion starts
+2026-12-23T02:21:03+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBwA | Tirion completed (exit 0), cost $0.00
+2026-12-23T02:21:04+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBwA | committed 975d704234c0
+2026-12-23T02:21:04+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBwA | step fix done
+2026-12-23T02:21:04+05:30 | Inspector | issue-AaKfK_8bh3OA-4qSKBwA | step inspect start
+2026-12-23T02:21:05+05:30 | Inspector | issue-AaKfK_8bh3OA-4qSKBwA | model=openai/gpt-oss-120b status=200 tokens=457 input=360 output=47 remaining requests=94
+2026-12-23T02:21:05+05:30 | Inspector | issue-AaKfK_8bh3OA-4qSKBwA | approved 975d704234c0: The diff correctly replaces parseInt with Number.parseInt in the fallback setter, preserving original logic and behavior, satisfying the rule without altering functionality.
+2026-12-23T02:21:05+05:30 | Inspector | issue-AaKfK_8bh3OA-4qSKBwA | step inspect done
+2026-12-23T02:21:05+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwA | step publish start
+2026-12-23T02:21:09+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwA | opened PR #4
+2026-12-23T02:21:09+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwA | step publish done
+2026-12-23T02:21:09+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwA | step gate start
+2026-12-23T02:21:10+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwA | gate: waiting for SonarQube check, CI check
+2026-12-23T02:22:16+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwA | gate: waiting for SonarQube check, CI check
+2026-12-23T02:22:33+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwA | gate: merge, SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T02:22:33+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwA | step gate done
+2026-12-23T02:22:33+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwA | step settle start
+2026-12-23T02:22:37+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwA | merged PR #4 at 975d704234c0
+2026-12-23T02:22:37+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwA | step settle done
+2026-12-23T02:22:37+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwA | step record start
+2026-12-23T02:22:37+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwA | outcome merged: SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T02:22:37+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwA | step record done
+2026-12-23T02:22:37+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwA | attempt 1 ended: merged
+2026-12-23T02:22:37+05:30 | Scout | - | found 17 open issues and 13 low-coverage files
+2026-12-23T02:22:37+05:30 | Scout | issue-AaKfK_8bh3OA-4qSKBwB | next job: javascript:S7773 in lib/elements/autocomplete.js
+2026-12-23T02:22:37+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwB | step claim start
+2026-12-23T02:22:39+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwB | attempt 1 of 3 on lib/elements/autocomplete.js, main is 06bdd8bb6947
+2026-12-23T02:22:39+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwB | step claim done
+2026-12-23T02:22:39+05:30 | Planner | issue-AaKfK_8bh3OA-4qSKBwB | step brief start
+2026-12-23T02:22:39+05:30 | Planner | issue-AaKfK_8bh3OA-4qSKBwB | model=openai/gpt-oss-120b status=200 tokens=1415 input=1310 output=80 remaining requests=93
+2026-12-23T02:22:39+05:30 | Planner | issue-AaKfK_8bh3OA-4qSKBwB | step brief done
+2026-12-23T02:22:39+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBwB | step fix start
+2026-12-23T02:22:39+05:30 | Planner | issue-AaKfK_8bh3OA-4qSKBwB | brief: Replace parseInt with Number.parseInt to satisfy the rule while keeping the same functionality.
+2026-12-23T02:22:45+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBwB | Tirion starts
+2026-12-23T02:23:19+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBwB | Tirion failed (exit 1), cost $0.00
+2026-12-23T02:23:19+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBwB | step fix done
+2026-12-23T02:23:19+05:30 | Inspector | issue-AaKfK_8bh3OA-4qSKBwB | step inspect start
+2026-12-23T02:23:19+05:30 | Inspector | issue-AaKfK_8bh3OA-4qSKBwB | step inspect done
+2026-12-23T02:23:19+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwB | step publish start
+2026-12-23T02:23:19+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwB | step publish done
+2026-12-23T02:23:19+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwB | step gate start
+2026-12-23T02:23:19+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwB | step gate done
+2026-12-23T02:23:19+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwB | step settle start
+2026-12-23T02:23:19+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwB | step settle done
+2026-12-23T02:23:19+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwB | step record start
+2026-12-23T02:23:19+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwB | outcome rejected: Tirion failed: tirion: session sess_b9cf57cca8065761 tool: grep, parseInt tool: read_slice, lib/elements/autocomplete.js tool: read_slice, package.json tool: shell, git status --short; git log --oneline -5 -- lib/elements/autocomplete.js; git log --oneline -3; git blame -L 57,59 lib/elements/autocomplete.js; git diff HEAD --stat tool: shell, git status --short; git log --oneline -5 -- lib/elements/autocomplete.js; git log --oneline -3; git blame -L 57,59 lib/elements/autocomplete.js; git diff HE
+2026-12-23T02:23:19+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwB | step record done
+2026-12-23T02:23:19+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwB | attempt 1 ended: rejected
+2026-12-23T02:23:19+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwB | step claim start
+2026-12-23T02:23:20+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwB | attempt 2 of 3 on lib/elements/autocomplete.js, main is 06bdd8bb6947
+2026-12-23T02:23:20+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwB | step claim done
+2026-12-23T02:23:20+05:30 | Planner | issue-AaKfK_8bh3OA-4qSKBwB | step brief start
+2026-12-23T02:23:20+05:30 | Planner | issue-AaKfK_8bh3OA-4qSKBwB | step brief done
+2026-12-23T02:23:20+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBwB | step fix start
+2026-12-23T02:23:20+05:30 | Planner | issue-AaKfK_8bh3OA-4qSKBwB | brief: Replace parseInt with Number.parseInt to satisfy the rule while keeping the same functionality.
+2026-12-23T02:23:26+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBwB | Tirion resumes session sess_b9cf57cca8065761
+2026-12-23T02:23:48+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBwB | Tirion completed (exit 0), cost $0.00
+2026-12-23T02:23:48+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBwB | step fix done
+2026-12-23T02:23:48+05:30 | Inspector | issue-AaKfK_8bh3OA-4qSKBwB | step inspect start
+2026-12-23T02:23:48+05:30 | Inspector | issue-AaKfK_8bh3OA-4qSKBwB | step inspect done
+2026-12-23T02:23:48+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwB | step publish start
+2026-12-23T02:23:48+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwB | step publish done
+2026-12-23T02:23:48+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwB | step gate start
+2026-12-23T02:23:48+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwB | step gate done
+2026-12-23T02:23:48+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwB | step settle start
+2026-12-23T02:23:48+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwB | step settle done
+2026-12-23T02:23:48+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwB | step record start
+2026-12-23T02:23:48+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwB | outcome rejected: Tirion changed nothing
+2026-12-23T02:23:48+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwB | step record done
+2026-12-23T02:23:48+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwB | attempt 2 ended: rejected
+2026-12-23T02:23:48+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwB | step claim start
+2026-12-23T02:23:49+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwB | attempt 3 of 3 on lib/elements/autocomplete.js, main is 06bdd8bb6947
+2026-12-23T02:23:49+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwB | step claim done
+2026-12-23T02:23:49+05:30 | Planner | issue-AaKfK_8bh3OA-4qSKBwB | step brief start
+2026-12-23T02:23:49+05:30 | Planner | issue-AaKfK_8bh3OA-4qSKBwB | step brief done
+2026-12-23T02:23:49+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBwB | step fix start
+2026-12-23T02:23:49+05:30 | Planner | issue-AaKfK_8bh3OA-4qSKBwB | brief: Replace parseInt with Number.parseInt to satisfy the rule while keeping the same functionality.
+2026-12-23T02:23:56+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBwB | Tirion resumes session sess_b9cf57cca8065761
+2026-12-23T02:24:15+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBwB | Tirion completed (exit 0), cost $0.00
+2026-12-23T02:24:15+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBwB | step fix done
+2026-12-23T02:24:15+05:30 | Inspector | issue-AaKfK_8bh3OA-4qSKBwB | step inspect start
+2026-12-23T02:24:15+05:30 | Inspector | issue-AaKfK_8bh3OA-4qSKBwB | step inspect done
+2026-12-23T02:24:15+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwB | step publish start
+2026-12-23T02:24:15+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwB | step publish done
+2026-12-23T02:24:15+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwB | step gate start
+2026-12-23T02:24:15+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwB | step gate done
+2026-12-23T02:24:15+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwB | step settle start
+2026-12-23T02:24:15+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwB | step settle done
+2026-12-23T02:24:15+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwB | step record start
+2026-12-23T02:24:15+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwB | outcome parked: Tirion changed nothing
+2026-12-23T02:24:15+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwB | step record done
+2026-12-23T02:24:15+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwB | attempt 3 ended: parked
+2026-12-23T02:24:16+05:30 | Scout | - | found 15 open issues and 13 low-coverage files
+2026-12-23T02:24:16+05:30 | Scout | issue-AaKfK_7ph3OA-4qSKBv5 | next job: javascript:S7773 in lib/util/wrap.js
+2026-12-23T02:24:16+05:30 | Crew | issue-AaKfK_7ph3OA-4qSKBv5 | step claim start
+2026-12-23T02:24:18+05:30 | Crew | issue-AaKfK_7ph3OA-4qSKBv5 | attempt 1 of 3 on lib/util/wrap.js, main is 06bdd8bb6947
+2026-12-23T02:24:18+05:30 | Crew | issue-AaKfK_7ph3OA-4qSKBv5 | step claim done
+2026-12-23T02:24:18+05:30 | Planner | issue-AaKfK_7ph3OA-4qSKBv5 | step brief start
+2026-12-23T02:24:18+05:30 | Planner | issue-AaKfK_7ph3OA-4qSKBv5 | model=openai/gpt-oss-120b status=200 tokens=777 input=662 output=96 remaining requests=92
+2026-12-23T02:24:18+05:30 | Planner | issue-AaKfK_7ph3OA-4qSKBv5 | step brief done
+2026-12-23T02:24:18+05:30 | Fixer | issue-AaKfK_7ph3OA-4qSKBv5 | step fix start
+2026-12-23T02:24:18+05:30 | Planner | issue-AaKfK_7ph3OA-4qSKBv5 | brief: Use Number.parseInt instead of parseInt at line 10 and 11 to satisfy the lint rule while preserving behavior.
+2026-12-23T02:24:23+05:30 | Fixer | issue-AaKfK_7ph3OA-4qSKBv5 | Tirion starts
+2026-12-23T02:25:07+05:30 | Fixer | issue-AaKfK_7ph3OA-4qSKBv5 | Tirion failed (exit 1), cost $0.00
+2026-12-23T02:25:07+05:30 | Fixer | issue-AaKfK_7ph3OA-4qSKBv5 | step fix done
+2026-12-23T02:25:07+05:30 | Inspector | issue-AaKfK_7ph3OA-4qSKBv5 | step inspect start
+2026-12-23T02:25:07+05:30 | Inspector | issue-AaKfK_7ph3OA-4qSKBv5 | step inspect done
+2026-12-23T02:25:07+05:30 | Gatekeeper | issue-AaKfK_7ph3OA-4qSKBv5 | step publish start
+2026-12-23T02:25:07+05:30 | Gatekeeper | issue-AaKfK_7ph3OA-4qSKBv5 | step publish done
+2026-12-23T02:25:07+05:30 | Gatekeeper | issue-AaKfK_7ph3OA-4qSKBv5 | step gate start
+2026-12-23T02:25:07+05:30 | Gatekeeper | issue-AaKfK_7ph3OA-4qSKBv5 | step gate done
+2026-12-23T02:25:07+05:30 | Gatekeeper | issue-AaKfK_7ph3OA-4qSKBv5 | step settle start
+2026-12-23T02:25:07+05:30 | Gatekeeper | issue-AaKfK_7ph3OA-4qSKBv5 | step settle done
+2026-12-23T02:25:07+05:30 | Crew | issue-AaKfK_7ph3OA-4qSKBv5 | step record start
+2026-12-23T02:25:07+05:30 | Crew | issue-AaKfK_7ph3OA-4qSKBv5 | outcome rejected: Tirion failed: tirion: session sess_06f06210a881c6a8 tool: read_slice, lib/util/wrap.js tool: read_slice, package.json tool: apply_patch, lib/util/wrap.js tool: shell, npm test; "exit: $LASTEXITCODE"; git diff --stat; git status --short tool: shell, npm test; "exit: $LASTEXITCODE"; git diff --stat; git status --short, failed: exit 128 tool: shell, npm test tool: shell, npm test, failed: exit 1 permission: allowed once: the selected permission was applied tool: shell, cmd /c "npm.cmd test" tool:
+2026-12-23T02:25:07+05:30 | Crew | issue-AaKfK_7ph3OA-4qSKBv5 | step record done
+2026-12-23T02:25:07+05:30 | Crew | issue-AaKfK_7ph3OA-4qSKBv5 | attempt 1 ended: rejected
+2026-12-23T02:25:07+05:30 | Crew | issue-AaKfK_7ph3OA-4qSKBv5 | step claim start
+2026-12-23T02:25:08+05:30 | Crew | issue-AaKfK_7ph3OA-4qSKBv5 | attempt 2 of 3 on lib/util/wrap.js, main is 06bdd8bb6947
+2026-12-23T02:25:08+05:30 | Crew | issue-AaKfK_7ph3OA-4qSKBv5 | step claim done
+2026-12-23T02:25:08+05:30 | Planner | issue-AaKfK_7ph3OA-4qSKBv5 | step brief start
+2026-12-23T02:25:08+05:30 | Planner | issue-AaKfK_7ph3OA-4qSKBv5 | step brief done
+2026-12-23T02:25:08+05:30 | Fixer | issue-AaKfK_7ph3OA-4qSKBv5 | step fix start
+2026-12-23T02:25:08+05:30 | Planner | issue-AaKfK_7ph3OA-4qSKBv5 | brief: Use Number.parseInt instead of parseInt at line 10 and 11 to satisfy the lint rule while preserving behavior.
+2026-12-23T02:25:14+05:30 | Fixer | issue-AaKfK_7ph3OA-4qSKBv5 | Tirion resumes session sess_06f06210a881c6a8
+2026-12-23T02:25:15+05:30 | Crew | - | heartbeat
+2026-12-23T02:25:55+05:30 | Fixer | issue-AaKfK_7ph3OA-4qSKBv5 | Tirion completed (exit 0), cost $0.00
+2026-12-23T02:25:55+05:30 | Fixer | issue-AaKfK_7ph3OA-4qSKBv5 | committed 02e247ef7784
+2026-12-23T02:25:55+05:30 | Fixer | issue-AaKfK_7ph3OA-4qSKBv5 | step fix done
+2026-12-23T02:25:55+05:30 | Inspector | issue-AaKfK_7ph3OA-4qSKBv5 | step inspect start
+2026-12-23T02:25:57+05:30 | Inspector | issue-AaKfK_7ph3OA-4qSKBv5 | model=openai/gpt-oss-120b status=200 tokens=520 input=401 output=45 remaining requests=91
+2026-12-23T02:25:57+05:30 | Inspector | issue-AaKfK_7ph3OA-4qSKBv5 | approved 02e247ef7784: The diff replaces parseInt with Number.parseInt exactly as requested, without altering any other behavior. All tests should continue to pass.
+2026-12-23T02:25:57+05:30 | Inspector | issue-AaKfK_7ph3OA-4qSKBv5 | step inspect done
+2026-12-23T02:25:57+05:30 | Gatekeeper | issue-AaKfK_7ph3OA-4qSKBv5 | step publish start
+2026-12-23T02:26:01+05:30 | Gatekeeper | issue-AaKfK_7ph3OA-4qSKBv5 | opened PR #5
+2026-12-23T02:26:01+05:30 | Gatekeeper | issue-AaKfK_7ph3OA-4qSKBv5 | step publish done
+2026-12-23T02:26:01+05:30 | Gatekeeper | issue-AaKfK_7ph3OA-4qSKBv5 | step gate start
+2026-12-23T02:26:02+05:30 | Gatekeeper | issue-AaKfK_7ph3OA-4qSKBv5 | gate: waiting for SonarQube check, CI check
+2026-12-23T02:27:07+05:30 | Gatekeeper | issue-AaKfK_7ph3OA-4qSKBv5 | gate: waiting for SonarQube check, CI check
+2026-12-23T02:27:24+05:30 | Gatekeeper | issue-AaKfK_7ph3OA-4qSKBv5 | gate: merge, SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T02:27:24+05:30 | Gatekeeper | issue-AaKfK_7ph3OA-4qSKBv5 | step gate done
+2026-12-23T02:27:24+05:30 | Gatekeeper | issue-AaKfK_7ph3OA-4qSKBv5 | step settle start
+2026-12-23T02:27:27+05:30 | Gatekeeper | issue-AaKfK_7ph3OA-4qSKBv5 | merged PR #5 at 02e247ef7784
+2026-12-23T02:27:27+05:30 | Gatekeeper | issue-AaKfK_7ph3OA-4qSKBv5 | step settle done
+2026-12-23T02:27:27+05:30 | Crew | issue-AaKfK_7ph3OA-4qSKBv5 | step record start
+2026-12-23T02:27:27+05:30 | Crew | issue-AaKfK_7ph3OA-4qSKBv5 | outcome merged: SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T02:27:27+05:30 | Crew | issue-AaKfK_7ph3OA-4qSKBv5 | step record done
+2026-12-23T02:27:27+05:30 | Crew | issue-AaKfK_7ph3OA-4qSKBv5 | attempt 2 ended: merged
+2026-12-23T02:27:28+05:30 | Scout | - | found 15 open issues and 13 low-coverage files
+2026-12-23T02:27:28+05:30 | Scout | issue-AaKfK_7ph3OA-4qSKBv6 | next job: javascript:S7773 in lib/util/wrap.js
+2026-12-23T02:27:28+05:30 | Crew | issue-AaKfK_7ph3OA-4qSKBv6 | step claim start
+2026-12-23T02:27:29+05:30 | Crew | issue-AaKfK_7ph3OA-4qSKBv6 | attempt 1 of 3 on lib/util/wrap.js, main is 9fe1271e7f07
+2026-12-23T02:27:29+05:30 | Crew | issue-AaKfK_7ph3OA-4qSKBv6 | step claim done
+2026-12-23T02:27:29+05:30 | Planner | issue-AaKfK_7ph3OA-4qSKBv6 | step brief start
+2026-12-23T02:27:30+05:30 | Planner | issue-AaKfK_7ph3OA-4qSKBv6 | model=openai/gpt-oss-120b status=200 tokens=759 input=664 output=72 remaining requests=90
+2026-12-23T02:27:30+05:30 | Planner | issue-AaKfK_7ph3OA-4qSKBv6 | step brief done
+2026-12-23T02:27:30+05:30 | Fixer | issue-AaKfK_7ph3OA-4qSKBv6 | step fix start
+2026-12-23T02:27:30+05:30 | Planner | issue-AaKfK_7ph3OA-4qSKBv6 | brief: Swap parseInt calls to Number.parseInt to satisfy the rule.
+2026-12-23T02:27:35+05:30 | Fixer | issue-AaKfK_7ph3OA-4qSKBv6 | Tirion starts
+2026-12-23T02:28:30+05:30 | Fixer | issue-AaKfK_7ph3OA-4qSKBv6 | Tirion failed (exit 1), cost $0.00
+2026-12-23T02:28:30+05:30 | Fixer | issue-AaKfK_7ph3OA-4qSKBv6 | step fix done
+2026-12-23T02:28:30+05:30 | Inspector | issue-AaKfK_7ph3OA-4qSKBv6 | step inspect start
+2026-12-23T02:28:30+05:30 | Inspector | issue-AaKfK_7ph3OA-4qSKBv6 | step inspect done
+2026-12-23T02:28:31+05:30 | Gatekeeper | issue-AaKfK_7ph3OA-4qSKBv6 | step publish start
+2026-12-23T02:28:31+05:30 | Gatekeeper | issue-AaKfK_7ph3OA-4qSKBv6 | step publish done
+2026-12-23T02:28:31+05:30 | Gatekeeper | issue-AaKfK_7ph3OA-4qSKBv6 | step gate start
+2026-12-23T02:28:31+05:30 | Gatekeeper | issue-AaKfK_7ph3OA-4qSKBv6 | step gate done
+2026-12-23T02:28:31+05:30 | Gatekeeper | issue-AaKfK_7ph3OA-4qSKBv6 | step settle start
+2026-12-23T02:28:31+05:30 | Gatekeeper | issue-AaKfK_7ph3OA-4qSKBv6 | step settle done
+2026-12-23T02:28:31+05:30 | Crew | issue-AaKfK_7ph3OA-4qSKBv6 | step record start
+2026-12-23T02:28:31+05:30 | Crew | issue-AaKfK_7ph3OA-4qSKBv6 | outcome rejected: Tirion failed: tirion: session sess_0caf88844cdb203e tool: read_slice, lib/util/wrap.js tool: read_slice, package.json tool: shell, git status --short; git log --oneline -5 -- lib/util/wrap.js; git log --oneline -3; git diff HEAD -- lib/util/wrap.js; git blame -L 9,13 lib/util/wrap.js tool: shell, git status --short; git log --oneline -5 -- lib/util/wrap.js; git log --oneline -3; git diff HEAD -- lib/util/wrap.js; git blame -L 9,13 lib/util/wrap.js, failed: exit 128 tool: shell, npm test tool: s
+2026-12-23T02:28:31+05:30 | Crew | issue-AaKfK_7ph3OA-4qSKBv6 | step record done
+2026-12-23T02:28:31+05:30 | Crew | issue-AaKfK_7ph3OA-4qSKBv6 | attempt 1 ended: rejected
+2026-12-23T02:28:31+05:30 | Crew | issue-AaKfK_7ph3OA-4qSKBv6 | step claim start
+2026-12-23T02:28:32+05:30 | Crew | issue-AaKfK_7ph3OA-4qSKBv6 | attempt 2 of 3 on lib/util/wrap.js, main is 9fe1271e7f07
+2026-12-23T02:28:32+05:30 | Crew | issue-AaKfK_7ph3OA-4qSKBv6 | step claim done
+2026-12-23T02:28:32+05:30 | Planner | issue-AaKfK_7ph3OA-4qSKBv6 | step brief start
+2026-12-23T02:28:32+05:30 | Planner | issue-AaKfK_7ph3OA-4qSKBv6 | step brief done
+2026-12-23T02:28:32+05:30 | Fixer | issue-AaKfK_7ph3OA-4qSKBv6 | step fix start
+2026-12-23T02:28:32+05:30 | Planner | issue-AaKfK_7ph3OA-4qSKBv6 | brief: Swap parseInt calls to Number.parseInt to satisfy the rule.
+2026-12-23T02:28:37+05:30 | Fixer | issue-AaKfK_7ph3OA-4qSKBv6 | Tirion resumes session sess_0caf88844cdb203e
+2026-12-23T02:29:01+05:30 | Fixer | issue-AaKfK_7ph3OA-4qSKBv6 | Tirion completed (exit 0), cost $0.00
+2026-12-23T02:29:01+05:30 | Fixer | issue-AaKfK_7ph3OA-4qSKBv6 | step fix done
+2026-12-23T02:29:01+05:30 | Inspector | issue-AaKfK_7ph3OA-4qSKBv6 | step inspect start
+2026-12-23T02:29:01+05:30 | Inspector | issue-AaKfK_7ph3OA-4qSKBv6 | step inspect done
+2026-12-23T02:29:01+05:30 | Gatekeeper | issue-AaKfK_7ph3OA-4qSKBv6 | step publish start
+2026-12-23T02:29:01+05:30 | Gatekeeper | issue-AaKfK_7ph3OA-4qSKBv6 | step publish done
+2026-12-23T02:29:01+05:30 | Gatekeeper | issue-AaKfK_7ph3OA-4qSKBv6 | step gate start
+2026-12-23T02:29:01+05:30 | Gatekeeper | issue-AaKfK_7ph3OA-4qSKBv6 | step gate done
+2026-12-23T02:29:02+05:30 | Gatekeeper | issue-AaKfK_7ph3OA-4qSKBv6 | step settle start
+2026-12-23T02:29:02+05:30 | Gatekeeper | issue-AaKfK_7ph3OA-4qSKBv6 | step settle done
+2026-12-23T02:29:02+05:30 | Crew | issue-AaKfK_7ph3OA-4qSKBv6 | step record start
+2026-12-23T02:29:02+05:30 | Crew | issue-AaKfK_7ph3OA-4qSKBv6 | outcome rejected: Tirion changed nothing
+2026-12-23T02:29:02+05:30 | Crew | issue-AaKfK_7ph3OA-4qSKBv6 | step record done
+2026-12-23T02:29:02+05:30 | Crew | issue-AaKfK_7ph3OA-4qSKBv6 | attempt 2 ended: rejected
+2026-12-23T02:29:02+05:30 | Crew | issue-AaKfK_7ph3OA-4qSKBv6 | step claim start
+2026-12-23T02:29:03+05:30 | Crew | issue-AaKfK_7ph3OA-4qSKBv6 | attempt 3 of 3 on lib/util/wrap.js, main is 9fe1271e7f07
+2026-12-23T02:29:03+05:30 | Crew | issue-AaKfK_7ph3OA-4qSKBv6 | step claim done
+2026-12-23T02:29:03+05:30 | Planner | issue-AaKfK_7ph3OA-4qSKBv6 | step brief start
+2026-12-23T02:29:03+05:30 | Planner | issue-AaKfK_7ph3OA-4qSKBv6 | step brief done
+2026-12-23T02:29:03+05:30 | Fixer | issue-AaKfK_7ph3OA-4qSKBv6 | step fix start
+2026-12-23T02:29:03+05:30 | Planner | issue-AaKfK_7ph3OA-4qSKBv6 | brief: Swap parseInt calls to Number.parseInt to satisfy the rule.
+2026-12-23T02:29:13+05:30 | Fixer | issue-AaKfK_7ph3OA-4qSKBv6 | Tirion resumes session sess_0caf88844cdb203e
+2026-12-23T02:29:39+05:30 | Fixer | issue-AaKfK_7ph3OA-4qSKBv6 | Tirion completed (exit 0), cost $0.00
+2026-12-23T02:29:39+05:30 | Fixer | issue-AaKfK_7ph3OA-4qSKBv6 | step fix done
+2026-12-23T02:29:39+05:30 | Inspector | issue-AaKfK_7ph3OA-4qSKBv6 | step inspect start
+2026-12-23T02:29:39+05:30 | Inspector | issue-AaKfK_7ph3OA-4qSKBv6 | step inspect done
+2026-12-23T02:29:39+05:30 | Gatekeeper | issue-AaKfK_7ph3OA-4qSKBv6 | step publish start
+2026-12-23T02:29:39+05:30 | Gatekeeper | issue-AaKfK_7ph3OA-4qSKBv6 | step publish done
+2026-12-23T02:29:39+05:30 | Gatekeeper | issue-AaKfK_7ph3OA-4qSKBv6 | step gate start
+2026-12-23T02:29:39+05:30 | Gatekeeper | issue-AaKfK_7ph3OA-4qSKBv6 | step gate done
+2026-12-23T02:29:39+05:30 | Gatekeeper | issue-AaKfK_7ph3OA-4qSKBv6 | step settle start
+2026-12-23T02:29:40+05:30 | Gatekeeper | issue-AaKfK_7ph3OA-4qSKBv6 | step settle done
+2026-12-23T02:29:40+05:30 | Crew | issue-AaKfK_7ph3OA-4qSKBv6 | step record start
+2026-12-23T02:29:40+05:30 | Crew | issue-AaKfK_7ph3OA-4qSKBv6 | outcome parked: Tirion changed nothing
+2026-12-23T02:29:40+05:30 | Crew | issue-AaKfK_7ph3OA-4qSKBv6 | step record done
+2026-12-23T02:29:40+05:30 | Crew | issue-AaKfK_7ph3OA-4qSKBv6 | attempt 3 ended: parked
+2026-12-23T02:29:41+05:30 | Scout | - | found 13 open issues and 13 low-coverage files
+2026-12-23T02:29:41+05:30 | Scout | issue-AaKfK_7lh3OA-4qSKBv2 | next job: javascript:S7773 in lib/dateparts/day.js
+2026-12-23T02:29:41+05:30 | Crew | issue-AaKfK_7lh3OA-4qSKBv2 | step claim start
+2026-12-23T02:29:42+05:30 | Crew | issue-AaKfK_7lh3OA-4qSKBv2 | attempt 1 of 3 on lib/dateparts/day.js, main is 9fe1271e7f07
+2026-12-23T02:29:42+05:30 | Crew | issue-AaKfK_7lh3OA-4qSKBv2 | step claim done
+2026-12-23T02:29:42+05:30 | Planner | issue-AaKfK_7lh3OA-4qSKBv2 | step brief start
+2026-12-23T02:29:42+05:30 | Planner | issue-AaKfK_7lh3OA-4qSKBv2 | model=openai/gpt-oss-120b status=200 tokens=848 input=733 output=86 remaining requests=89
+2026-12-23T02:29:43+05:30 | Planner | issue-AaKfK_7lh3OA-4qSKBv2 | step brief done
+2026-12-23T02:29:43+05:30 | Fixer | issue-AaKfK_7lh3OA-4qSKBv2 | step fix start
+2026-12-23T02:29:43+05:30 | Planner | issue-AaKfK_7lh3OA-4qSKBv2 | brief: Replace parseInt with Number.parseInt to satisfy the rule while preserving existing functionality.
+2026-12-23T02:29:48+05:30 | Fixer | issue-AaKfK_7lh3OA-4qSKBv2 | Tirion starts
+2026-12-23T02:30:15+05:30 | Crew | - | heartbeat
+2026-12-23T02:31:07+05:30 | Fixer | issue-AaKfK_7lh3OA-4qSKBv2 | Tirion failed (exit 1), cost $0.00
+2026-12-23T02:31:07+05:30 | Fixer | issue-AaKfK_7lh3OA-4qSKBv2 | step fix done
+2026-12-23T02:31:07+05:30 | Inspector | issue-AaKfK_7lh3OA-4qSKBv2 | step inspect start
+2026-12-23T02:31:07+05:30 | Inspector | issue-AaKfK_7lh3OA-4qSKBv2 | step inspect done
+2026-12-23T02:31:07+05:30 | Gatekeeper | issue-AaKfK_7lh3OA-4qSKBv2 | step publish start
+2026-12-23T02:31:07+05:30 | Gatekeeper | issue-AaKfK_7lh3OA-4qSKBv2 | step publish done
+2026-12-23T02:31:07+05:30 | Gatekeeper | issue-AaKfK_7lh3OA-4qSKBv2 | step gate start
+2026-12-23T02:31:07+05:30 | Gatekeeper | issue-AaKfK_7lh3OA-4qSKBv2 | step gate done
+2026-12-23T02:31:07+05:30 | Gatekeeper | issue-AaKfK_7lh3OA-4qSKBv2 | step settle start
+2026-12-23T02:31:07+05:30 | Gatekeeper | issue-AaKfK_7lh3OA-4qSKBv2 | step settle done
+2026-12-23T02:31:07+05:30 | Crew | issue-AaKfK_7lh3OA-4qSKBv2 | step record start
+2026-12-23T02:31:07+05:30 | Crew | issue-AaKfK_7lh3OA-4qSKBv2 | outcome rejected: Tirion failed: tirion: session sess_f7d0b6c4cfc3c83b tool: read_slice, lib/dateparts/day.js tool: grep, parseInt|"node":|"test": tool: apply_patch, lib/dateparts/day.js tool: shell, npm test; "exit=$LASTEXITCODE"; git status --short tool: shell, npm test; "exit=$LASTEXITCODE"; git status --short, failed: exit 128 tool: shell, npm test tool: shell, npm test, failed: exit 1 permission: allowed once: the selected permission was applied tool: shell, cmd /c "npm test" permission: allowed once: the se
+2026-12-23T02:31:07+05:30 | Crew | issue-AaKfK_7lh3OA-4qSKBv2 | step record done
+2026-12-23T02:31:07+05:30 | Crew | issue-AaKfK_7lh3OA-4qSKBv2 | attempt 1 ended: rejected
+2026-12-23T02:31:07+05:30 | Crew | issue-AaKfK_7lh3OA-4qSKBv2 | step claim start
+2026-12-23T02:31:08+05:30 | Crew | issue-AaKfK_7lh3OA-4qSKBv2 | attempt 2 of 3 on lib/dateparts/day.js, main is 9fe1271e7f07
+2026-12-23T02:31:08+05:30 | Crew | issue-AaKfK_7lh3OA-4qSKBv2 | step claim done
+2026-12-23T02:31:08+05:30 | Planner | issue-AaKfK_7lh3OA-4qSKBv2 | step brief start
+2026-12-23T02:31:08+05:30 | Planner | issue-AaKfK_7lh3OA-4qSKBv2 | step brief done
+2026-12-23T02:31:08+05:30 | Fixer | issue-AaKfK_7lh3OA-4qSKBv2 | step fix start
+2026-12-23T02:31:08+05:30 | Planner | issue-AaKfK_7lh3OA-4qSKBv2 | brief: Replace parseInt with Number.parseInt to satisfy the rule while preserving existing functionality.
+2026-12-23T02:31:16+05:30 | Fixer | issue-AaKfK_7lh3OA-4qSKBv2 | Tirion resumes session sess_f7d0b6c4cfc3c83b
+2026-12-23T02:31:45+05:30 | Fixer | issue-AaKfK_7lh3OA-4qSKBv2 | Tirion completed (exit 0), cost $0.00
+2026-12-23T02:31:46+05:30 | Fixer | issue-AaKfK_7lh3OA-4qSKBv2 | committed 0a3ebe2c5b37
+2026-12-23T02:31:46+05:30 | Fixer | issue-AaKfK_7lh3OA-4qSKBv2 | step fix done
+2026-12-23T02:31:46+05:30 | Inspector | issue-AaKfK_7lh3OA-4qSKBv2 | step inspect start
+2026-12-23T02:31:47+05:30 | Inspector | issue-AaKfK_7lh3OA-4qSKBv2 | model=openai/gpt-oss-120b status=200 tokens=402 input=333 output=39 remaining requests=88
+2026-12-23T02:31:47+05:30 | Inspector | issue-AaKfK_7lh3OA-4qSKBv2 | approved 0a3ebe2c5b37: The diff only replaces parseInt with Number.parseInt as requested, preserving functionality and meeting the rule.
+2026-12-23T02:31:47+05:30 | Inspector | issue-AaKfK_7lh3OA-4qSKBv2 | step inspect done
+2026-12-23T02:31:47+05:30 | Gatekeeper | issue-AaKfK_7lh3OA-4qSKBv2 | step publish start
+2026-12-23T02:31:51+05:30 | Gatekeeper | issue-AaKfK_7lh3OA-4qSKBv2 | opened PR #6
+2026-12-23T02:31:51+05:30 | Gatekeeper | issue-AaKfK_7lh3OA-4qSKBv2 | step publish done
+2026-12-23T02:31:51+05:30 | Gatekeeper | issue-AaKfK_7lh3OA-4qSKBv2 | step gate start
+2026-12-23T02:31:52+05:30 | Gatekeeper | issue-AaKfK_7lh3OA-4qSKBv2 | gate: waiting for SonarQube check, CI check
+2026-12-23T02:32:58+05:30 | Gatekeeper | issue-AaKfK_7lh3OA-4qSKBv2 | gate: waiting for CI check
+2026-12-23T02:33:15+05:30 | Gatekeeper | issue-AaKfK_7lh3OA-4qSKBv2 | gate: merge, SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T02:33:15+05:30 | Gatekeeper | issue-AaKfK_7lh3OA-4qSKBv2 | step gate done
+2026-12-23T02:33:15+05:30 | Gatekeeper | issue-AaKfK_7lh3OA-4qSKBv2 | step settle start
+2026-12-23T02:33:19+05:30 | Gatekeeper | issue-AaKfK_7lh3OA-4qSKBv2 | merged PR #6 at 0a3ebe2c5b37
+2026-12-23T02:33:19+05:30 | Gatekeeper | issue-AaKfK_7lh3OA-4qSKBv2 | step settle done
+2026-12-23T02:33:19+05:30 | Crew | issue-AaKfK_7lh3OA-4qSKBv2 | step record start
+2026-12-23T02:33:19+05:30 | Crew | issue-AaKfK_7lh3OA-4qSKBv2 | outcome merged: SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T02:33:19+05:30 | Crew | issue-AaKfK_7lh3OA-4qSKBv2 | step record done
+2026-12-23T02:33:19+05:30 | Crew | issue-AaKfK_7lh3OA-4qSKBv2 | attempt 2 ended: merged
+2026-12-23T02:33:20+05:30 | Scout | - | found 13 open issues and 13 low-coverage files
+2026-12-23T02:33:20+05:30 | Scout | issue-AaKfK_7nh3OA-4qSKBv4 | next job: javascript:S7773 in lib/dateparts/milliseconds.js
+2026-12-23T02:33:20+05:30 | Crew | issue-AaKfK_7nh3OA-4qSKBv4 | step claim start
+2026-12-23T02:33:22+05:30 | Crew | issue-AaKfK_7nh3OA-4qSKBv4 | attempt 1 of 3 on lib/dateparts/milliseconds.js, main is 87a317af5d77
+2026-12-23T02:33:22+05:30 | Crew | issue-AaKfK_7nh3OA-4qSKBv4 | step claim done
+2026-12-23T02:33:22+05:30 | Planner | issue-AaKfK_7nh3OA-4qSKBv4 | step brief start
+2026-12-23T02:33:22+05:30 | Planner | issue-AaKfK_7nh3OA-4qSKBv4 | model=openai/gpt-oss-120b status=200 tokens=725 input=580 output=85 remaining requests=87
+2026-12-23T02:33:22+05:30 | Planner | issue-AaKfK_7nh3OA-4qSKBv4 | step brief done
+2026-12-23T02:33:22+05:30 | Fixer | issue-AaKfK_7nh3OA-4qSKBv4 | step fix start
+2026-12-23T02:33:22+05:30 | Planner | issue-AaKfK_7nh3OA-4qSKBv4 | brief: Replace parseInt with Number.parseInt to satisfy the rule while preserving functionality.
+2026-12-23T02:33:47+05:30 | Fixer | issue-AaKfK_7nh3OA-4qSKBv4 | Tirion starts
+2026-12-23T02:34:42+05:30 | Fixer | issue-AaKfK_7nh3OA-4qSKBv4 | Tirion completed (exit 0), cost $0.00
+2026-12-23T02:34:43+05:30 | Fixer | issue-AaKfK_7nh3OA-4qSKBv4 | committed 8c4d0926d995
+2026-12-23T02:34:43+05:30 | Fixer | issue-AaKfK_7nh3OA-4qSKBv4 | step fix done
+2026-12-23T02:34:43+05:30 | Inspector | issue-AaKfK_7nh3OA-4qSKBv4 | step inspect start
+2026-12-23T02:34:44+05:30 | Inspector | issue-AaKfK_7nh3OA-4qSKBv4 | model=openai/gpt-oss-120b status=200 tokens=435 input=349 output=45 remaining requests=86
+2026-12-23T02:34:44+05:30 | Inspector | issue-AaKfK_7nh3OA-4qSKBv4 | approved 8c4d0926d995: The change replaces parseInt with Number.parseInt as requested, preserving functionality and adhering to the rule. No extra behavior is introduced.
+2026-12-23T02:34:44+05:30 | Inspector | issue-AaKfK_7nh3OA-4qSKBv4 | step inspect done
+2026-12-23T02:34:44+05:30 | Gatekeeper | issue-AaKfK_7nh3OA-4qSKBv4 | step publish start
+2026-12-23T02:34:49+05:30 | Gatekeeper | issue-AaKfK_7nh3OA-4qSKBv4 | opened PR #7
+2026-12-23T02:34:49+05:30 | Gatekeeper | issue-AaKfK_7nh3OA-4qSKBv4 | step publish done
+2026-12-23T02:34:49+05:30 | Gatekeeper | issue-AaKfK_7nh3OA-4qSKBv4 | step gate start
+2026-12-23T02:34:50+05:30 | Gatekeeper | issue-AaKfK_7nh3OA-4qSKBv4 | gate: waiting for SonarQube check, CI check
+2026-12-23T02:35:15+05:30 | Crew | - | heartbeat
+2026-12-23T02:35:56+05:30 | Gatekeeper | issue-AaKfK_7nh3OA-4qSKBv4 | gate: merge, SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T02:35:56+05:30 | Gatekeeper | issue-AaKfK_7nh3OA-4qSKBv4 | step gate done
+2026-12-23T02:35:56+05:30 | Gatekeeper | issue-AaKfK_7nh3OA-4qSKBv4 | step settle start
+2026-12-23T02:36:00+05:30 | Gatekeeper | issue-AaKfK_7nh3OA-4qSKBv4 | merged PR #7 at 8c4d0926d995
+2026-12-23T02:36:00+05:30 | Gatekeeper | issue-AaKfK_7nh3OA-4qSKBv4 | step settle done
+2026-12-23T02:36:00+05:30 | Crew | issue-AaKfK_7nh3OA-4qSKBv4 | step record start
+2026-12-23T02:36:00+05:30 | Crew | issue-AaKfK_7nh3OA-4qSKBv4 | outcome merged: SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T02:36:00+05:30 | Crew | issue-AaKfK_7nh3OA-4qSKBv4 | step record done
+2026-12-23T02:36:00+05:30 | Crew | issue-AaKfK_7nh3OA-4qSKBv4 | attempt 1 ended: merged
+2026-12-23T02:36:01+05:30 | Scout | - | found 12 open issues and 13 low-coverage files
+2026-12-23T02:36:01+05:30 | Scout | issue-AaKfK_7kh3OA-4qSKBv0 | next job: javascript:S7773 in lib/dateparts/minutes.js
+2026-12-23T02:36:01+05:30 | Crew | issue-AaKfK_7kh3OA-4qSKBv0 | step claim start
+2026-12-23T02:36:02+05:30 | Crew | issue-AaKfK_7kh3OA-4qSKBv0 | attempt 1 of 3 on lib/dateparts/minutes.js, main is 8329a0a02d7a
+2026-12-23T02:36:02+05:30 | Crew | issue-AaKfK_7kh3OA-4qSKBv0 | step claim done
+2026-12-23T02:36:02+05:30 | Planner | issue-AaKfK_7kh3OA-4qSKBv0 | step brief start
+2026-12-23T02:36:03+05:30 | Planner | issue-AaKfK_7kh3OA-4qSKBv0 | model=openai/gpt-oss-120b status=200 tokens=733 input=582 output=117 remaining requests=85
+2026-12-23T02:36:03+05:30 | Planner | issue-AaKfK_7kh3OA-4qSKBv0 | step brief done
+2026-12-23T02:36:03+05:30 | Fixer | issue-AaKfK_7kh3OA-4qSKBv0 | step fix start
+2026-12-23T02:36:03+05:30 | Planner | issue-AaKfK_7kh3OA-4qSKBv0 | brief: Change the call on line 19 to `Number.parseInt(val.substr(-2))` while preserving the existing functionality.
+2026-12-23T02:36:11+05:30 | Fixer | issue-AaKfK_7kh3OA-4qSKBv0 | Tirion starts
+2026-12-23T02:37:00+05:30 | Fixer | issue-AaKfK_7kh3OA-4qSKBv0 | Tirion failed (exit 1), cost $0.00
+2026-12-23T02:37:00+05:30 | Fixer | issue-AaKfK_7kh3OA-4qSKBv0 | step fix done
+2026-12-23T02:37:00+05:30 | Inspector | issue-AaKfK_7kh3OA-4qSKBv0 | step inspect start
+2026-12-23T02:37:00+05:30 | Inspector | issue-AaKfK_7kh3OA-4qSKBv0 | step inspect done
+2026-12-23T02:37:00+05:30 | Gatekeeper | issue-AaKfK_7kh3OA-4qSKBv0 | step publish start
+2026-12-23T02:37:00+05:30 | Gatekeeper | issue-AaKfK_7kh3OA-4qSKBv0 | step publish done
+2026-12-23T02:37:00+05:30 | Gatekeeper | issue-AaKfK_7kh3OA-4qSKBv0 | step gate start
+2026-12-23T02:37:00+05:30 | Gatekeeper | issue-AaKfK_7kh3OA-4qSKBv0 | step gate done
+2026-12-23T02:37:00+05:30 | Gatekeeper | issue-AaKfK_7kh3OA-4qSKBv0 | step settle start
+2026-12-23T02:37:00+05:30 | Gatekeeper | issue-AaKfK_7kh3OA-4qSKBv0 | step settle done
+2026-12-23T02:37:00+05:30 | Crew | issue-AaKfK_7kh3OA-4qSKBv0 | step record start
+2026-12-23T02:37:00+05:30 | Crew | issue-AaKfK_7kh3OA-4qSKBv0 | outcome rejected: Tirion failed: tirion: session sess_28b035ea255d174d tool: read_slice, lib/dateparts/minutes.js tool: read_slice, package.json tool: apply_patch, lib/dateparts/minutes.js tool: shell, npm test; "exit: $LASTEXITCODE"; node -e "const M=require('./lib/dateparts/minutes.js');const d=new Date(2020,0,1,0,0);const m=new M({token:'mm',date:d});m.setTo('0042');console.log(Number.parseInt===parseInt,d.getMinutes())"; git diff; git status --short tool: shell, npm test; "exit: $LASTEXITCODE"; node -e "const
+2026-12-23T02:37:00+05:30 | Crew | issue-AaKfK_7kh3OA-4qSKBv0 | step record done
+2026-12-23T02:37:00+05:30 | Crew | issue-AaKfK_7kh3OA-4qSKBv0 | attempt 1 ended: rejected
+2026-12-23T02:37:00+05:30 | Crew | issue-AaKfK_7kh3OA-4qSKBv0 | step claim start
+2026-12-23T02:37:02+05:30 | Crew | issue-AaKfK_7kh3OA-4qSKBv0 | attempt 2 of 3 on lib/dateparts/minutes.js, main is 8329a0a02d7a
+2026-12-23T02:37:02+05:30 | Crew | issue-AaKfK_7kh3OA-4qSKBv0 | step claim done
+2026-12-23T02:37:02+05:30 | Planner | issue-AaKfK_7kh3OA-4qSKBv0 | step brief start
+2026-12-23T02:37:02+05:30 | Planner | issue-AaKfK_7kh3OA-4qSKBv0 | step brief done
+2026-12-23T02:37:02+05:30 | Fixer | issue-AaKfK_7kh3OA-4qSKBv0 | step fix start
+2026-12-23T02:37:02+05:30 | Planner | issue-AaKfK_7kh3OA-4qSKBv0 | brief: Change the call on line 19 to `Number.parseInt(val.substr(-2))` while preserving the existing functionality.
+2026-12-23T02:37:08+05:30 | Fixer | issue-AaKfK_7kh3OA-4qSKBv0 | Tirion resumes session sess_28b035ea255d174d
+2026-12-23T02:37:43+05:30 | Fixer | issue-AaKfK_7kh3OA-4qSKBv0 | Tirion completed (exit 0), cost $0.00
+2026-12-23T02:37:44+05:30 | Fixer | issue-AaKfK_7kh3OA-4qSKBv0 | committed e4d95d3e25ab
+2026-12-23T02:37:44+05:30 | Fixer | issue-AaKfK_7kh3OA-4qSKBv0 | step fix done
+2026-12-23T02:37:44+05:30 | Inspector | issue-AaKfK_7kh3OA-4qSKBv0 | step inspect start
+2026-12-23T02:37:46+05:30 | Inspector | issue-AaKfK_7kh3OA-4qSKBv0 | model=openai/gpt-oss-120b status=200 tokens=425 input=360 output=43 remaining requests=84
+2026-12-23T02:37:46+05:30 | Inspector | issue-AaKfK_7kh3OA-4qSKBv0 | approved e4d95d3e25ab: The diff replaces parseInt with Number.parseInt on line 19 as requested, preserving functionality and affecting no other code.
+2026-12-23T02:37:46+05:30 | Inspector | issue-AaKfK_7kh3OA-4qSKBv0 | step inspect done
+2026-12-23T02:37:46+05:30 | Gatekeeper | issue-AaKfK_7kh3OA-4qSKBv0 | step publish start
+2026-12-23T02:37:50+05:30 | Gatekeeper | issue-AaKfK_7kh3OA-4qSKBv0 | opened PR #8
+2026-12-23T02:37:50+05:30 | Gatekeeper | issue-AaKfK_7kh3OA-4qSKBv0 | step publish done
+2026-12-23T02:37:50+05:30 | Gatekeeper | issue-AaKfK_7kh3OA-4qSKBv0 | step gate start
+2026-12-23T02:37:51+05:30 | Gatekeeper | issue-AaKfK_7kh3OA-4qSKBv0 | gate: waiting for SonarQube check, CI check
+2026-12-23T02:38:56+05:30 | Gatekeeper | issue-AaKfK_7kh3OA-4qSKBv0 | gate: waiting for SonarQube check, CI check
+2026-12-23T02:39:13+05:30 | Gatekeeper | issue-AaKfK_7kh3OA-4qSKBv0 | gate: merge, SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T02:39:13+05:30 | Gatekeeper | issue-AaKfK_7kh3OA-4qSKBv0 | step gate done
+2026-12-23T02:39:13+05:30 | Gatekeeper | issue-AaKfK_7kh3OA-4qSKBv0 | step settle start
+2026-12-23T02:39:16+05:30 | Gatekeeper | issue-AaKfK_7kh3OA-4qSKBv0 | merged PR #8 at e4d95d3e25ab
+2026-12-23T02:39:16+05:30 | Gatekeeper | issue-AaKfK_7kh3OA-4qSKBv0 | step settle done
+2026-12-23T02:39:16+05:30 | Crew | issue-AaKfK_7kh3OA-4qSKBv0 | step record start
+2026-12-23T02:39:16+05:30 | Crew | issue-AaKfK_7kh3OA-4qSKBv0 | outcome merged: SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T02:39:16+05:30 | Crew | issue-AaKfK_7kh3OA-4qSKBv0 | step record done
+2026-12-23T02:39:16+05:30 | Crew | issue-AaKfK_7kh3OA-4qSKBv0 | attempt 2 ended: merged
+2026-12-23T02:39:17+05:30 | Scout | - | found 11 open issues and 13 low-coverage files
+2026-12-23T02:39:17+05:30 | Scout | issue-AaKfK_7mh3OA-4qSKBv3 | next job: javascript:S7773 in lib/dateparts/month.js
+2026-12-23T02:39:17+05:30 | Crew | issue-AaKfK_7mh3OA-4qSKBv3 | step claim start
+2026-12-23T02:39:18+05:30 | Crew | issue-AaKfK_7mh3OA-4qSKBv3 | attempt 1 of 3 on lib/dateparts/month.js, main is 7c47886793a9
+2026-12-23T02:39:18+05:30 | Crew | issue-AaKfK_7mh3OA-4qSKBv3 | step claim done
+2026-12-23T02:39:18+05:30 | Planner | issue-AaKfK_7mh3OA-4qSKBv3 | step brief start
+2026-12-23T02:39:19+05:30 | Planner | issue-AaKfK_7mh3OA-4qSKBv3 | model=openai/gpt-oss-120b status=200 tokens=819 input=653 output=110 remaining requests=83
+2026-12-23T02:39:19+05:30 | Planner | issue-AaKfK_7mh3OA-4qSKBv3 | step brief done
+2026-12-23T02:39:19+05:30 | Fixer | issue-AaKfK_7mh3OA-4qSKBv3 | step fix start
+2026-12-23T02:39:19+05:30 | Planner | issue-AaKfK_7mh3OA-4qSKBv3 | brief: Replace `parseInt` with `Number.parseInt` in line 19 while preserving the existing logic.
+2026-12-23T02:39:25+05:30 | Fixer | issue-AaKfK_7mh3OA-4qSKBv3 | Tirion starts
+2026-12-23T02:40:15+05:30 | Crew | - | heartbeat
+2026-12-23T02:40:34+05:30 | Fixer | issue-AaKfK_7mh3OA-4qSKBv3 | Tirion completed (exit 0), cost $0.00
+2026-12-23T02:40:34+05:30 | Fixer | issue-AaKfK_7mh3OA-4qSKBv3 | committed 65b89121d260
+2026-12-23T02:40:34+05:30 | Fixer | issue-AaKfK_7mh3OA-4qSKBv3 | step fix done
+2026-12-23T02:40:34+05:30 | Inspector | issue-AaKfK_7mh3OA-4qSKBv3 | step inspect start
+2026-12-23T02:40:36+05:30 | Inspector | issue-AaKfK_7mh3OA-4qSKBv3 | model=openai/gpt-oss-120b status=200 tokens=479 input=371 output=51 remaining requests=82
+2026-12-23T02:40:36+05:30 | Inspector | issue-AaKfK_7mh3OA-4qSKBv3 | step inspect done
+2026-12-23T02:40:36+05:30 | Gatekeeper | issue-AaKfK_7mh3OA-4qSKBv3 | step publish start
+2026-12-23T02:40:36+05:30 | Gatekeeper | issue-AaKfK_7mh3OA-4qSKBv3 | step publish done
+2026-12-23T02:40:36+05:30 | Gatekeeper | issue-AaKfK_7mh3OA-4qSKBv3 | step gate start
+2026-12-23T02:40:36+05:30 | Gatekeeper | issue-AaKfK_7mh3OA-4qSKBv3 | step gate done
+2026-12-23T02:40:36+05:30 | Gatekeeper | issue-AaKfK_7mh3OA-4qSKBv3 | step settle start
+2026-12-23T02:40:36+05:30 | Gatekeeper | issue-AaKfK_7mh3OA-4qSKBv3 | step settle done
+2026-12-23T02:40:36+05:30 | Crew | issue-AaKfK_7mh3OA-4qSKBv3 | step record start
+2026-12-23T02:40:36+05:30 | Crew | issue-AaKfK_7mh3OA-4qSKBv3 | outcome rejected: Inspector: The diff only replaces parseInt with Number.parseInt but does not add the required test for setTo('05'), so it does less than the brief asks.
+2026-12-23T02:40:36+05:30 | Crew | issue-AaKfK_7mh3OA-4qSKBv3 | step record done
+2026-12-23T02:40:36+05:30 | Crew | issue-AaKfK_7mh3OA-4qSKBv3 | attempt 1 ended: rejected
+2026-12-23T02:40:36+05:30 | Crew | issue-AaKfK_7mh3OA-4qSKBv3 | step claim start
+2026-12-23T02:40:37+05:30 | Crew | issue-AaKfK_7mh3OA-4qSKBv3 | attempt 2 of 3 on lib/dateparts/month.js, main is 7c47886793a9
+2026-12-23T02:40:37+05:30 | Crew | issue-AaKfK_7mh3OA-4qSKBv3 | step claim done
+2026-12-23T02:40:37+05:30 | Planner | issue-AaKfK_7mh3OA-4qSKBv3 | step brief start
+2026-12-23T02:40:37+05:30 | Planner | issue-AaKfK_7mh3OA-4qSKBv3 | step brief done
+2026-12-23T02:40:37+05:30 | Fixer | issue-AaKfK_7mh3OA-4qSKBv3 | step fix start
+2026-12-23T02:40:37+05:30 | Planner | issue-AaKfK_7mh3OA-4qSKBv3 | brief: Replace `parseInt` with `Number.parseInt` in line 19 while preserving the existing logic.
+2026-12-23T02:40:47+05:30 | Fixer | issue-AaKfK_7mh3OA-4qSKBv3 | Tirion resumes session sess_4811aa2d82f962b9
+2026-12-23T02:41:42+05:30 | Fixer | issue-AaKfK_7mh3OA-4qSKBv3 | Tirion completed (exit 0), cost $0.00
+2026-12-23T02:41:42+05:30 | Fixer | issue-AaKfK_7mh3OA-4qSKBv3 | committed c6e9bef8424f
+2026-12-23T02:41:42+05:30 | Fixer | issue-AaKfK_7mh3OA-4qSKBv3 | step fix done
+2026-12-23T02:41:42+05:30 | Inspector | issue-AaKfK_7mh3OA-4qSKBv3 | step inspect start
+2026-12-23T02:41:46+05:30 | Inspector | issue-AaKfK_7mh3OA-4qSKBv3 | model=openai/gpt-oss-120b status=200 tokens=493 input=371 output=70 remaining requests=81
+2026-12-23T02:41:46+05:30 | Inspector | issue-AaKfK_7mh3OA-4qSKBv3 | step inspect done
+2026-12-23T02:41:46+05:30 | Gatekeeper | issue-AaKfK_7mh3OA-4qSKBv3 | step publish start
+2026-12-23T02:41:46+05:30 | Gatekeeper | issue-AaKfK_7mh3OA-4qSKBv3 | step publish done
+2026-12-23T02:41:46+05:30 | Gatekeeper | issue-AaKfK_7mh3OA-4qSKBv3 | step gate start
+2026-12-23T02:41:46+05:30 | Gatekeeper | issue-AaKfK_7mh3OA-4qSKBv3 | step gate done
+2026-12-23T02:41:46+05:30 | Gatekeeper | issue-AaKfK_7mh3OA-4qSKBv3 | step settle start
+2026-12-23T02:41:46+05:30 | Gatekeeper | issue-AaKfK_7mh3OA-4qSKBv3 | step settle done
+2026-12-23T02:41:46+05:30 | Crew | issue-AaKfK_7mh3OA-4qSKBv3 | step record start
+2026-12-23T02:41:46+05:30 | Crew | issue-AaKfK_7mh3OA-4qSKBv3 | outcome rejected: Inspector: The diff only replaces parseInt with Number.parseInt but does not add the required test for setTo('05') and does not ensure the linter rule S7773 is no longer flagged. It fails to meet the acceptance criteria of adding a test.
+2026-12-23T02:41:46+05:30 | Crew | issue-AaKfK_7mh3OA-4qSKBv3 | step record done
+2026-12-23T02:41:46+05:30 | Crew | issue-AaKfK_7mh3OA-4qSKBv3 | attempt 2 ended: rejected
+2026-12-23T02:41:46+05:30 | Crew | issue-AaKfK_7mh3OA-4qSKBv3 | step claim start
+2026-12-23T02:41:47+05:30 | Crew | issue-AaKfK_7mh3OA-4qSKBv3 | attempt 3 of 3 on lib/dateparts/month.js, main is 7c47886793a9
+2026-12-23T02:41:47+05:30 | Crew | issue-AaKfK_7mh3OA-4qSKBv3 | step claim done
+2026-12-23T02:41:47+05:30 | Planner | issue-AaKfK_7mh3OA-4qSKBv3 | step brief start
+2026-12-23T02:41:47+05:30 | Planner | issue-AaKfK_7mh3OA-4qSKBv3 | step brief done
+2026-12-23T02:41:47+05:30 | Fixer | issue-AaKfK_7mh3OA-4qSKBv3 | step fix start
+2026-12-23T02:41:47+05:30 | Planner | issue-AaKfK_7mh3OA-4qSKBv3 | brief: Replace `parseInt` with `Number.parseInt` in line 19 while preserving the existing logic.
+2026-12-23T02:41:52+05:30 | Fixer | issue-AaKfK_7mh3OA-4qSKBv3 | Tirion resumes session sess_4811aa2d82f962b9
+2026-12-23T02:42:35+05:30 | Fixer | issue-AaKfK_7mh3OA-4qSKBv3 | Tirion completed (exit 0), cost $0.00
+2026-12-23T02:42:35+05:30 | Fixer | issue-AaKfK_7mh3OA-4qSKBv3 | committed 13c0255a18db
+2026-12-23T02:42:35+05:30 | Fixer | issue-AaKfK_7mh3OA-4qSKBv3 | step fix done
+2026-12-23T02:42:35+05:30 | Inspector | issue-AaKfK_7mh3OA-4qSKBv3 | step inspect start
+2026-12-23T02:42:36+05:30 | Inspector | issue-AaKfK_7mh3OA-4qSKBv3 | model=openai/gpt-oss-120b status=200 tokens=452 input=371 output=46 remaining requests=80
+2026-12-23T02:42:36+05:30 | Inspector | issue-AaKfK_7mh3OA-4qSKBv3 | approved 13c0255a18db: The diff correctly replaces parseInt with Number.parseInt on line 19, preserving existing behavior, and meets the brief without additional changes.
+2026-12-23T02:42:36+05:30 | Inspector | issue-AaKfK_7mh3OA-4qSKBv3 | step inspect done
+2026-12-23T02:42:36+05:30 | Gatekeeper | issue-AaKfK_7mh3OA-4qSKBv3 | step publish start
+2026-12-23T02:42:40+05:30 | Gatekeeper | issue-AaKfK_7mh3OA-4qSKBv3 | opened PR #9
+2026-12-23T02:42:40+05:30 | Gatekeeper | issue-AaKfK_7mh3OA-4qSKBv3 | step publish done
+2026-12-23T02:42:40+05:30 | Gatekeeper | issue-AaKfK_7mh3OA-4qSKBv3 | step gate start
+2026-12-23T02:42:41+05:30 | Gatekeeper | issue-AaKfK_7mh3OA-4qSKBv3 | gate: waiting for SonarQube check, CI check
+2026-12-23T02:43:47+05:30 | Gatekeeper | issue-AaKfK_7mh3OA-4qSKBv3 | gate: waiting for SonarQube check, CI check
+2026-12-23T02:44:04+05:30 | Gatekeeper | issue-AaKfK_7mh3OA-4qSKBv3 | gate: merge, SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T02:44:04+05:30 | Gatekeeper | issue-AaKfK_7mh3OA-4qSKBv3 | step gate done
+2026-12-23T02:44:04+05:30 | Gatekeeper | issue-AaKfK_7mh3OA-4qSKBv3 | step settle start
+2026-12-23T02:44:07+05:30 | Gatekeeper | issue-AaKfK_7mh3OA-4qSKBv3 | merged PR #9 at 13c0255a18db
+2026-12-23T02:44:07+05:30 | Gatekeeper | issue-AaKfK_7mh3OA-4qSKBv3 | step settle done
+2026-12-23T02:44:07+05:30 | Crew | issue-AaKfK_7mh3OA-4qSKBv3 | step record start
+2026-12-23T02:44:07+05:30 | Crew | issue-AaKfK_7mh3OA-4qSKBv3 | outcome merged: SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T02:44:07+05:30 | Crew | issue-AaKfK_7mh3OA-4qSKBv3 | step record done
+2026-12-23T02:44:07+05:30 | Crew | issue-AaKfK_7mh3OA-4qSKBv3 | attempt 3 ended: merged
+2026-12-23T02:44:08+05:30 | Scout | - | found 10 open issues and 13 low-coverage files
+2026-12-23T02:44:08+05:30 | Scout | issue-AaKfK_7lh3OA-4qSKBv1 | next job: javascript:S7773 in lib/dateparts/seconds.js
+2026-12-23T02:44:08+05:30 | Crew | issue-AaKfK_7lh3OA-4qSKBv1 | step claim start
+2026-12-23T02:44:09+05:30 | Crew | issue-AaKfK_7lh3OA-4qSKBv1 | attempt 1 of 3 on lib/dateparts/seconds.js, main is 09aa35b4f19d
+2026-12-23T02:44:09+05:30 | Crew | issue-AaKfK_7lh3OA-4qSKBv1 | step claim done
+2026-12-23T02:44:09+05:30 | Planner | issue-AaKfK_7lh3OA-4qSKBv1 | step brief start
+2026-12-23T02:44:10+05:30 | Planner | issue-AaKfK_7lh3OA-4qSKBv1 | model=openai/gpt-oss-120b status=200 tokens=765 input=582 output=93 remaining requests=79
+2026-12-23T02:44:10+05:30 | Planner | issue-AaKfK_7lh3OA-4qSKBv1 | step brief done
+2026-12-23T02:44:10+05:30 | Fixer | issue-AaKfK_7lh3OA-4qSKBv1 | step fix start
+2026-12-23T02:44:10+05:30 | Planner | issue-AaKfK_7lh3OA-4qSKBv1 | brief: Change parseInt to Number.parseInt in setTo to satisfy the rule.
+2026-12-23T02:44:15+05:30 | Fixer | issue-AaKfK_7lh3OA-4qSKBv1 | Tirion starts
+2026-12-23T02:45:15+05:30 | Crew | - | heartbeat
+2026-12-23T02:45:20+05:30 | Fixer | issue-AaKfK_7lh3OA-4qSKBv1 | Tirion failed (exit 1), cost $0.00
+2026-12-23T02:45:20+05:30 | Fixer | issue-AaKfK_7lh3OA-4qSKBv1 | step fix done
+2026-12-23T02:45:20+05:30 | Inspector | issue-AaKfK_7lh3OA-4qSKBv1 | step inspect start
+2026-12-23T02:45:20+05:30 | Inspector | issue-AaKfK_7lh3OA-4qSKBv1 | step inspect done
+2026-12-23T02:45:20+05:30 | Gatekeeper | issue-AaKfK_7lh3OA-4qSKBv1 | step publish start
+2026-12-23T02:45:20+05:30 | Gatekeeper | issue-AaKfK_7lh3OA-4qSKBv1 | step publish done
+2026-12-23T02:45:20+05:30 | Gatekeeper | issue-AaKfK_7lh3OA-4qSKBv1 | step gate start
+2026-12-23T02:45:20+05:30 | Gatekeeper | issue-AaKfK_7lh3OA-4qSKBv1 | step gate done
+2026-12-23T02:45:20+05:30 | Gatekeeper | issue-AaKfK_7lh3OA-4qSKBv1 | step settle start
+2026-12-23T02:45:20+05:30 | Gatekeeper | issue-AaKfK_7lh3OA-4qSKBv1 | step settle done
+2026-12-23T02:45:20+05:30 | Crew | issue-AaKfK_7lh3OA-4qSKBv1 | step record start
+2026-12-23T02:45:20+05:30 | Crew | issue-AaKfK_7lh3OA-4qSKBv1 | outcome rejected: Tirion failed: tirion: session sess_4d09f40efd7f7850 tool: read_slice, lib/dateparts/seconds.js tool: grep, parseInt|dateparts|"test"|"node" tool: apply_patch, lib/dateparts/seconds.js tool: shell, node -e "const S=require('./lib/dateparts/seconds'); const d=new Date(2020,0,1,1,2,33); new S({token:'ss',date:d,parts:[]}).setTo('05'); require('assert').strictEqual(d.getSeconds(),5); console.log('setTo ok', d.getSeconds())" tool: shell, npm test tool: shell, npm test, failed: exit 1 tool: shell, gi
+2026-12-23T02:45:20+05:30 | Crew | issue-AaKfK_7lh3OA-4qSKBv1 | step record done
+2026-12-23T02:45:20+05:30 | Crew | issue-AaKfK_7lh3OA-4qSKBv1 | attempt 1 ended: rejected
+2026-12-23T02:45:20+05:30 | Crew | issue-AaKfK_7lh3OA-4qSKBv1 | step claim start
+2026-12-23T02:45:22+05:30 | Crew | issue-AaKfK_7lh3OA-4qSKBv1 | attempt 2 of 3 on lib/dateparts/seconds.js, main is 09aa35b4f19d
+2026-12-23T02:45:22+05:30 | Crew | issue-AaKfK_7lh3OA-4qSKBv1 | step claim done
+2026-12-23T02:45:22+05:30 | Planner | issue-AaKfK_7lh3OA-4qSKBv1 | step brief start
+2026-12-23T02:45:22+05:30 | Planner | issue-AaKfK_7lh3OA-4qSKBv1 | step brief done
+2026-12-23T02:45:22+05:30 | Fixer | issue-AaKfK_7lh3OA-4qSKBv1 | step fix start
+2026-12-23T02:45:22+05:30 | Planner | issue-AaKfK_7lh3OA-4qSKBv1 | brief: Change parseInt to Number.parseInt in setTo to satisfy the rule.
+2026-12-23T02:45:28+05:30 | Fixer | issue-AaKfK_7lh3OA-4qSKBv1 | Tirion resumes session sess_4d09f40efd7f7850
+2026-12-23T02:46:01+05:30 | Fixer | issue-AaKfK_7lh3OA-4qSKBv1 | Tirion completed (exit 0), cost $0.00
+2026-12-23T02:46:02+05:30 | Fixer | issue-AaKfK_7lh3OA-4qSKBv1 | committed e29e36d3b4d5
+2026-12-23T02:46:02+05:30 | Fixer | issue-AaKfK_7lh3OA-4qSKBv1 | step fix done
+2026-12-23T02:46:02+05:30 | Inspector | issue-AaKfK_7lh3OA-4qSKBv1 | step inspect start
+2026-12-23T02:46:03+05:30 | Inspector | issue-AaKfK_7lh3OA-4qSKBv1 | model=openai/gpt-oss-120b status=200 tokens=436 input=350 output=42 remaining requests=78
+2026-12-23T02:46:03+05:30 | Inspector | issue-AaKfK_7lh3OA-4qSKBv1 | approved e29e36d3b4d5: The diff correctly replaces parseInt with Number.parseInt in setTo, fulfilling the rule and preserving functionality as required.
+2026-12-23T02:46:03+05:30 | Inspector | issue-AaKfK_7lh3OA-4qSKBv1 | step inspect done
+2026-12-23T02:46:03+05:30 | Gatekeeper | issue-AaKfK_7lh3OA-4qSKBv1 | step publish start
+2026-12-23T02:46:08+05:30 | Gatekeeper | issue-AaKfK_7lh3OA-4qSKBv1 | opened PR #10
+2026-12-23T02:46:08+05:30 | Gatekeeper | issue-AaKfK_7lh3OA-4qSKBv1 | step publish done
+2026-12-23T02:46:08+05:30 | Gatekeeper | issue-AaKfK_7lh3OA-4qSKBv1 | step gate start
+2026-12-23T02:46:09+05:30 | Gatekeeper | issue-AaKfK_7lh3OA-4qSKBv1 | gate: waiting for SonarQube check, CI check
+2026-12-23T02:47:14+05:30 | Gatekeeper | issue-AaKfK_7lh3OA-4qSKBv1 | gate: waiting for SonarQube check, CI check
+2026-12-23T02:47:31+05:30 | Gatekeeper | issue-AaKfK_7lh3OA-4qSKBv1 | gate: merge, SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T02:47:31+05:30 | Gatekeeper | issue-AaKfK_7lh3OA-4qSKBv1 | step gate done
+2026-12-23T02:47:31+05:30 | Gatekeeper | issue-AaKfK_7lh3OA-4qSKBv1 | step settle start
+2026-12-23T02:47:34+05:30 | Gatekeeper | issue-AaKfK_7lh3OA-4qSKBv1 | merged PR #10 at e29e36d3b4d5
+2026-12-23T02:47:34+05:30 | Gatekeeper | issue-AaKfK_7lh3OA-4qSKBv1 | step settle done
+2026-12-23T02:47:34+05:30 | Crew | issue-AaKfK_7lh3OA-4qSKBv1 | step record start
+2026-12-23T02:47:34+05:30 | Crew | issue-AaKfK_7lh3OA-4qSKBv1 | outcome merged: SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T02:47:34+05:30 | Crew | issue-AaKfK_7lh3OA-4qSKBv1 | step record done
+2026-12-23T02:47:34+05:30 | Crew | issue-AaKfK_7lh3OA-4qSKBv1 | attempt 2 ended: merged
+2026-12-23T02:47:35+05:30 | Scout | - | found 9 open issues and 13 low-coverage files
+2026-12-23T02:47:35+05:30 | Scout | issue-AaKfK_8bh3OA-4qSKBwF | next job: javascript:S9383 in lib/elements/autocomplete.js
+2026-12-23T02:47:35+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwF | step claim start
+2026-12-23T02:47:36+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwF | attempt 1 of 3 on lib/elements/autocomplete.js, main is cfc028c71186
+2026-12-23T02:47:36+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwF | step claim done
+2026-12-23T02:47:36+05:30 | Planner | issue-AaKfK_8bh3OA-4qSKBwF | step brief start
+2026-12-23T02:47:38+05:30 | Planner | issue-AaKfK_8bh3OA-4qSKBwF | model=openai/gpt-oss-120b status=200 tokens=1335 input=1071 output=119 remaining requests=77
+2026-12-23T02:47:38+05:30 | Planner | issue-AaKfK_8bh3OA-4qSKBwF | step brief done
+2026-12-23T02:47:38+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBwF | step fix start
+2026-12-23T02:47:38+05:30 | Planner | issue-AaKfK_8bh3OA-4qSKBwF | brief: Replace the call at line 156 with `void this.complete(this.render);` (or make the method async and await the call) so the promise is explicitly ignored.
+2026-12-23T02:47:46+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBwF | Tirion starts
+2026-12-23T02:48:20+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBwF | Tirion completed (exit 0), cost $0.00
+2026-12-23T02:48:21+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBwF | committed 9a8c96acf214
+2026-12-23T02:48:21+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBwF | step fix done
+2026-12-23T02:48:21+05:30 | Inspector | issue-AaKfK_8bh3OA-4qSKBwF | step inspect start
+2026-12-23T02:48:22+05:30 | Inspector | issue-AaKfK_8bh3OA-4qSKBwF | model=openai/gpt-oss-120b status=200 tokens=518 input=404 output=58 remaining requests=76
+2026-12-23T02:48:22+05:30 | Inspector | issue-AaKfK_8bh3OA-4qSKBwF | approved 9a8c96acf214: The change replaces the unawaited promise call with `void this.complete(this.render);` as requested, explicitly ignoring the promise without altering functionality. No other modifications were made, satisfying the brief.
+2026-12-23T02:48:22+05:30 | Inspector | issue-AaKfK_8bh3OA-4qSKBwF | step inspect done
+2026-12-23T02:48:22+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwF | step publish start
+2026-12-23T02:48:26+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwF | opened PR #11
+2026-12-23T02:48:26+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwF | step publish done
+2026-12-23T02:48:26+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwF | step gate start
+2026-12-23T02:48:27+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwF | gate: waiting for SonarQube check, CI check
+2026-12-23T02:49:33+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwF | gate: merge, SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T02:49:33+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwF | step gate done
+2026-12-23T02:49:33+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwF | step settle start
+2026-12-23T02:49:36+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwF | merged PR #11 at 9a8c96acf214
+2026-12-23T02:49:36+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwF | step settle done
+2026-12-23T02:49:36+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwF | step record start
+2026-12-23T02:49:36+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwF | outcome merged: SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T02:49:36+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwF | step record done
+2026-12-23T02:49:36+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwF | attempt 1 ended: merged
+2026-12-23T02:49:37+05:30 | Scout | - | found 8 open issues and 13 low-coverage files
+2026-12-23T02:49:37+05:30 | Scout | issue-AaKfK_8bh3OA-4qSKBwC | next job: javascript:S9383 in lib/elements/autocomplete.js
+2026-12-23T02:49:37+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwC | step claim start
+2026-12-23T02:49:39+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwC | attempt 1 of 3 on lib/elements/autocomplete.js, main is 7c1da77aed52
+2026-12-23T02:49:39+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwC | step claim done
+2026-12-23T02:49:39+05:30 | Planner | issue-AaKfK_8bh3OA-4qSKBwC | step brief start
+2026-12-23T02:49:39+05:30 | Planner | issue-AaKfK_8bh3OA-4qSKBwC | model=openai/gpt-oss-120b status=200 tokens=1317 input=1100 output=129 remaining requests=75
+2026-12-23T02:49:39+05:30 | Planner | issue-AaKfK_8bh3OA-4qSKBwC | step brief done
+2026-12-23T02:49:39+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBwC | step fix start
+2026-12-23T02:49:39+05:30 | Planner | issue-AaKfK_8bh3OA-4qSKBwC | brief: Prefix the call to `this.complete` with `void` to explicitly ignore the returned promise, keeping existing functionality unchanged.
+2026-12-23T02:49:48+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBwC | Tirion starts
+2026-12-23T02:50:15+05:30 | Crew | - | heartbeat
+2026-12-23T02:50:39+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBwC | Tirion completed (exit 0), cost $0.00
+2026-12-23T02:50:39+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBwC | committed b77b5a109830
+2026-12-23T02:50:39+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBwC | step fix done
+2026-12-23T02:50:39+05:30 | Inspector | issue-AaKfK_8bh3OA-4qSKBwC | step inspect start
+2026-12-23T02:50:41+05:30 | Inspector | issue-AaKfK_8bh3OA-4qSKBwC | model=openai/gpt-oss-120b status=200 tokens=450 input=385 output=42 remaining requests=74
+2026-12-23T02:50:41+05:30 | Inspector | issue-AaKfK_8bh3OA-4qSKBwC | approved b77b5a109830: The diff prefixes the call to this.complete with void as required, preserving behavior and satisfying the S9383 rule.
+2026-12-23T02:50:41+05:30 | Inspector | issue-AaKfK_8bh3OA-4qSKBwC | step inspect done
+2026-12-23T02:50:41+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwC | step publish start
+2026-12-23T02:50:45+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwC | opened PR #12
+2026-12-23T02:50:45+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwC | step publish done
+2026-12-23T02:50:45+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwC | step gate start
+2026-12-23T02:50:46+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwC | gate: waiting for SonarQube check, CI check
+2026-12-23T02:51:52+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwC | gate: waiting for CI check
+2026-12-23T02:52:09+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwC | gate: merge, SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T02:52:09+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwC | step gate done
+2026-12-23T02:52:09+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwC | step settle start
+2026-12-23T02:52:13+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwC | merged PR #12 at b77b5a109830
+2026-12-23T02:52:13+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwC | step settle done
+2026-12-23T02:52:13+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwC | step record start
+2026-12-23T02:52:13+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwC | outcome merged: SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T02:52:13+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwC | step record done
+2026-12-23T02:52:13+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwC | attempt 1 ended: merged
+2026-12-23T02:52:13+05:30 | Scout | - | found 7 open issues and 13 low-coverage files
+2026-12-23T02:52:13+05:30 | Scout | issue-AaKfK_8Bh3OA-4qSKBv8 | next job: javascript:S7773 in lib/elements/number.js
+2026-12-23T02:52:13+05:30 | Crew | issue-AaKfK_8Bh3OA-4qSKBv8 | step claim start
+2026-12-23T02:52:15+05:30 | Crew | issue-AaKfK_8Bh3OA-4qSKBv8 | attempt 1 of 3 on lib/elements/number.js, main is d52fc7d3b5ef
+2026-12-23T02:52:15+05:30 | Crew | issue-AaKfK_8Bh3OA-4qSKBv8 | step claim done
+2026-12-23T02:52:15+05:30 | Planner | issue-AaKfK_8Bh3OA-4qSKBv8 | step brief start
+2026-12-23T02:52:16+05:30 | Planner | issue-AaKfK_8Bh3OA-4qSKBv8 | model=openai/gpt-oss-120b status=200 tokens=1169 input=1053 output=94 remaining requests=73
+2026-12-23T02:52:16+05:30 | Planner | issue-AaKfK_8Bh3OA-4qSKBv8 | step brief done
+2026-12-23T02:52:16+05:30 | Fixer | issue-AaKfK_8Bh3OA-4qSKBv8 | step fix start
+2026-12-23T02:52:16+05:30 | Planner | issue-AaKfK_8Bh3OA-4qSKBv8 | brief: Swap parseFloat with Number.parseFloat and parseInt with Number.parseInt while preserving existing behavior.
+2026-12-23T02:52:20+05:30 | Fixer | issue-AaKfK_8Bh3OA-4qSKBv8 | Tirion starts
+2026-12-23T02:53:07+05:30 | Fixer | issue-AaKfK_8Bh3OA-4qSKBv8 | Tirion failed (exit 1), cost $0.00
+2026-12-23T02:53:07+05:30 | Fixer | issue-AaKfK_8Bh3OA-4qSKBv8 | step fix done
+2026-12-23T02:53:07+05:30 | Inspector | issue-AaKfK_8Bh3OA-4qSKBv8 | step inspect start
+2026-12-23T02:53:07+05:30 | Inspector | issue-AaKfK_8Bh3OA-4qSKBv8 | step inspect done
+2026-12-23T02:53:07+05:30 | Gatekeeper | issue-AaKfK_8Bh3OA-4qSKBv8 | step publish start
+2026-12-23T02:53:07+05:30 | Gatekeeper | issue-AaKfK_8Bh3OA-4qSKBv8 | step publish done
+2026-12-23T02:53:07+05:30 | Gatekeeper | issue-AaKfK_8Bh3OA-4qSKBv8 | step gate start
+2026-12-23T02:53:07+05:30 | Gatekeeper | issue-AaKfK_8Bh3OA-4qSKBv8 | step gate done
+2026-12-23T02:53:07+05:30 | Gatekeeper | issue-AaKfK_8Bh3OA-4qSKBv8 | step settle start
+2026-12-23T02:53:07+05:30 | Gatekeeper | issue-AaKfK_8Bh3OA-4qSKBv8 | step settle done
+2026-12-23T02:53:07+05:30 | Crew | issue-AaKfK_8Bh3OA-4qSKBv8 | step record start
+2026-12-23T02:53:07+05:30 | Crew | issue-AaKfK_8Bh3OA-4qSKBv8 | outcome rejected: Tirion failed: tirion: session sess_8c96dbaba56f437c tool: read_slice, lib/elements/number.js tool: read_slice, package.json tool: apply_patch, lib/elements/number.js tool: shell, npm test; "exit: $LASTEXITCODE"; node -e "const N=require('./lib/elements/number.js');console.log(typeof N, Number.parseFloat===parseFloat, Number.parseInt===parseInt)"; git status --short tool: shell, npm test; "exit: $LASTEXITCODE"; node -e "const N=require('./lib/elements/number.js');console.log(typeof N, Number.par
+2026-12-23T02:53:07+05:30 | Crew | issue-AaKfK_8Bh3OA-4qSKBv8 | step record done
+2026-12-23T02:53:07+05:30 | Crew | issue-AaKfK_8Bh3OA-4qSKBv8 | attempt 1 ended: rejected
+2026-12-23T02:53:07+05:30 | Crew | issue-AaKfK_8Bh3OA-4qSKBv8 | step claim start
+2026-12-23T02:53:08+05:30 | Crew | issue-AaKfK_8Bh3OA-4qSKBv8 | attempt 2 of 3 on lib/elements/number.js, main is d52fc7d3b5ef
+2026-12-23T02:53:08+05:30 | Crew | issue-AaKfK_8Bh3OA-4qSKBv8 | step claim done
+2026-12-23T02:53:08+05:30 | Planner | issue-AaKfK_8Bh3OA-4qSKBv8 | step brief start
+2026-12-23T02:53:08+05:30 | Planner | issue-AaKfK_8Bh3OA-4qSKBv8 | step brief done
+2026-12-23T02:53:08+05:30 | Fixer | issue-AaKfK_8Bh3OA-4qSKBv8 | step fix start
+2026-12-23T02:53:08+05:30 | Planner | issue-AaKfK_8Bh3OA-4qSKBv8 | brief: Swap parseFloat with Number.parseFloat and parseInt with Number.parseInt while preserving existing behavior.
+2026-12-23T02:53:13+05:30 | Fixer | issue-AaKfK_8Bh3OA-4qSKBv8 | Tirion resumes session sess_8c96dbaba56f437c
+2026-12-23T02:53:52+05:30 | Fixer | issue-AaKfK_8Bh3OA-4qSKBv8 | Tirion completed (exit 0), cost $0.00
+2026-12-23T02:53:52+05:30 | Fixer | issue-AaKfK_8Bh3OA-4qSKBv8 | committed 3492bb4d715c
+2026-12-23T02:53:52+05:30 | Fixer | issue-AaKfK_8Bh3OA-4qSKBv8 | step fix done
+2026-12-23T02:53:52+05:30 | Inspector | issue-AaKfK_8Bh3OA-4qSKBv8 | step inspect start
+2026-12-23T02:53:54+05:30 | Inspector | issue-AaKfK_8Bh3OA-4qSKBv8 | model=openai/gpt-oss-120b status=200 tokens=428 input=343 output=50 remaining requests=72
+2026-12-23T02:53:54+05:30 | Inspector | issue-AaKfK_8Bh3OA-4qSKBv8 | approved 3492bb4d715c: The diff replaces parseFloat and parseInt with Number.parseFloat and Number.parseInt exactly as requested, preserving behavior and fixing the S7773 lint issue.
+2026-12-23T02:53:54+05:30 | Inspector | issue-AaKfK_8Bh3OA-4qSKBv8 | step inspect done
+2026-12-23T02:53:54+05:30 | Gatekeeper | issue-AaKfK_8Bh3OA-4qSKBv8 | step publish start
+2026-12-23T02:53:58+05:30 | Gatekeeper | issue-AaKfK_8Bh3OA-4qSKBv8 | opened PR #13
+2026-12-23T02:53:58+05:30 | Gatekeeper | issue-AaKfK_8Bh3OA-4qSKBv8 | step publish done
+2026-12-23T02:53:58+05:30 | Gatekeeper | issue-AaKfK_8Bh3OA-4qSKBv8 | step gate start
+2026-12-23T02:53:59+05:30 | Gatekeeper | issue-AaKfK_8Bh3OA-4qSKBv8 | gate: waiting for SonarQube check, CI check
+2026-12-23T02:55:06+05:30 | Gatekeeper | issue-AaKfK_8Bh3OA-4qSKBv8 | gate: merge, SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T02:55:06+05:30 | Gatekeeper | issue-AaKfK_8Bh3OA-4qSKBv8 | step gate done
+2026-12-23T02:55:06+05:30 | Gatekeeper | issue-AaKfK_8Bh3OA-4qSKBv8 | step settle start
+2026-12-23T02:55:10+05:30 | Gatekeeper | issue-AaKfK_8Bh3OA-4qSKBv8 | merged PR #13 at 3492bb4d715c
+2026-12-23T02:55:10+05:30 | Gatekeeper | issue-AaKfK_8Bh3OA-4qSKBv8 | step settle done
+2026-12-23T02:55:10+05:30 | Crew | issue-AaKfK_8Bh3OA-4qSKBv8 | step record start
+2026-12-23T02:55:10+05:30 | Crew | issue-AaKfK_8Bh3OA-4qSKBv8 | outcome merged: SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T02:55:10+05:30 | Crew | issue-AaKfK_8Bh3OA-4qSKBv8 | step record done
+2026-12-23T02:55:10+05:30 | Crew | issue-AaKfK_8Bh3OA-4qSKBv8 | attempt 2 ended: merged
+2026-12-23T02:55:11+05:30 | Scout | - | found 6 open issues and 13 low-coverage files
+2026-12-23T02:55:11+05:30 | Scout | issue-AaKfK_8Bh3OA-4qSKBv9 | next job: javascript:S7773 in lib/elements/number.js
+2026-12-23T02:55:11+05:30 | Crew | issue-AaKfK_8Bh3OA-4qSKBv9 | step claim start
+2026-12-23T02:55:12+05:30 | Crew | issue-AaKfK_8Bh3OA-4qSKBv9 | attempt 1 of 3 on lib/elements/number.js, main is eac3d463aed9
+2026-12-23T02:55:12+05:30 | Crew | issue-AaKfK_8Bh3OA-4qSKBv9 | step claim done
+2026-12-23T02:55:12+05:30 | Planner | issue-AaKfK_8Bh3OA-4qSKBv9 | step brief start
+2026-12-23T02:55:13+05:30 | Planner | issue-AaKfK_8Bh3OA-4qSKBv9 | model=openai/gpt-oss-120b status=200 tokens=1164 input=1055 output=84 remaining requests=71
+2026-12-23T02:55:13+05:30 | Planner | issue-AaKfK_8Bh3OA-4qSKBv9 | step brief done
+2026-12-23T02:55:13+05:30 | Fixer | issue-AaKfK_8Bh3OA-4qSKBv9 | step fix start
+2026-12-23T02:55:13+05:30 | Planner | issue-AaKfK_8Bh3OA-4qSKBv9 | brief: Replace parseInt with Number.parseInt to satisfy the lint rule without changing functionality.
+2026-12-23T02:55:15+05:30 | Crew | - | heartbeat
+2026-12-23T02:55:17+05:30 | Fixer | issue-AaKfK_8Bh3OA-4qSKBv9 | Tirion starts
+2026-12-23T02:55:59+05:30 | Fixer | issue-AaKfK_8Bh3OA-4qSKBv9 | Tirion failed (exit 1), cost $0.00
+2026-12-23T02:55:59+05:30 | Fixer | issue-AaKfK_8Bh3OA-4qSKBv9 | step fix done
+2026-12-23T02:55:59+05:30 | Inspector | issue-AaKfK_8Bh3OA-4qSKBv9 | step inspect start
+2026-12-23T02:55:59+05:30 | Inspector | issue-AaKfK_8Bh3OA-4qSKBv9 | step inspect done
+2026-12-23T02:55:59+05:30 | Gatekeeper | issue-AaKfK_8Bh3OA-4qSKBv9 | step publish start
+2026-12-23T02:55:59+05:30 | Gatekeeper | issue-AaKfK_8Bh3OA-4qSKBv9 | step publish done
+2026-12-23T02:55:59+05:30 | Gatekeeper | issue-AaKfK_8Bh3OA-4qSKBv9 | step gate start
+2026-12-23T02:55:59+05:30 | Gatekeeper | issue-AaKfK_8Bh3OA-4qSKBv9 | step gate done
+2026-12-23T02:55:59+05:30 | Gatekeeper | issue-AaKfK_8Bh3OA-4qSKBv9 | step settle start
+2026-12-23T02:55:59+05:30 | Gatekeeper | issue-AaKfK_8Bh3OA-4qSKBv9 | step settle done
+2026-12-23T02:55:59+05:30 | Crew | issue-AaKfK_8Bh3OA-4qSKBv9 | step record start
+2026-12-23T02:55:59+05:30 | Crew | issue-AaKfK_8Bh3OA-4qSKBv9 | outcome rejected: Tirion failed: tirion: session sess_3f0831901f8d32f0 tool: read_slice, lib/elements/number.js tool: read_slice, package.json tool: grep, parseInt|type: 'number' tool: shell, git status --short; git log --oneline -5 -- lib/elements/number.js; git log -3 --format='%h %ad %s'; git log -S'Number.parseInt' --format='%h %ad %s' -- lib/elements/number.js; git blame -L 67,67 -- lib/elements/number.js tool: shell, git status --short; git log --oneline -5 -- lib/elements/number.js; git log -3 --format='%h
+2026-12-23T02:55:59+05:30 | Crew | issue-AaKfK_8Bh3OA-4qSKBv9 | step record done
+2026-12-23T02:55:59+05:30 | Crew | issue-AaKfK_8Bh3OA-4qSKBv9 | attempt 1 ended: rejected
+2026-12-23T02:55:59+05:30 | Crew | issue-AaKfK_8Bh3OA-4qSKBv9 | step claim start
+2026-12-23T02:56:00+05:30 | Crew | issue-AaKfK_8Bh3OA-4qSKBv9 | attempt 2 of 3 on lib/elements/number.js, main is eac3d463aed9
+2026-12-23T02:56:00+05:30 | Crew | issue-AaKfK_8Bh3OA-4qSKBv9 | step claim done
+2026-12-23T02:56:00+05:30 | Planner | issue-AaKfK_8Bh3OA-4qSKBv9 | step brief start
+2026-12-23T02:56:00+05:30 | Planner | issue-AaKfK_8Bh3OA-4qSKBv9 | step brief done
+2026-12-23T02:56:00+05:30 | Fixer | issue-AaKfK_8Bh3OA-4qSKBv9 | step fix start
+2026-12-23T02:56:00+05:30 | Planner | issue-AaKfK_8Bh3OA-4qSKBv9 | brief: Replace parseInt with Number.parseInt to satisfy the lint rule without changing functionality.
+2026-12-23T02:56:05+05:30 | Fixer | issue-AaKfK_8Bh3OA-4qSKBv9 | Tirion resumes session sess_3f0831901f8d32f0
+2026-12-23T02:56:31+05:30 | Fixer | issue-AaKfK_8Bh3OA-4qSKBv9 | Tirion completed (exit 0), cost $0.00
+2026-12-23T02:56:31+05:30 | Fixer | issue-AaKfK_8Bh3OA-4qSKBv9 | step fix done
+2026-12-23T02:56:31+05:30 | Inspector | issue-AaKfK_8Bh3OA-4qSKBv9 | step inspect start
+2026-12-23T02:56:31+05:30 | Inspector | issue-AaKfK_8Bh3OA-4qSKBv9 | step inspect done
+2026-12-23T02:56:31+05:30 | Gatekeeper | issue-AaKfK_8Bh3OA-4qSKBv9 | step publish start
+2026-12-23T02:56:31+05:30 | Gatekeeper | issue-AaKfK_8Bh3OA-4qSKBv9 | step publish done
+2026-12-23T02:56:31+05:30 | Gatekeeper | issue-AaKfK_8Bh3OA-4qSKBv9 | step gate start
+2026-12-23T02:56:31+05:30 | Gatekeeper | issue-AaKfK_8Bh3OA-4qSKBv9 | step gate done
+2026-12-23T02:56:31+05:30 | Gatekeeper | issue-AaKfK_8Bh3OA-4qSKBv9 | step settle start
+2026-12-23T02:56:31+05:30 | Gatekeeper | issue-AaKfK_8Bh3OA-4qSKBv9 | step settle done
+2026-12-23T02:56:31+05:30 | Crew | issue-AaKfK_8Bh3OA-4qSKBv9 | step record start
+2026-12-23T02:56:31+05:30 | Crew | issue-AaKfK_8Bh3OA-4qSKBv9 | outcome rejected: Tirion changed nothing
+2026-12-23T02:56:31+05:30 | Crew | issue-AaKfK_8Bh3OA-4qSKBv9 | step record done
+2026-12-23T02:56:31+05:30 | Crew | issue-AaKfK_8Bh3OA-4qSKBv9 | attempt 2 ended: rejected
+2026-12-23T02:56:31+05:30 | Crew | issue-AaKfK_8Bh3OA-4qSKBv9 | step claim start
+2026-12-23T02:56:32+05:30 | Crew | issue-AaKfK_8Bh3OA-4qSKBv9 | attempt 3 of 3 on lib/elements/number.js, main is eac3d463aed9
+2026-12-23T02:56:32+05:30 | Crew | issue-AaKfK_8Bh3OA-4qSKBv9 | step claim done
+2026-12-23T02:56:32+05:30 | Planner | issue-AaKfK_8Bh3OA-4qSKBv9 | step brief start
+2026-12-23T02:56:32+05:30 | Planner | issue-AaKfK_8Bh3OA-4qSKBv9 | step brief done
+2026-12-23T02:56:32+05:30 | Fixer | issue-AaKfK_8Bh3OA-4qSKBv9 | step fix start
+2026-12-23T02:56:32+05:30 | Planner | issue-AaKfK_8Bh3OA-4qSKBv9 | brief: Replace parseInt with Number.parseInt to satisfy the lint rule without changing functionality.
+2026-12-23T02:56:37+05:30 | Fixer | issue-AaKfK_8Bh3OA-4qSKBv9 | Tirion resumes session sess_3f0831901f8d32f0
+2026-12-23T02:56:58+05:30 | Fixer | issue-AaKfK_8Bh3OA-4qSKBv9 | Tirion completed (exit 0), cost $0.00
+2026-12-23T02:56:58+05:30 | Fixer | issue-AaKfK_8Bh3OA-4qSKBv9 | step fix done
+2026-12-23T02:56:58+05:30 | Inspector | issue-AaKfK_8Bh3OA-4qSKBv9 | step inspect start
+2026-12-23T02:56:58+05:30 | Inspector | issue-AaKfK_8Bh3OA-4qSKBv9 | step inspect done
+2026-12-23T02:56:58+05:30 | Gatekeeper | issue-AaKfK_8Bh3OA-4qSKBv9 | step publish start
+2026-12-23T02:56:58+05:30 | Gatekeeper | issue-AaKfK_8Bh3OA-4qSKBv9 | step publish done
+2026-12-23T02:56:58+05:30 | Gatekeeper | issue-AaKfK_8Bh3OA-4qSKBv9 | step gate start
+2026-12-23T02:56:58+05:30 | Gatekeeper | issue-AaKfK_8Bh3OA-4qSKBv9 | step gate done
+2026-12-23T02:56:58+05:30 | Gatekeeper | issue-AaKfK_8Bh3OA-4qSKBv9 | step settle start
+2026-12-23T02:56:59+05:30 | Gatekeeper | issue-AaKfK_8Bh3OA-4qSKBv9 | step settle done
+2026-12-23T02:56:59+05:30 | Crew | issue-AaKfK_8Bh3OA-4qSKBv9 | step record start
+2026-12-23T02:56:59+05:30 | Crew | issue-AaKfK_8Bh3OA-4qSKBv9 | outcome parked: Tirion changed nothing
+2026-12-23T02:56:59+05:30 | Crew | issue-AaKfK_8Bh3OA-4qSKBv9 | step record done
+2026-12-23T02:56:59+05:30 | Crew | issue-AaKfK_8Bh3OA-4qSKBv9 | attempt 3 ended: parked
+2026-12-23T02:57:00+05:30 | Scout | - | found 4 open issues and 13 low-coverage files
+2026-12-23T02:57:00+05:30 | Scout | issue-AaKfK_8bh3OA-4qSKBv- | next job: javascript:S9383 in lib/elements/autocomplete.js
+2026-12-23T02:57:00+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBv- | step claim start
+2026-12-23T02:57:01+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBv- | attempt 1 of 3 on lib/elements/autocomplete.js, main is eac3d463aed9
+2026-12-23T02:57:01+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBv- | step claim done
+2026-12-23T02:57:01+05:30 | Planner | issue-AaKfK_8bh3OA-4qSKBv- | step brief start
+2026-12-23T02:57:02+05:30 | Planner | issue-AaKfK_8bh3OA-4qSKBv- | model=openai/gpt-oss-120b status=200 tokens=1527 input=1324 output=132 remaining requests=70
+2026-12-23T02:57:02+05:30 | Planner | issue-AaKfK_8bh3OA-4qSKBv- | step brief done
+2026-12-23T02:57:02+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBv- | step fix start
+2026-12-23T02:57:02+05:30 | Planner | issue-AaKfK_8bh3OA-4qSKBv- | brief: Prefix the call `this.complete(this.render)` with `void` (i.e., `void this.complete(this.render);`) to indicate the promise is intentionally ignored.
+2026-12-23T02:57:06+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBv- | Tirion starts
+2026-12-23T02:58:01+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBv- | Tirion failed (exit 1), cost $0.00
+2026-12-23T02:58:01+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBv- | step fix done
+2026-12-23T02:58:01+05:30 | Inspector | issue-AaKfK_8bh3OA-4qSKBv- | step inspect start
+2026-12-23T02:58:01+05:30 | Inspector | issue-AaKfK_8bh3OA-4qSKBv- | step inspect done
+2026-12-23T02:58:01+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBv- | step publish start
+2026-12-23T02:58:01+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBv- | step publish done
+2026-12-23T02:58:01+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBv- | step gate start
+2026-12-23T02:58:01+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBv- | step gate done
+2026-12-23T02:58:01+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBv- | step settle start
+2026-12-23T02:58:01+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBv- | step settle done
+2026-12-23T02:58:01+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBv- | step record start
+2026-12-23T02:58:01+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBv- | outcome rejected: Tirion failed: tirion: session sess_abdbcaf8499eef63 tool: read_slice, lib/elements/autocomplete.js tool: grep, autocomplete|"(test|start|lint|build|prepublishOnly)" tool: apply_patch, lib/elements/autocomplete.js tool: shell, npm test; "exit=$LASTEXITCODE"; node -e "const A=require('./lib/elements/autocomplete');const {PassThrough}=require('stream');const o=new PassThrough();const i=new PassThrough();const p=new A({message:'m',choices:[{title:'a',value:1}],suggest:async(s,c)=>c,stdin:i,stdout:o
+2026-12-23T02:58:01+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBv- | step record done
+2026-12-23T02:58:01+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBv- | attempt 1 ended: rejected
+2026-12-23T02:58:01+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBv- | step claim start
+2026-12-23T02:58:02+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBv- | attempt 2 of 3 on lib/elements/autocomplete.js, main is eac3d463aed9
+2026-12-23T02:58:02+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBv- | step claim done
+2026-12-23T02:58:02+05:30 | Planner | issue-AaKfK_8bh3OA-4qSKBv- | step brief start
+2026-12-23T02:58:02+05:30 | Planner | issue-AaKfK_8bh3OA-4qSKBv- | step brief done
+2026-12-23T02:58:02+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBv- | step fix start
+2026-12-23T02:58:02+05:30 | Planner | issue-AaKfK_8bh3OA-4qSKBv- | brief: Prefix the call `this.complete(this.render)` with `void` (i.e., `void this.complete(this.render);`) to indicate the promise is intentionally ignored.
+2026-12-23T02:58:08+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBv- | Tirion resumes session sess_abdbcaf8499eef63
+2026-12-23T02:58:45+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBv- | Tirion completed (exit 0), cost $0.00
+2026-12-23T02:58:45+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBv- | committed e982a944132f
+2026-12-23T02:58:45+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBv- | step fix done
+2026-12-23T02:58:45+05:30 | Inspector | issue-AaKfK_8bh3OA-4qSKBv- | step inspect start
+2026-12-23T02:58:47+05:30 | Inspector | issue-AaKfK_8bh3OA-4qSKBv- | model=openai/gpt-oss-120b status=200 tokens=465 input=403 output=42 remaining requests=69
+2026-12-23T02:58:47+05:30 | Inspector | issue-AaKfK_8bh3OA-4qSKBv- | approved e982a944132f: The diff adds the required `void` prefix to the promise call without altering functionality, satisfying the rule and brief.
+2026-12-23T02:58:47+05:30 | Inspector | issue-AaKfK_8bh3OA-4qSKBv- | step inspect done
+2026-12-23T02:58:47+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBv- | step publish start
+2026-12-23T02:58:52+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBv- | opened PR #14
+2026-12-23T02:58:52+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBv- | step publish done
+2026-12-23T02:58:52+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBv- | step gate start
+2026-12-23T02:58:53+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBv- | gate: waiting for SonarQube check, CI check
+2026-12-23T02:59:59+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBv- | gate: waiting for SonarQube check, CI check
+2026-12-23T03:00:15+05:30 | Crew | - | heartbeat
+2026-12-23T03:00:16+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBv- | gate: merge, SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T03:00:16+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBv- | step gate done
+2026-12-23T03:00:16+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBv- | step settle start
+2026-12-23T03:00:19+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBv- | merged PR #14 at e982a944132f
+2026-12-23T03:00:19+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBv- | step settle done
+2026-12-23T03:00:19+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBv- | step record start
+2026-12-23T03:00:19+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBv- | outcome merged: SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T03:00:19+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBv- | step record done
+2026-12-23T03:00:19+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBv- | attempt 2 ended: merged
+2026-12-23T03:00:20+05:30 | Scout | - | found 4 open issues and 13 low-coverage files
+2026-12-23T03:00:20+05:30 | Scout | issue-AaKfK_8bh3OA-4qSKBv_ | next job: javascript:S7059 in lib/elements/autocomplete.js
+2026-12-23T03:00:20+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBv_ | step claim start
+2026-12-23T03:00:21+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBv_ | attempt 1 of 3 on lib/elements/autocomplete.js, main is 1cc9e21601f4
+2026-12-23T03:00:21+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBv_ | step claim done
+2026-12-23T03:00:21+05:30 | Planner | issue-AaKfK_8bh3OA-4qSKBv_ | step brief start
+2026-12-23T03:00:22+05:30 | Planner | issue-AaKfK_8bh3OA-4qSKBv_ | model=openai/gpt-oss-120b status=200 tokens=1564 input=1297 output=184 remaining requests=68
+2026-12-23T03:00:22+05:30 | Planner | issue-AaKfK_8bh3OA-4qSKBv_ | step brief done
+2026-12-23T03:00:22+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBv_ | step fix start
+2026-12-23T03:00:22+05:30 | Planner | issue-AaKfK_8bh3OA-4qSKBv_ | brief: Move the `void this.complete(this.render);` line to a micro‑task after construction, e.g., `Promise.resolve().then(() => this.complete(this.render));` while keeping the rest of the constructor unchanged.
+2026-12-23T03:00:27+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBv_ | Tirion starts
+2026-12-23T03:02:04+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBv_ | Tirion completed (exit 0), cost $0.00
+2026-12-23T03:02:05+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBv_ | committed 5c1d1974e367
+2026-12-23T03:02:05+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBv_ | step fix done
+2026-12-23T03:02:05+05:30 | Inspector | issue-AaKfK_8bh3OA-4qSKBv_ | step inspect start
+2026-12-23T03:02:06+05:30 | Inspector | issue-AaKfK_8bh3OA-4qSKBv_ | model=openai/gpt-oss-120b status=200 tokens=525 input=416 output=73 remaining requests=67
+2026-12-23T03:02:06+05:30 | Inspector | issue-AaKfK_8bh3OA-4qSKBv_ | step inspect done
+2026-12-23T03:02:06+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBv_ | step publish start
+2026-12-23T03:02:06+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBv_ | step publish done
+2026-12-23T03:02:06+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBv_ | step gate start
+2026-12-23T03:02:06+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBv_ | step gate done
+2026-12-23T03:02:06+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBv_ | step settle start
+2026-12-23T03:02:06+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBv_ | step settle done
+2026-12-23T03:02:06+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBv_ | step record start
+2026-12-23T03:02:06+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBv_ | outcome rejected: Inspector: The diff moves the async call into a micro‑task as required, but it also adds an extra line `this.completing = true;` which was not part of the brief. This modifies constructor behavior beyond the requested change, so the patch should be rejected.
+2026-12-23T03:02:06+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBv_ | step record done
+2026-12-23T03:02:06+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBv_ | attempt 1 ended: rejected
+2026-12-23T03:02:06+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBv_ | step claim start
+2026-12-23T03:02:07+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBv_ | attempt 2 of 3 on lib/elements/autocomplete.js, main is 1cc9e21601f4
+2026-12-23T03:02:07+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBv_ | step claim done
+2026-12-23T03:02:07+05:30 | Planner | issue-AaKfK_8bh3OA-4qSKBv_ | step brief start
+2026-12-23T03:02:07+05:30 | Planner | issue-AaKfK_8bh3OA-4qSKBv_ | step brief done
+2026-12-23T03:02:07+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBv_ | step fix start
+2026-12-23T03:02:07+05:30 | Planner | issue-AaKfK_8bh3OA-4qSKBv_ | brief: Move the `void this.complete(this.render);` line to a micro‑task after construction, e.g., `Promise.resolve().then(() => this.complete(this.render));` while keeping the rest of the constructor unchanged.
+2026-12-23T03:02:13+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBv_ | Tirion resumes session sess_5d83b20f8a8b306d
+2026-12-23T03:02:54+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBv_ | Tirion completed (exit 0), cost $0.00
+2026-12-23T03:02:54+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBv_ | committed 01cbc5c99d77
+2026-12-23T03:02:54+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBv_ | step fix done
+2026-12-23T03:02:54+05:30 | Inspector | issue-AaKfK_8bh3OA-4qSKBv_ | step inspect start
+2026-12-23T03:02:56+05:30 | Inspector | issue-AaKfK_8bh3OA-4qSKBv_ | model=openai/gpt-oss-120b status=200 tokens=526 input=400 output=65 remaining requests=66
+2026-12-23T03:02:56+05:30 | Inspector | issue-AaKfK_8bh3OA-4qSKBv_ | approved 01cbc5c99d77: The constructor no longer calls the async operation directly; it now schedules it as a micro‑task using queueMicrotask, which fulfills the requirement to move the call out of the constructor while preserving behavior. No other changes were introduced.
+2026-12-23T03:02:56+05:30 | Inspector | issue-AaKfK_8bh3OA-4qSKBv_ | step inspect done
+2026-12-23T03:02:56+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBv_ | step publish start
+2026-12-23T03:03:00+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBv_ | opened PR #15
+2026-12-23T03:03:00+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBv_ | step publish done
+2026-12-23T03:03:00+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBv_ | step gate start
+2026-12-23T03:03:01+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBv_ | gate: waiting for SonarQube check, CI check
+2026-12-23T03:04:08+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBv_ | gate: waiting for CI check
+2026-12-23T03:04:25+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBv_ | gate: merge, SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T03:04:25+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBv_ | step gate done
+2026-12-23T03:04:25+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBv_ | step settle start
+2026-12-23T03:04:29+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBv_ | merged PR #15 at 01cbc5c99d77
+2026-12-23T03:04:29+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBv_ | step settle done
+2026-12-23T03:04:29+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBv_ | step record start
+2026-12-23T03:04:29+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBv_ | outcome merged: SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T03:04:29+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBv_ | step record done
+2026-12-23T03:04:29+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBv_ | attempt 2 ended: merged
+2026-12-23T03:04:30+05:30 | Scout | - | found 3 open issues and 13 low-coverage files
+2026-12-23T03:04:30+05:30 | Scout | issue-AaKfK_8bh3OA-4qSKBwD | next job: javascript:S9383 in lib/elements/autocomplete.js
+2026-12-23T03:04:30+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwD | step claim start
+2026-12-23T03:04:31+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwD | attempt 1 of 3 on lib/elements/autocomplete.js, main is 252311d34aa9
+2026-12-23T03:04:31+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwD | step claim done
+2026-12-23T03:04:31+05:30 | Planner | issue-AaKfK_8bh3OA-4qSKBwD | step brief start
+2026-12-23T03:04:32+05:30 | Planner | issue-AaKfK_8bh3OA-4qSKBwD | model=openai/gpt-oss-120b status=200 tokens=1230 input=1044 output=122 remaining requests=65
+2026-12-23T03:04:32+05:30 | Planner | issue-AaKfK_8bh3OA-4qSKBwD | step brief done
+2026-12-23T03:04:32+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBwD | step fix start
+2026-12-23T03:04:32+05:30 | Planner | issue-AaKfK_8bh3OA-4qSKBwD | brief: Add a void operator before the this.complete(this.render) call (or make the method async and await it) so the promise is explicitly ignored.
+2026-12-23T03:04:36+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBwD | Tirion starts
+2026-12-23T03:05:15+05:30 | Crew | - | heartbeat
+2026-12-23T03:05:33+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBwD | Tirion completed (exit 0), cost $0.00
+2026-12-23T03:05:33+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBwD | committed 920dcfca13d1
+2026-12-23T03:05:33+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBwD | step fix done
+2026-12-23T03:05:33+05:30 | Inspector | issue-AaKfK_8bh3OA-4qSKBwD | step inspect start
+2026-12-23T03:05:35+05:30 | Inspector | issue-AaKfK_8bh3OA-4qSKBwD | model=openai/gpt-oss-120b status=200 tokens=471 input=393 output=45 remaining requests=64
+2026-12-23T03:05:35+05:30 | Inspector | issue-AaKfK_8bh3OA-4qSKBwD | approved 920dcfca13d1: The diff adds the required void operator to the promise-returning call, satisfying the lint rule without altering runtime behavior or test outcomes.
+2026-12-23T03:05:35+05:30 | Inspector | issue-AaKfK_8bh3OA-4qSKBwD | step inspect done
+2026-12-23T03:05:35+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwD | step publish start
+2026-12-23T03:05:39+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwD | opened PR #16
+2026-12-23T03:05:39+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwD | step publish done
+2026-12-23T03:05:39+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwD | step gate start
+2026-12-23T03:05:40+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwD | gate: waiting for SonarQube check, CI check
+2026-12-23T03:06:47+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwD | gate: merge, SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T03:06:47+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwD | step gate done
+2026-12-23T03:06:47+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwD | step settle start
+2026-12-23T03:06:50+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwD | merged PR #16 at 920dcfca13d1
+2026-12-23T03:06:50+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwD | step settle done
+2026-12-23T03:06:50+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwD | step record start
+2026-12-23T03:06:50+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwD | outcome merged: SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T03:06:50+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwD | step record done
+2026-12-23T03:06:50+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwD | attempt 1 ended: merged
+2026-12-23T03:06:51+05:30 | Scout | - | found 2 open issues and 13 low-coverage files
+2026-12-23T03:06:51+05:30 | Scout | issue-AaKfK_8bh3OA-4qSKBwE | next job: javascript:S9383 in lib/elements/autocomplete.js
+2026-12-23T03:06:51+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwE | step claim start
+2026-12-23T03:06:53+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwE | attempt 1 of 3 on lib/elements/autocomplete.js, main is 20972a9622f2
+2026-12-23T03:06:53+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwE | step claim done
+2026-12-23T03:06:53+05:30 | Planner | issue-AaKfK_8bh3OA-4qSKBwE | step brief start
+2026-12-23T03:06:54+05:30 | Planner | issue-AaKfK_8bh3OA-4qSKBwE | model=openai/gpt-oss-120b status=200 tokens=1237 input=1047 output=117 remaining requests=63
+2026-12-23T03:06:54+05:30 | Planner | issue-AaKfK_8bh3OA-4qSKBwE | step brief done
+2026-12-23T03:06:54+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBwE | step fix start
+2026-12-23T03:06:54+05:30 | Planner | issue-AaKfK_8bh3OA-4qSKBwE | brief: Prefix the call with `void` (i.e., change to `void this.complete(this.render);`) so the promise is explicitly ignored.
+2026-12-23T03:06:58+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBwE | Tirion starts
+2026-12-23T03:07:45+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBwE | Tirion failed (exit 1), cost $0.00
+2026-12-23T03:07:45+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBwE | step fix done
+2026-12-23T03:07:45+05:30 | Inspector | issue-AaKfK_8bh3OA-4qSKBwE | step inspect start
+2026-12-23T03:07:45+05:30 | Inspector | issue-AaKfK_8bh3OA-4qSKBwE | step inspect done
+2026-12-23T03:07:45+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwE | step publish start
+2026-12-23T03:07:45+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwE | step publish done
+2026-12-23T03:07:45+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwE | step gate start
+2026-12-23T03:07:45+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwE | step gate done
+2026-12-23T03:07:45+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwE | step settle start
+2026-12-23T03:07:45+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwE | step settle done
+2026-12-23T03:07:45+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwE | step record start
+2026-12-23T03:07:45+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwE | outcome rejected: Tirion failed: tirion: session sess_5fae5388525a1308 tool: read_slice, lib/elements/autocomplete.js tool: read_slice, package.json tool: grep, this\.complete\(|\bvoid \w+[.(] tool: apply_patch, lib/elements/autocomplete.js tool: shell, npm test; "exit=$LASTEXITCODE"; git diff --stat; git diff tool: shell, npm test; "exit=$LASTEXITCODE"; git diff --stat; git diff, failed: exit 129 tool: shell, npm test tool: shell, npm test, failed: exit 1 tool: shell, git diff -- lib/elements/autocomplete.js too
+2026-12-23T03:07:45+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwE | step record done
+2026-12-23T03:07:45+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwE | attempt 1 ended: rejected
+2026-12-23T03:07:45+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwE | step claim start
+2026-12-23T03:07:46+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwE | attempt 2 of 3 on lib/elements/autocomplete.js, main is 20972a9622f2
+2026-12-23T03:07:46+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwE | step claim done
+2026-12-23T03:07:46+05:30 | Planner | issue-AaKfK_8bh3OA-4qSKBwE | step brief start
+2026-12-23T03:07:46+05:30 | Planner | issue-AaKfK_8bh3OA-4qSKBwE | step brief done
+2026-12-23T03:07:46+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBwE | step fix start
+2026-12-23T03:07:46+05:30 | Planner | issue-AaKfK_8bh3OA-4qSKBwE | brief: Prefix the call with `void` (i.e., change to `void this.complete(this.render);`) so the promise is explicitly ignored.
+2026-12-23T03:07:52+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBwE | Tirion resumes session sess_5fae5388525a1308
+2026-12-23T03:08:23+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBwE | Tirion completed (exit 0), cost $0.00
+2026-12-23T03:08:23+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBwE | committed 5c6712a3ad62
+2026-12-23T03:08:23+05:30 | Fixer | issue-AaKfK_8bh3OA-4qSKBwE | step fix done
+2026-12-23T03:08:23+05:30 | Inspector | issue-AaKfK_8bh3OA-4qSKBwE | step inspect start
+2026-12-23T03:08:25+05:30 | Inspector | issue-AaKfK_8bh3OA-4qSKBwE | model=openai/gpt-oss-120b status=200 tokens=478 input=411 output=46 remaining requests=62
+2026-12-23T03:08:25+05:30 | Inspector | issue-AaKfK_8bh3OA-4qSKBwE | approved 5c6712a3ad62: The diff only prefixes the promise-returning call with `void` to explicitly ignore its result, matching the brief and not altering behavior.
+2026-12-23T03:08:25+05:30 | Inspector | issue-AaKfK_8bh3OA-4qSKBwE | step inspect done
+2026-12-23T03:08:25+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwE | step publish start
+2026-12-23T03:08:30+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwE | opened PR #17
+2026-12-23T03:08:30+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwE | step publish done
+2026-12-23T03:08:30+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwE | step gate start
+2026-12-23T03:08:31+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwE | gate: waiting for SonarQube check, CI check
+2026-12-23T03:09:38+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwE | gate: merge, SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T03:09:38+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwE | step gate done
+2026-12-23T03:09:38+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwE | step settle start
+2026-12-23T03:09:42+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwE | merged PR #17 at 5c6712a3ad62
+2026-12-23T03:09:42+05:30 | Gatekeeper | issue-AaKfK_8bh3OA-4qSKBwE | step settle done
+2026-12-23T03:09:42+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwE | step record start
+2026-12-23T03:09:42+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwE | outcome merged: SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T03:09:42+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwE | step record done
+2026-12-23T03:09:42+05:30 | Crew | issue-AaKfK_8bh3OA-4qSKBwE | attempt 2 ended: merged
+2026-12-23T03:09:43+05:30 | Scout | - | found 1 open issue and 13 low-coverage files
+2026-12-23T03:09:43+05:30 | Scout | test-index-js | next job: coverage in index.js
+2026-12-23T03:09:43+05:30 | Crew | test-index-js | step claim start
+2026-12-23T03:09:44+05:30 | Crew | test-index-js | attempt 1 of 3 on index.js, main is 33e8062ad2b7
+2026-12-23T03:09:44+05:30 | Crew | test-index-js | step claim done
+2026-12-23T03:09:44+05:30 | Planner | test-index-js | step brief start
+2026-12-23T03:09:45+05:30 | Planner | test-index-js | model=openai/gpt-oss-120b status=200 tokens=734 input=604 output=88 remaining requests=61
+2026-12-23T03:09:45+05:30 | Planner | test-index-js | step brief done
+2026-12-23T03:09:45+05:30 | Fixer | test-index-js | step fix start
+2026-12-23T03:09:45+05:30 | Planner | test-index-js | brief: Create tests that exercise all exported functions and edge cases in index.js to increase coverage.
+2026-12-23T03:09:50+05:30 | Fixer | test-index-js | Tirion starts
+2026-12-23T03:10:15+05:30 | Crew | - | heartbeat
+2026-12-23T03:11:09+05:30 | Fixer | test-index-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T03:11:09+05:30 | Fixer | test-index-js | committed a037a6c0f33a
+2026-12-23T03:11:09+05:30 | Fixer | test-index-js | step fix done
+2026-12-23T03:11:09+05:30 | Inspector | test-index-js | step inspect start
+2026-12-23T03:11:09+05:30 | Inspector | test-index-js | step inspect done
+2026-12-23T03:11:09+05:30 | Gatekeeper | test-index-js | step publish start
+2026-12-23T03:11:09+05:30 | Gatekeeper | test-index-js | step publish done
+2026-12-23T03:11:09+05:30 | Gatekeeper | test-index-js | step gate start
+2026-12-23T03:11:09+05:30 | Gatekeeper | test-index-js | step gate done
+2026-12-23T03:11:09+05:30 | Gatekeeper | test-index-js | step settle start
+2026-12-23T03:11:09+05:30 | Gatekeeper | test-index-js | step settle done
+2026-12-23T03:11:09+05:30 | Crew | test-index-js | step record start
+2026-12-23T03:11:09+05:30 | Crew | test-index-js | outcome rejected: too-large: * (180 changed lines exceeds 150)
+2026-12-23T03:11:09+05:30 | Crew | test-index-js | step record done
+2026-12-23T03:11:09+05:30 | Crew | test-index-js | attempt 1 ended: rejected
+2026-12-23T03:11:09+05:30 | Crew | test-index-js | step claim start
+2026-12-23T03:11:10+05:30 | Crew | test-index-js | attempt 2 of 3 on index.js, main is 33e8062ad2b7
+2026-12-23T03:11:10+05:30 | Crew | test-index-js | step claim done
+2026-12-23T03:11:10+05:30 | Planner | test-index-js | step brief start
+2026-12-23T03:11:10+05:30 | Planner | test-index-js | step brief done
+2026-12-23T03:11:10+05:30 | Fixer | test-index-js | step fix start
+2026-12-23T03:11:10+05:30 | Planner | test-index-js | brief: Create tests that exercise all exported functions and edge cases in index.js to increase coverage.
+2026-12-23T03:11:15+05:30 | Fixer | test-index-js | Tirion resumes session sess_9bfc7aaa60838c10
+2026-12-23T03:12:16+05:30 | Fixer | test-index-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T03:12:16+05:30 | Fixer | test-index-js | committed 68ac2d6c48cf
+2026-12-23T03:12:16+05:30 | Fixer | test-index-js | step fix done
+2026-12-23T03:12:16+05:30 | Inspector | test-index-js | step inspect start
+2026-12-23T03:12:17+05:30 | Inspector | test-index-js | step inspect done
+2026-12-23T03:12:17+05:30 | Gatekeeper | test-index-js | step publish start
+2026-12-23T03:12:17+05:30 | Gatekeeper | test-index-js | step publish done
+2026-12-23T03:12:17+05:30 | Gatekeeper | test-index-js | step gate start
+2026-12-23T03:12:17+05:30 | Gatekeeper | test-index-js | step gate done
+2026-12-23T03:12:17+05:30 | Gatekeeper | test-index-js | step settle start
+2026-12-23T03:12:17+05:30 | Gatekeeper | test-index-js | step settle done
+2026-12-23T03:12:17+05:30 | Crew | test-index-js | step record start
+2026-12-23T03:12:17+05:30 | Crew | test-index-js | outcome rejected: weak-tests: no suitable mutation
+2026-12-23T03:12:17+05:30 | Crew | test-index-js | step record done
+2026-12-23T03:12:17+05:30 | Crew | test-index-js | attempt 2 ended: rejected
+2026-12-23T03:12:17+05:30 | Crew | test-index-js | step claim start
+2026-12-23T03:12:18+05:30 | Crew | test-index-js | attempt 3 of 3 on index.js, main is 33e8062ad2b7
+2026-12-23T03:12:18+05:30 | Crew | test-index-js | step claim done
+2026-12-23T03:12:18+05:30 | Planner | test-index-js | step brief start
+2026-12-23T03:12:18+05:30 | Planner | test-index-js | step brief done
+2026-12-23T03:12:18+05:30 | Fixer | test-index-js | step fix start
+2026-12-23T03:12:18+05:30 | Planner | test-index-js | brief: Create tests that exercise all exported functions and edge cases in index.js to increase coverage.
+2026-12-23T03:12:23+05:30 | Fixer | test-index-js | Tirion resumes session sess_9bfc7aaa60838c10
+2026-12-23T03:14:19+05:30 | Fixer | test-index-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T03:14:20+05:30 | Fixer | test-index-js | committed 6757eca8e5a6
+2026-12-23T03:14:20+05:30 | Fixer | test-index-js | step fix done
+2026-12-23T03:14:20+05:30 | Inspector | test-index-js | step inspect start
+2026-12-23T03:14:21+05:30 | Inspector | test-index-js | step inspect done
+2026-12-23T03:14:21+05:30 | Gatekeeper | test-index-js | step publish start
+2026-12-23T03:14:21+05:30 | Gatekeeper | test-index-js | step publish done
+2026-12-23T03:14:21+05:30 | Gatekeeper | test-index-js | step gate start
+2026-12-23T03:14:21+05:30 | Gatekeeper | test-index-js | step gate done
+2026-12-23T03:14:21+05:30 | Gatekeeper | test-index-js | step settle start
+2026-12-23T03:14:21+05:30 | Gatekeeper | test-index-js | step settle done
+2026-12-23T03:14:21+05:30 | Crew | test-index-js | step record start
+2026-12-23T03:14:21+05:30 | Crew | test-index-js | outcome parked: weak-tests: no suitable mutation
+2026-12-23T03:14:21+05:30 | Crew | test-index-js | step record done
+2026-12-23T03:14:21+05:30 | Crew | test-index-js | attempt 3 ended: parked
+2026-12-23T03:14:22+05:30 | Scout | - | found 0 open issues and 13 low-coverage files
+2026-12-23T03:14:22+05:30 | Scout | test-lib-elements-multiselect-js | next job: coverage in lib/elements/multiselect.js
+2026-12-23T03:14:22+05:30 | Crew | test-lib-elements-multiselect-js | step claim start
+2026-12-23T03:14:23+05:30 | Crew | test-lib-elements-multiselect-js | attempt 1 of 3 on lib/elements/multiselect.js, main is 33e8062ad2b7
+2026-12-23T03:14:23+05:30 | Crew | test-lib-elements-multiselect-js | step claim done
+2026-12-23T03:14:23+05:30 | Planner | test-lib-elements-multiselect-js | step brief start
+2026-12-23T03:14:24+05:30 | Planner | test-lib-elements-multiselect-js | model=openai/gpt-oss-120b status=200 tokens=507 input=362 output=115 remaining requests=60
+2026-12-23T03:14:24+05:30 | Planner | test-lib-elements-multiselect-js | step brief done
+2026-12-23T03:14:24+05:30 | Fixer | test-lib-elements-multiselect-js | step fix start
+2026-12-23T03:14:24+05:30 | Planner | test-lib-elements-multiselect-js | brief: Create tests that exercise the various branches and edge cases of multiselect.js to increase its coverage without changing its runtime behavior.
+2026-12-23T03:14:28+05:30 | Fixer | test-lib-elements-multiselect-js | Tirion starts
+2026-12-23T03:15:15+05:30 | Crew | - | heartbeat
+2026-12-23T03:18:34+05:30 | Fixer | test-lib-elements-multiselect-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T03:18:34+05:30 | Fixer | test-lib-elements-multiselect-js | committed 57d37db0b06a
+2026-12-23T03:18:34+05:30 | Fixer | test-lib-elements-multiselect-js | step fix done
+2026-12-23T03:18:34+05:30 | Inspector | test-lib-elements-multiselect-js | step inspect start
+2026-12-23T03:18:34+05:30 | Inspector | test-lib-elements-multiselect-js | step inspect done
+2026-12-23T03:18:34+05:30 | Gatekeeper | test-lib-elements-multiselect-js | step publish start
+2026-12-23T03:18:35+05:30 | Gatekeeper | test-lib-elements-multiselect-js | step publish done
+2026-12-23T03:18:35+05:30 | Gatekeeper | test-lib-elements-multiselect-js | step gate start
+2026-12-23T03:18:35+05:30 | Gatekeeper | test-lib-elements-multiselect-js | step gate done
+2026-12-23T03:18:35+05:30 | Gatekeeper | test-lib-elements-multiselect-js | step settle start
+2026-12-23T03:18:35+05:30 | Gatekeeper | test-lib-elements-multiselect-js | step settle done
+2026-12-23T03:18:35+05:30 | Crew | test-lib-elements-multiselect-js | step record start
+2026-12-23T03:18:35+05:30 | Crew | test-lib-elements-multiselect-js | outcome rejected: too-large: * (285 changed lines exceeds 150)
+2026-12-23T03:18:35+05:30 | Crew | test-lib-elements-multiselect-js | step record done
+2026-12-23T03:18:35+05:30 | Crew | test-lib-elements-multiselect-js | attempt 1 ended: rejected
+2026-12-23T03:18:35+05:30 | Crew | test-lib-elements-multiselect-js | step claim start
+2026-12-23T03:18:36+05:30 | Crew | test-lib-elements-multiselect-js | attempt 2 of 3 on lib/elements/multiselect.js, main is 33e8062ad2b7
+2026-12-23T03:18:36+05:30 | Crew | test-lib-elements-multiselect-js | step claim done
+2026-12-23T03:18:36+05:30 | Planner | test-lib-elements-multiselect-js | step brief start
+2026-12-23T03:18:36+05:30 | Planner | test-lib-elements-multiselect-js | step brief done
+2026-12-23T03:18:36+05:30 | Fixer | test-lib-elements-multiselect-js | step fix start
+2026-12-23T03:18:36+05:30 | Planner | test-lib-elements-multiselect-js | brief: Create tests that exercise the various branches and edge cases of multiselect.js to increase its coverage without changing its runtime behavior.
+2026-12-23T03:18:42+05:30 | Fixer | test-lib-elements-multiselect-js | Tirion resumes session sess_848946f7422226d3
+2026-12-23T03:19:36+05:30 | Fixer | test-lib-elements-multiselect-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T03:19:36+05:30 | Fixer | test-lib-elements-multiselect-js | committed a41764c2cf6d
+2026-12-23T03:19:36+05:30 | Fixer | test-lib-elements-multiselect-js | step fix done
+2026-12-23T03:19:36+05:30 | Inspector | test-lib-elements-multiselect-js | step inspect start
+2026-12-23T03:19:40+05:30 | Inspector | test-lib-elements-multiselect-js | model=openai/gpt-oss-120b status=200 tokens=2455 input=2360 output=55 remaining requests=59
+2026-12-23T03:19:40+05:30 | Inspector | test-lib-elements-multiselect-js | approved a41764c2cf6d: The diff only adds new test files exercising various branches of multiselect.js without modifying production code, aligning with the brief to increase coverage. No behavior changes or hidden issues are introduced.
+2026-12-23T03:19:40+05:30 | Inspector | test-lib-elements-multiselect-js | step inspect done
+2026-12-23T03:19:40+05:30 | Gatekeeper | test-lib-elements-multiselect-js | step publish start
+2026-12-23T03:19:44+05:30 | Gatekeeper | test-lib-elements-multiselect-js | opened PR #18
+2026-12-23T03:19:44+05:30 | Gatekeeper | test-lib-elements-multiselect-js | step publish done
+2026-12-23T03:19:44+05:30 | Gatekeeper | test-lib-elements-multiselect-js | step gate start
+2026-12-23T03:19:45+05:30 | Gatekeeper | test-lib-elements-multiselect-js | gate: waiting for SonarQube check, CI check
+2026-12-23T03:20:15+05:30 | Crew | - | heartbeat
+2026-12-23T03:20:52+05:30 | Gatekeeper | test-lib-elements-multiselect-js | gate: merge, SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T03:20:52+05:30 | Gatekeeper | test-lib-elements-multiselect-js | step gate done
+2026-12-23T03:20:52+05:30 | Gatekeeper | test-lib-elements-multiselect-js | step settle start
+2026-12-23T03:20:55+05:30 | Gatekeeper | test-lib-elements-multiselect-js | merged PR #18 at a41764c2cf6d
+2026-12-23T03:20:55+05:30 | Gatekeeper | test-lib-elements-multiselect-js | step settle done
+2026-12-23T03:20:55+05:30 | Crew | test-lib-elements-multiselect-js | step record start
+2026-12-23T03:20:55+05:30 | Crew | test-lib-elements-multiselect-js | outcome merged: SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T03:20:55+05:30 | Crew | test-lib-elements-multiselect-js | step record done
+2026-12-23T03:20:55+05:30 | Crew | test-lib-elements-multiselect-js | attempt 2 ended: merged
+2026-12-23T03:20:56+05:30 | Scout | - | found 0 open issues and 13 low-coverage files
+2026-12-23T03:20:56+05:30 | Scout | test-lib-elements-autocompleteMultiselect-js | next job: coverage in lib/elements/autocompleteMultiselect.js
+2026-12-23T03:20:56+05:30 | Crew | test-lib-elements-autocompleteMultiselect-js | step claim start
+2026-12-23T03:20:58+05:30 | Crew | test-lib-elements-autocompleteMultiselect-js | attempt 1 of 3 on lib/elements/autocompleteMultiselect.js, main is 749ae72a0aa0
+2026-12-23T03:20:58+05:30 | Crew | test-lib-elements-autocompleteMultiselect-js | step claim done
+2026-12-23T03:20:58+05:30 | Planner | test-lib-elements-autocompleteMultiselect-js | step brief start
+2026-12-23T03:20:58+05:30 | Planner | test-lib-elements-autocompleteMultiselect-js | model=openai/gpt-oss-120b status=200 tokens=755 input=621 output=111 remaining requests=58
+2026-12-23T03:20:58+05:30 | Planner | test-lib-elements-autocompleteMultiselect-js | step brief done
+2026-12-23T03:20:58+05:30 | Fixer | test-lib-elements-autocompleteMultiselect-js | step fix start
+2026-12-23T03:20:58+05:30 | Planner | test-lib-elements-autocompleteMultiselect-js | brief: Create tests that exercise all branches and edge cases in lib/elements/autocompleteMultiselect.js to raise its coverage.
+2026-12-23T03:21:02+05:30 | Fixer | test-lib-elements-autocompleteMultiselect-js | Tirion starts
+2026-12-23T03:22:51+05:30 | Fixer | test-lib-elements-autocompleteMultiselect-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T03:22:52+05:30 | Fixer | test-lib-elements-autocompleteMultiselect-js | committed e1b83a35f447
+2026-12-23T03:22:52+05:30 | Fixer | test-lib-elements-autocompleteMultiselect-js | step fix done
+2026-12-23T03:22:52+05:30 | Inspector | test-lib-elements-autocompleteMultiselect-js | step inspect start
+2026-12-23T03:22:52+05:30 | Inspector | test-lib-elements-autocompleteMultiselect-js | step inspect done
+2026-12-23T03:22:52+05:30 | Gatekeeper | test-lib-elements-autocompleteMultiselect-js | step publish start
+2026-12-23T03:22:52+05:30 | Gatekeeper | test-lib-elements-autocompleteMultiselect-js | step publish done
+2026-12-23T03:22:52+05:30 | Gatekeeper | test-lib-elements-autocompleteMultiselect-js | step gate start
+2026-12-23T03:22:52+05:30 | Gatekeeper | test-lib-elements-autocompleteMultiselect-js | step gate done
+2026-12-23T03:22:52+05:30 | Gatekeeper | test-lib-elements-autocompleteMultiselect-js | step settle start
+2026-12-23T03:22:52+05:30 | Gatekeeper | test-lib-elements-autocompleteMultiselect-js | step settle done
+2026-12-23T03:22:52+05:30 | Crew | test-lib-elements-autocompleteMultiselect-js | step record start
+2026-12-23T03:22:52+05:30 | Crew | test-lib-elements-autocompleteMultiselect-js | outcome rejected: too-large: * (250 changed lines exceeds 150)
+2026-12-23T03:22:52+05:30 | Crew | test-lib-elements-autocompleteMultiselect-js | step record done
+2026-12-23T03:22:52+05:30 | Crew | test-lib-elements-autocompleteMultiselect-js | attempt 1 ended: rejected
+2026-12-23T03:22:52+05:30 | Crew | test-lib-elements-autocompleteMultiselect-js | step claim start
+2026-12-23T03:22:53+05:30 | Crew | test-lib-elements-autocompleteMultiselect-js | attempt 2 of 3 on lib/elements/autocompleteMultiselect.js, main is 749ae72a0aa0
+2026-12-23T03:22:53+05:30 | Crew | test-lib-elements-autocompleteMultiselect-js | step claim done
+2026-12-23T03:22:53+05:30 | Planner | test-lib-elements-autocompleteMultiselect-js | step brief start
+2026-12-23T03:22:53+05:30 | Planner | test-lib-elements-autocompleteMultiselect-js | step brief done
+2026-12-23T03:22:53+05:30 | Fixer | test-lib-elements-autocompleteMultiselect-js | step fix start
+2026-12-23T03:22:53+05:30 | Planner | test-lib-elements-autocompleteMultiselect-js | brief: Create tests that exercise all branches and edge cases in lib/elements/autocompleteMultiselect.js to raise its coverage.
+2026-12-23T03:22:58+05:30 | Fixer | test-lib-elements-autocompleteMultiselect-js | Tirion resumes session sess_469ea84b8099687e
+2026-12-23T03:24:02+05:30 | Fixer | test-lib-elements-autocompleteMultiselect-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T03:24:02+05:30 | Fixer | test-lib-elements-autocompleteMultiselect-js | committed 20ab4ed9de18
+2026-12-23T03:24:02+05:30 | Fixer | test-lib-elements-autocompleteMultiselect-js | step fix done
+2026-12-23T03:24:02+05:30 | Inspector | test-lib-elements-autocompleteMultiselect-js | step inspect start
+2026-12-23T03:24:05+05:30 | Inspector | test-lib-elements-autocompleteMultiselect-js | model=openai/gpt-oss-120b status=200 tokens=2373 input=2294 output=56 remaining requests=57
+2026-12-23T03:24:05+05:30 | Inspector | test-lib-elements-autocompleteMultiselect-js | approved 20ab4ed9de18: The diff only adds new test files that exercise various branches and edge cases of lib/elements/autocompleteMultiselect.js, aligning with the request to improve coverage without altering existing code behavior.
+2026-12-23T03:24:05+05:30 | Inspector | test-lib-elements-autocompleteMultiselect-js | step inspect done
+2026-12-23T03:24:05+05:30 | Gatekeeper | test-lib-elements-autocompleteMultiselect-js | step publish start
+2026-12-23T03:24:09+05:30 | Gatekeeper | test-lib-elements-autocompleteMultiselect-js | opened PR #19
+2026-12-23T03:24:09+05:30 | Gatekeeper | test-lib-elements-autocompleteMultiselect-js | step publish done
+2026-12-23T03:24:09+05:30 | Gatekeeper | test-lib-elements-autocompleteMultiselect-js | step gate start
+2026-12-23T03:24:10+05:30 | Gatekeeper | test-lib-elements-autocompleteMultiselect-js | gate: waiting for SonarQube check, CI check
+2026-12-23T03:25:15+05:30 | Crew | - | heartbeat
+2026-12-23T03:25:16+05:30 | Gatekeeper | test-lib-elements-autocompleteMultiselect-js | gate: merge, SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T03:25:16+05:30 | Gatekeeper | test-lib-elements-autocompleteMultiselect-js | step gate done
+2026-12-23T03:25:16+05:30 | Gatekeeper | test-lib-elements-autocompleteMultiselect-js | step settle start
+2026-12-23T03:25:20+05:30 | Gatekeeper | test-lib-elements-autocompleteMultiselect-js | merged PR #19 at 20ab4ed9de18
+2026-12-23T03:25:20+05:30 | Gatekeeper | test-lib-elements-autocompleteMultiselect-js | step settle done
+2026-12-23T03:25:20+05:30 | Crew | test-lib-elements-autocompleteMultiselect-js | step record start
+2026-12-23T03:25:20+05:30 | Crew | test-lib-elements-autocompleteMultiselect-js | outcome merged: SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T03:25:20+05:30 | Crew | test-lib-elements-autocompleteMultiselect-js | step record done
+2026-12-23T03:25:20+05:30 | Crew | test-lib-elements-autocompleteMultiselect-js | attempt 2 ended: merged
+2026-12-23T03:25:21+05:30 | Scout | - | found 0 open issues and 11 low-coverage files
+2026-12-23T03:25:21+05:30 | Scout | test-lib-elements-select-js | next job: coverage in lib/elements/select.js
+2026-12-23T03:25:21+05:30 | Crew | test-lib-elements-select-js | step claim start
+2026-12-23T03:25:22+05:30 | Crew | test-lib-elements-select-js | attempt 1 of 3 on lib/elements/select.js, main is f2bba4ee65cb
+2026-12-23T03:25:22+05:30 | Crew | test-lib-elements-select-js | step claim done
+2026-12-23T03:25:22+05:30 | Planner | test-lib-elements-select-js | step brief start
+2026-12-23T03:25:23+05:30 | Planner | test-lib-elements-select-js | model=openai/gpt-oss-120b status=200 tokens=481 input=356 output=93 remaining requests=56
+2026-12-23T03:25:23+05:30 | Planner | test-lib-elements-select-js | step brief done
+2026-12-23T03:25:23+05:30 | Fixer | test-lib-elements-select-js | step fix start
+2026-12-23T03:25:23+05:30 | Planner | test-lib-elements-select-js | brief: Create tests that exercise all branches and edge cases in lib/elements/select.js to raise its test coverage.
+2026-12-23T03:25:29+05:30 | Fixer | test-lib-elements-select-js | Tirion starts
+2026-12-23T03:27:05+05:30 | Fixer | test-lib-elements-select-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T03:27:05+05:30 | Fixer | test-lib-elements-select-js | committed 7a7a3bf9549f
+2026-12-23T03:27:05+05:30 | Fixer | test-lib-elements-select-js | step fix done
+2026-12-23T03:27:05+05:30 | Inspector | test-lib-elements-select-js | step inspect start
+2026-12-23T03:27:06+05:30 | Inspector | test-lib-elements-select-js | step inspect done
+2026-12-23T03:27:06+05:30 | Gatekeeper | test-lib-elements-select-js | step publish start
+2026-12-23T03:27:06+05:30 | Gatekeeper | test-lib-elements-select-js | step publish done
+2026-12-23T03:27:06+05:30 | Gatekeeper | test-lib-elements-select-js | step gate start
+2026-12-23T03:27:06+05:30 | Gatekeeper | test-lib-elements-select-js | step gate done
+2026-12-23T03:27:06+05:30 | Gatekeeper | test-lib-elements-select-js | step settle start
+2026-12-23T03:27:06+05:30 | Gatekeeper | test-lib-elements-select-js | step settle done
+2026-12-23T03:27:06+05:30 | Crew | test-lib-elements-select-js | step record start
+2026-12-23T03:27:06+05:30 | Crew | test-lib-elements-select-js | outcome rejected: too-large: * (175 changed lines exceeds 150)
+2026-12-23T03:27:06+05:30 | Crew | test-lib-elements-select-js | step record done
+2026-12-23T03:27:06+05:30 | Crew | test-lib-elements-select-js | attempt 1 ended: rejected
+2026-12-23T03:27:06+05:30 | Crew | test-lib-elements-select-js | step claim start
+2026-12-23T03:27:07+05:30 | Crew | test-lib-elements-select-js | attempt 2 of 3 on lib/elements/select.js, main is f2bba4ee65cb
+2026-12-23T03:27:07+05:30 | Crew | test-lib-elements-select-js | step claim done
+2026-12-23T03:27:07+05:30 | Planner | test-lib-elements-select-js | step brief start
+2026-12-23T03:27:07+05:30 | Planner | test-lib-elements-select-js | step brief done
+2026-12-23T03:27:07+05:30 | Fixer | test-lib-elements-select-js | step fix start
+2026-12-23T03:27:07+05:30 | Planner | test-lib-elements-select-js | brief: Create tests that exercise all branches and edge cases in lib/elements/select.js to raise its test coverage.
+2026-12-23T03:27:13+05:30 | Fixer | test-lib-elements-select-js | Tirion resumes session sess_e93a28f6bdd56cc9
+2026-12-23T03:28:35+05:30 | Fixer | test-lib-elements-select-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T03:28:36+05:30 | Fixer | test-lib-elements-select-js | committed efaf308acbe4
+2026-12-23T03:28:36+05:30 | Fixer | test-lib-elements-select-js | step fix done
+2026-12-23T03:28:36+05:30 | Inspector | test-lib-elements-select-js | step inspect start
+2026-12-23T03:28:39+05:30 | Inspector | test-lib-elements-select-js | model=openai/gpt-oss-120b status=200 tokens=2547 input=2489 output=41 remaining requests=55
+2026-12-23T03:28:39+05:30 | Inspector | test-lib-elements-select-js | approved efaf308acbe4: The added test suite expands coverage for lib/elements/select.js without altering existing code behavior, fulfilling the brief.
+2026-12-23T03:28:39+05:30 | Inspector | test-lib-elements-select-js | step inspect done
+2026-12-23T03:28:39+05:30 | Gatekeeper | test-lib-elements-select-js | step publish start
+2026-12-23T03:28:43+05:30 | Gatekeeper | test-lib-elements-select-js | opened PR #20
+2026-12-23T03:28:43+05:30 | Gatekeeper | test-lib-elements-select-js | step publish done
+2026-12-23T03:28:43+05:30 | Gatekeeper | test-lib-elements-select-js | step gate start
+2026-12-23T03:28:44+05:30 | Gatekeeper | test-lib-elements-select-js | gate: waiting for SonarQube check, CI check
+2026-12-23T03:29:50+05:30 | Gatekeeper | test-lib-elements-select-js | gate: merge, SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T03:29:50+05:30 | Gatekeeper | test-lib-elements-select-js | step gate done
+2026-12-23T03:29:50+05:30 | Gatekeeper | test-lib-elements-select-js | step settle start
+2026-12-23T03:29:53+05:30 | Gatekeeper | test-lib-elements-select-js | merged PR #20 at efaf308acbe4
+2026-12-23T03:29:53+05:30 | Gatekeeper | test-lib-elements-select-js | step settle done
+2026-12-23T03:29:53+05:30 | Crew | test-lib-elements-select-js | step record start
+2026-12-23T03:29:53+05:30 | Crew | test-lib-elements-select-js | outcome merged: SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T03:29:53+05:30 | Crew | test-lib-elements-select-js | step record done
+2026-12-23T03:29:53+05:30 | Crew | test-lib-elements-select-js | attempt 2 ended: merged
+2026-12-23T03:29:53+05:30 | Scout | - | found 0 open issues and 10 low-coverage files
+2026-12-23T03:29:53+05:30 | Scout | test-lib-elements-number-js | next job: coverage in lib/elements/number.js
+2026-12-23T03:29:53+05:30 | Crew | test-lib-elements-number-js | step claim start
+2026-12-23T03:29:55+05:30 | Crew | test-lib-elements-number-js | attempt 1 of 3 on lib/elements/number.js, main is 442d2e204424
+2026-12-23T03:29:55+05:30 | Crew | test-lib-elements-number-js | step claim done
+2026-12-23T03:29:55+05:30 | Planner | test-lib-elements-number-js | step brief start
+2026-12-23T03:29:55+05:30 | Planner | test-lib-elements-number-js | model=openai/gpt-oss-120b status=200 tokens=770 input=614 output=115 remaining requests=54
+2026-12-23T03:29:55+05:30 | Planner | test-lib-elements-number-js | step brief done
+2026-12-23T03:29:55+05:30 | Fixer | test-lib-elements-number-js | step fix start
+2026-12-23T03:29:55+05:30 | Planner | test-lib-elements-number-js | brief: Create tests that exercise all functions and edge cases in lib/elements/number.js to raise its line and branch coverage.
+2026-12-23T03:30:00+05:30 | Fixer | test-lib-elements-number-js | Tirion starts
+2026-12-23T03:30:15+05:30 | Crew | - | heartbeat
+2026-12-23T03:32:08+05:30 | Fixer | test-lib-elements-number-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T03:32:08+05:30 | Fixer | test-lib-elements-number-js | committed 1a9f4f24c56b
+2026-12-23T03:32:08+05:30 | Fixer | test-lib-elements-number-js | step fix done
+2026-12-23T03:32:08+05:30 | Inspector | test-lib-elements-number-js | step inspect start
+2026-12-23T03:32:08+05:30 | Inspector | test-lib-elements-number-js | step inspect done
+2026-12-23T03:32:08+05:30 | Gatekeeper | test-lib-elements-number-js | step publish start
+2026-12-23T03:32:08+05:30 | Gatekeeper | test-lib-elements-number-js | step publish done
+2026-12-23T03:32:08+05:30 | Gatekeeper | test-lib-elements-number-js | step gate start
+2026-12-23T03:32:08+05:30 | Gatekeeper | test-lib-elements-number-js | step gate done
+2026-12-23T03:32:08+05:30 | Gatekeeper | test-lib-elements-number-js | step settle start
+2026-12-23T03:32:08+05:30 | Gatekeeper | test-lib-elements-number-js | step settle done
+2026-12-23T03:32:08+05:30 | Crew | test-lib-elements-number-js | step record start
+2026-12-23T03:32:08+05:30 | Crew | test-lib-elements-number-js | outcome rejected: too-large: * (250 changed lines exceeds 150)
+2026-12-23T03:32:08+05:30 | Crew | test-lib-elements-number-js | step record done
+2026-12-23T03:32:08+05:30 | Crew | test-lib-elements-number-js | attempt 1 ended: rejected
+2026-12-23T03:32:08+05:30 | Crew | test-lib-elements-number-js | step claim start
+2026-12-23T03:32:09+05:30 | Crew | test-lib-elements-number-js | attempt 2 of 3 on lib/elements/number.js, main is 442d2e204424
+2026-12-23T03:32:09+05:30 | Crew | test-lib-elements-number-js | step claim done
+2026-12-23T03:32:09+05:30 | Planner | test-lib-elements-number-js | step brief start
+2026-12-23T03:32:09+05:30 | Planner | test-lib-elements-number-js | step brief done
+2026-12-23T03:32:09+05:30 | Fixer | test-lib-elements-number-js | step fix start
+2026-12-23T03:32:09+05:30 | Planner | test-lib-elements-number-js | brief: Create tests that exercise all functions and edge cases in lib/elements/number.js to raise its line and branch coverage.
+2026-12-23T03:32:15+05:30 | Fixer | test-lib-elements-number-js | Tirion resumes session sess_2e8aec2be781b7e7
+2026-12-23T03:33:41+05:30 | Fixer | test-lib-elements-number-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T03:33:41+05:30 | Fixer | test-lib-elements-number-js | committed fceea486e952
+2026-12-23T03:33:41+05:30 | Fixer | test-lib-elements-number-js | step fix done
+2026-12-23T03:33:41+05:30 | Inspector | test-lib-elements-number-js | step inspect start
+2026-12-23T03:33:44+05:30 | Inspector | test-lib-elements-number-js | model=openai/gpt-oss-120b status=200 tokens=2454 input=2354 output=73 remaining requests=53
+2026-12-23T03:33:44+05:30 | Inspector | test-lib-elements-number-js | approved fceea486e952: The diff only adds comprehensive tests for lib/elements/number.js, covering initial values, key handling, typing, validation, and final submission/abort behavior without modifying production code. It aligns with the brief to increase coverage and does not introduce behavioral changes or hide issues.
+2026-12-23T03:33:44+05:30 | Inspector | test-lib-elements-number-js | step inspect done
+2026-12-23T03:33:44+05:30 | Gatekeeper | test-lib-elements-number-js | step publish start
+2026-12-23T03:33:48+05:30 | Gatekeeper | test-lib-elements-number-js | opened PR #21
+2026-12-23T03:33:48+05:30 | Gatekeeper | test-lib-elements-number-js | step publish done
+2026-12-23T03:33:48+05:30 | Gatekeeper | test-lib-elements-number-js | step gate start
+2026-12-23T03:33:49+05:30 | Gatekeeper | test-lib-elements-number-js | gate: waiting for SonarQube check, CI check
+2026-12-23T03:34:56+05:30 | Gatekeeper | test-lib-elements-number-js | gate: merge, SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T03:34:56+05:30 | Gatekeeper | test-lib-elements-number-js | step gate done
+2026-12-23T03:34:56+05:30 | Gatekeeper | test-lib-elements-number-js | step settle start
+2026-12-23T03:34:59+05:30 | Gatekeeper | test-lib-elements-number-js | merged PR #21 at fceea486e952
+2026-12-23T03:34:59+05:30 | Gatekeeper | test-lib-elements-number-js | step settle done
+2026-12-23T03:34:59+05:30 | Crew | test-lib-elements-number-js | step record start
+2026-12-23T03:34:59+05:30 | Crew | test-lib-elements-number-js | outcome merged: SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T03:34:59+05:30 | Crew | test-lib-elements-number-js | step record done
+2026-12-23T03:34:59+05:30 | Crew | test-lib-elements-number-js | attempt 2 ended: merged
+2026-12-23T03:35:00+05:30 | Scout | - | found 0 open issues and 9 low-coverage files
+2026-12-23T03:35:00+05:30 | Scout | test-lib-elements-autocomplete-js | next job: coverage in lib/elements/autocomplete.js
+2026-12-23T03:35:00+05:30 | Crew | test-lib-elements-autocomplete-js | step claim start
+2026-12-23T03:35:01+05:30 | Crew | test-lib-elements-autocomplete-js | attempt 1 of 3 on lib/elements/autocomplete.js, main is d3db66736009
+2026-12-23T03:35:01+05:30 | Crew | test-lib-elements-autocomplete-js | step claim done
+2026-12-23T03:35:01+05:30 | Planner | test-lib-elements-autocomplete-js | step brief start
+2026-12-23T03:35:02+05:30 | Planner | test-lib-elements-autocomplete-js | model=openai/gpt-oss-120b status=200 tokens=740 input=615 output=90 remaining requests=52
+2026-12-23T03:35:02+05:30 | Planner | test-lib-elements-autocomplete-js | step brief done
+2026-12-23T03:35:02+05:30 | Fixer | test-lib-elements-autocomplete-js | step fix start
+2026-12-23T03:35:02+05:30 | Planner | test-lib-elements-autocomplete-js | brief: Create new test cases that exercise all branches and edge cases in lib/elements/autocomplete.js to raise its test coverage.
+2026-12-23T03:35:06+05:30 | Fixer | test-lib-elements-autocomplete-js | Tirion starts
+2026-12-23T03:35:15+05:30 | Crew | - | heartbeat
+2026-12-23T03:36:48+05:30 | Fixer | test-lib-elements-autocomplete-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T03:36:49+05:30 | Fixer | test-lib-elements-autocomplete-js | committed ca2e71253041
+2026-12-23T03:36:49+05:30 | Fixer | test-lib-elements-autocomplete-js | step fix done
+2026-12-23T03:36:49+05:30 | Inspector | test-lib-elements-autocomplete-js | step inspect start
+2026-12-23T03:36:49+05:30 | Inspector | test-lib-elements-autocomplete-js | step inspect done
+2026-12-23T03:36:49+05:30 | Gatekeeper | test-lib-elements-autocomplete-js | step publish start
+2026-12-23T03:36:49+05:30 | Gatekeeper | test-lib-elements-autocomplete-js | step publish done
+2026-12-23T03:36:49+05:30 | Gatekeeper | test-lib-elements-autocomplete-js | step gate start
+2026-12-23T03:36:49+05:30 | Gatekeeper | test-lib-elements-autocomplete-js | step gate done
+2026-12-23T03:36:49+05:30 | Gatekeeper | test-lib-elements-autocomplete-js | step settle start
+2026-12-23T03:36:49+05:30 | Gatekeeper | test-lib-elements-autocomplete-js | step settle done
+2026-12-23T03:36:49+05:30 | Crew | test-lib-elements-autocomplete-js | step record start
+2026-12-23T03:36:49+05:30 | Crew | test-lib-elements-autocomplete-js | outcome rejected: too-large: * (267 changed lines exceeds 150)
+2026-12-23T03:36:49+05:30 | Crew | test-lib-elements-autocomplete-js | step record done
+2026-12-23T03:36:49+05:30 | Crew | test-lib-elements-autocomplete-js | attempt 1 ended: rejected
+2026-12-23T03:36:49+05:30 | Crew | test-lib-elements-autocomplete-js | step claim start
+2026-12-23T03:36:50+05:30 | Crew | test-lib-elements-autocomplete-js | attempt 2 of 3 on lib/elements/autocomplete.js, main is d3db66736009
+2026-12-23T03:36:50+05:30 | Crew | test-lib-elements-autocomplete-js | step claim done
+2026-12-23T03:36:50+05:30 | Planner | test-lib-elements-autocomplete-js | step brief start
+2026-12-23T03:36:50+05:30 | Planner | test-lib-elements-autocomplete-js | step brief done
+2026-12-23T03:36:50+05:30 | Fixer | test-lib-elements-autocomplete-js | step fix start
+2026-12-23T03:36:50+05:30 | Planner | test-lib-elements-autocomplete-js | brief: Create new test cases that exercise all branches and edge cases in lib/elements/autocomplete.js to raise its test coverage.
+2026-12-23T03:36:56+05:30 | Fixer | test-lib-elements-autocomplete-js | Tirion resumes session sess_729d0dfbfb5a83f7
+2026-12-23T03:39:20+05:30 | Fixer | test-lib-elements-autocomplete-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T03:39:20+05:30 | Fixer | test-lib-elements-autocomplete-js | committed 208b91288b43
+2026-12-23T03:39:20+05:30 | Fixer | test-lib-elements-autocomplete-js | step fix done
+2026-12-23T03:39:20+05:30 | Inspector | test-lib-elements-autocomplete-js | step inspect start
+2026-12-23T03:39:24+05:30 | Inspector | test-lib-elements-autocomplete-js | model=openai/gpt-oss-120b status=200 tokens=2748 input=2667 output=54 remaining requests=51
+2026-12-23T03:39:24+05:30 | Inspector | test-lib-elements-autocomplete-js | approved 208b91288b43: The diff only adds new test cases without modifying production code, and it expands coverage for lib/elements/autocomplete.js as requested. No behavior changes or hidden issues are introduced.
+2026-12-23T03:39:24+05:30 | Inspector | test-lib-elements-autocomplete-js | step inspect done
+2026-12-23T03:39:24+05:30 | Gatekeeper | test-lib-elements-autocomplete-js | step publish start
+2026-12-23T03:39:29+05:30 | Gatekeeper | test-lib-elements-autocomplete-js | opened PR #22
+2026-12-23T03:39:29+05:30 | Gatekeeper | test-lib-elements-autocomplete-js | step publish done
+2026-12-23T03:39:29+05:30 | Gatekeeper | test-lib-elements-autocomplete-js | step gate start
+2026-12-23T03:39:30+05:30 | Gatekeeper | test-lib-elements-autocomplete-js | gate: waiting for SonarQube check, CI check
+2026-12-23T03:40:15+05:30 | Crew | - | heartbeat
+2026-12-23T03:40:36+05:30 | Gatekeeper | test-lib-elements-autocomplete-js | gate: merge, SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T03:40:36+05:30 | Gatekeeper | test-lib-elements-autocomplete-js | step gate done
+2026-12-23T03:40:36+05:30 | Gatekeeper | test-lib-elements-autocomplete-js | step settle start
+2026-12-23T03:40:39+05:30 | Gatekeeper | test-lib-elements-autocomplete-js | merged PR #22 at 208b91288b43
+2026-12-23T03:40:39+05:30 | Gatekeeper | test-lib-elements-autocomplete-js | step settle done
+2026-12-23T03:40:39+05:30 | Crew | test-lib-elements-autocomplete-js | step record start
+2026-12-23T03:40:39+05:30 | Crew | test-lib-elements-autocomplete-js | outcome merged: SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T03:40:39+05:30 | Crew | test-lib-elements-autocomplete-js | step record done
+2026-12-23T03:40:39+05:30 | Crew | test-lib-elements-autocomplete-js | attempt 2 ended: merged
+2026-12-23T03:40:40+05:30 | Scout | - | found 0 open issues and 8 low-coverage files
+2026-12-23T03:40:40+05:30 | Scout | test-lib-elements-date-js | next job: coverage in lib/elements/date.js
+2026-12-23T03:40:40+05:30 | Crew | test-lib-elements-date-js | step claim start
+2026-12-23T03:40:41+05:30 | Crew | test-lib-elements-date-js | attempt 1 of 3 on lib/elements/date.js, main is 8b26769a8da8
+2026-12-23T03:40:41+05:30 | Crew | test-lib-elements-date-js | step claim done
+2026-12-23T03:40:41+05:30 | Planner | test-lib-elements-date-js | step brief start
+2026-12-23T03:40:42+05:30 | Planner | test-lib-elements-date-js | model=openai/gpt-oss-120b status=200 tokens=504 input=356 output=91 remaining requests=50
+2026-12-23T03:40:42+05:30 | Planner | test-lib-elements-date-js | step brief done
+2026-12-23T03:40:42+05:30 | Fixer | test-lib-elements-date-js | step fix start
+2026-12-23T03:40:42+05:30 | Planner | test-lib-elements-date-js | brief: Create tests that exercise all branches and edge cases in lib/elements/date.js to increase its coverage.
+2026-12-23T03:40:47+05:30 | Fixer | test-lib-elements-date-js | Tirion starts
+2026-12-23T03:42:26+05:30 | Fixer | test-lib-elements-date-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T03:42:26+05:30 | Fixer | test-lib-elements-date-js | committed 4c956d0edaeb
+2026-12-23T03:42:26+05:30 | Fixer | test-lib-elements-date-js | step fix done
+2026-12-23T03:42:26+05:30 | Inspector | test-lib-elements-date-js | step inspect start
+2026-12-23T03:42:26+05:30 | Inspector | test-lib-elements-date-js | step inspect done
+2026-12-23T03:42:26+05:30 | Gatekeeper | test-lib-elements-date-js | step publish start
+2026-12-23T03:42:26+05:30 | Gatekeeper | test-lib-elements-date-js | step publish done
+2026-12-23T03:42:26+05:30 | Gatekeeper | test-lib-elements-date-js | step gate start
+2026-12-23T03:42:26+05:30 | Gatekeeper | test-lib-elements-date-js | step gate done
+2026-12-23T03:42:26+05:30 | Gatekeeper | test-lib-elements-date-js | step settle start
+2026-12-23T03:42:26+05:30 | Gatekeeper | test-lib-elements-date-js | step settle done
+2026-12-23T03:42:26+05:30 | Crew | test-lib-elements-date-js | step record start
+2026-12-23T03:42:26+05:30 | Crew | test-lib-elements-date-js | outcome rejected: too-large: * (211 changed lines exceeds 150)
+2026-12-23T03:42:26+05:30 | Crew | test-lib-elements-date-js | step record done
+2026-12-23T03:42:26+05:30 | Crew | test-lib-elements-date-js | attempt 1 ended: rejected
+2026-12-23T03:42:26+05:30 | Crew | test-lib-elements-date-js | step claim start
+2026-12-23T03:42:27+05:30 | Crew | test-lib-elements-date-js | attempt 2 of 3 on lib/elements/date.js, main is 8b26769a8da8
+2026-12-23T03:42:27+05:30 | Crew | test-lib-elements-date-js | step claim done
+2026-12-23T03:42:27+05:30 | Planner | test-lib-elements-date-js | step brief start
+2026-12-23T03:42:27+05:30 | Planner | test-lib-elements-date-js | step brief done
+2026-12-23T03:42:27+05:30 | Fixer | test-lib-elements-date-js | step fix start
+2026-12-23T03:42:27+05:30 | Planner | test-lib-elements-date-js | brief: Create tests that exercise all branches and edge cases in lib/elements/date.js to increase its coverage.
+2026-12-23T03:42:32+05:30 | Fixer | test-lib-elements-date-js | Tirion resumes session sess_1bb63fa9d1a35de6
+2026-12-23T03:43:39+05:30 | Fixer | test-lib-elements-date-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T03:43:39+05:30 | Fixer | test-lib-elements-date-js | committed b254940c2daa
+2026-12-23T03:43:39+05:30 | Fixer | test-lib-elements-date-js | step fix done
+2026-12-23T03:43:39+05:30 | Inspector | test-lib-elements-date-js | step inspect start
+2026-12-23T03:43:42+05:30 | Inspector | test-lib-elements-date-js | model=openai/gpt-oss-120b status=200 tokens=2630 input=2535 output=61 remaining requests=49
+2026-12-23T03:43:42+05:30 | Inspector | test-lib-elements-date-js | approved b254940c2daa: The diff only adds a comprehensive test suite for lib/elements/date.js, exercising all branches and edge cases without modifying any production code. It aligns with the brief to improve coverage and should pass the test suite.
+2026-12-23T03:43:42+05:30 | Inspector | test-lib-elements-date-js | step inspect done
+2026-12-23T03:43:42+05:30 | Gatekeeper | test-lib-elements-date-js | step publish start
+2026-12-23T03:43:46+05:30 | Gatekeeper | test-lib-elements-date-js | opened PR #23
+2026-12-23T03:43:46+05:30 | Gatekeeper | test-lib-elements-date-js | step publish done
+2026-12-23T03:43:46+05:30 | Gatekeeper | test-lib-elements-date-js | step gate start
+2026-12-23T03:43:47+05:30 | Gatekeeper | test-lib-elements-date-js | gate: waiting for SonarQube check, CI check
+2026-12-23T03:44:53+05:30 | Gatekeeper | test-lib-elements-date-js | gate: waiting for SonarQube check, CI check
+2026-12-23T03:45:10+05:30 | Gatekeeper | test-lib-elements-date-js | gate: merge, SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T03:45:10+05:30 | Gatekeeper | test-lib-elements-date-js | step gate done
+2026-12-23T03:45:10+05:30 | Gatekeeper | test-lib-elements-date-js | step settle start
+2026-12-23T03:45:13+05:30 | Gatekeeper | test-lib-elements-date-js | merged PR #23 at b254940c2daa
+2026-12-23T03:45:13+05:30 | Gatekeeper | test-lib-elements-date-js | step settle done
+2026-12-23T03:45:13+05:30 | Crew | test-lib-elements-date-js | step record start
+2026-12-23T03:45:13+05:30 | Crew | test-lib-elements-date-js | outcome merged: SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T03:45:13+05:30 | Crew | test-lib-elements-date-js | step record done
+2026-12-23T03:45:13+05:30 | Crew | test-lib-elements-date-js | attempt 2 ended: merged
+2026-12-23T03:45:14+05:30 | Scout | - | found 0 open issues and 7 low-coverage files
+2026-12-23T03:45:14+05:30 | Scout | test-lib-elements-confirm-js | next job: coverage in lib/elements/confirm.js
+2026-12-23T03:45:14+05:30 | Crew | test-lib-elements-confirm-js | step claim start
+2026-12-23T03:45:15+05:30 | Crew | - | heartbeat
+2026-12-23T03:45:16+05:30 | Crew | test-lib-elements-confirm-js | attempt 1 of 3 on lib/elements/confirm.js, main is 2a6a194beb7f
+2026-12-23T03:45:16+05:30 | Crew | test-lib-elements-confirm-js | step claim done
+2026-12-23T03:45:16+05:30 | Planner | test-lib-elements-confirm-js | step brief start
+2026-12-23T03:45:16+05:30 | Planner | test-lib-elements-confirm-js | model=openai/gpt-oss-120b status=200 tokens=772 input=614 output=114 remaining requests=48
+2026-12-23T03:45:16+05:30 | Planner | test-lib-elements-confirm-js | step brief done
+2026-12-23T03:45:16+05:30 | Fixer | test-lib-elements-confirm-js | step fix start
+2026-12-23T03:45:16+05:30 | Planner | test-lib-elements-confirm-js | brief: Create tests that execute all branches, error paths, and edge cases in lib/elements/confirm.js to raise its test coverage.
+2026-12-23T03:45:21+05:30 | Fixer | test-lib-elements-confirm-js | Tirion starts
+2026-12-23T03:46:20+05:30 | Fixer | test-lib-elements-confirm-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T03:46:21+05:30 | Fixer | test-lib-elements-confirm-js | committed 9e92a56865af
+2026-12-23T03:46:21+05:30 | Fixer | test-lib-elements-confirm-js | step fix done
+2026-12-23T03:46:21+05:30 | Inspector | test-lib-elements-confirm-js | step inspect start
+2026-12-23T03:46:21+05:30 | Inspector | test-lib-elements-confirm-js | step inspect done
+2026-12-23T03:46:21+05:30 | Gatekeeper | test-lib-elements-confirm-js | step publish start
+2026-12-23T03:46:21+05:30 | Gatekeeper | test-lib-elements-confirm-js | step publish done
+2026-12-23T03:46:21+05:30 | Gatekeeper | test-lib-elements-confirm-js | step gate start
+2026-12-23T03:46:21+05:30 | Gatekeeper | test-lib-elements-confirm-js | step gate done
+2026-12-23T03:46:21+05:30 | Gatekeeper | test-lib-elements-confirm-js | step settle start
+2026-12-23T03:46:21+05:30 | Gatekeeper | test-lib-elements-confirm-js | step settle done
+2026-12-23T03:46:21+05:30 | Crew | test-lib-elements-confirm-js | step record start
+2026-12-23T03:46:21+05:30 | Crew | test-lib-elements-confirm-js | outcome rejected: too-large: * (164 changed lines exceeds 150)
+2026-12-23T03:46:21+05:30 | Crew | test-lib-elements-confirm-js | step record done
+2026-12-23T03:46:21+05:30 | Crew | test-lib-elements-confirm-js | attempt 1 ended: rejected
+2026-12-23T03:46:21+05:30 | Crew | test-lib-elements-confirm-js | step claim start
+2026-12-23T03:46:22+05:30 | Crew | test-lib-elements-confirm-js | attempt 2 of 3 on lib/elements/confirm.js, main is 2a6a194beb7f
+2026-12-23T03:46:22+05:30 | Crew | test-lib-elements-confirm-js | step claim done
+2026-12-23T03:46:22+05:30 | Planner | test-lib-elements-confirm-js | step brief start
+2026-12-23T03:46:22+05:30 | Planner | test-lib-elements-confirm-js | step brief done
+2026-12-23T03:46:22+05:30 | Fixer | test-lib-elements-confirm-js | step fix start
+2026-12-23T03:46:22+05:30 | Planner | test-lib-elements-confirm-js | brief: Create tests that execute all branches, error paths, and edge cases in lib/elements/confirm.js to raise its test coverage.
+2026-12-23T03:46:28+05:30 | Fixer | test-lib-elements-confirm-js | Tirion resumes session sess_d84961a576544148
+2026-12-23T03:47:22+05:30 | Fixer | test-lib-elements-confirm-js | Tirion completed (exit 0), cost $0.00
+2026-12-23T03:47:23+05:30 | Fixer | test-lib-elements-confirm-js | committed 1955454df588
+2026-12-23T03:47:23+05:30 | Fixer | test-lib-elements-confirm-js | step fix done
+2026-12-23T03:47:23+05:30 | Inspector | test-lib-elements-confirm-js | step inspect start
+2026-12-23T03:47:26+05:30 | Inspector | test-lib-elements-confirm-js | model=openai/gpt-oss-120b status=200 tokens=1980 input=1898 output=48 remaining requests=47
+2026-12-23T03:47:26+05:30 | Inspector | test-lib-elements-confirm-js | approved 1955454df588: The change only adds a new test file to increase coverage of lib/elements/confirm.js, without altering existing code behavior, fulfilling the brief.
+2026-12-23T03:47:26+05:30 | Inspector | test-lib-elements-confirm-js | step inspect done
+2026-12-23T03:47:26+05:30 | Gatekeeper | test-lib-elements-confirm-js | step publish start
+2026-12-23T03:47:30+05:30 | Gatekeeper | test-lib-elements-confirm-js | opened PR #24
+2026-12-23T03:47:30+05:30 | Gatekeeper | test-lib-elements-confirm-js | step publish done
+2026-12-23T03:47:30+05:30 | Gatekeeper | test-lib-elements-confirm-js | step gate start
+2026-12-23T03:47:31+05:30 | Gatekeeper | test-lib-elements-confirm-js | gate: waiting for SonarQube check, CI check
+2026-12-23T03:48:38+05:30 | Gatekeeper | test-lib-elements-confirm-js | gate: merge, SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T03:48:38+05:30 | Gatekeeper | test-lib-elements-confirm-js | step gate done
+2026-12-23T03:48:38+05:30 | Gatekeeper | test-lib-elements-confirm-js | step settle start
+2026-12-23T03:48:41+05:30 | Gatekeeper | test-lib-elements-confirm-js | merged PR #24 at 1955454df588
+2026-12-23T03:48:41+05:30 | Gatekeeper | test-lib-elements-confirm-js | step settle done
+2026-12-23T03:48:41+05:30 | Crew | test-lib-elements-confirm-js | step record start
+2026-12-23T03:48:41+05:30 | Crew | test-lib-elements-confirm-js | outcome merged: SonarQube, CI and the quality gate passed on the head commit
+2026-12-23T03:48:41+05:30 | Crew | test-lib-elements-confirm-js | step record done
+2026-12-23T03:48:41+05:30 | Crew | test-lib-elements-confirm-js | attempt 2 ended: merged
+2026-12-23T03:48:42+05:30 | Scout | - | found 0 open issues and 2 low-coverage files
+2026-12-23T03:48:42+05:30 | Scout | - | queue empty; scanning again in 600s
+2026-12-23T03:50:15+05:30 | Crew | - | heartbeat
+2026-12-23T03:55:15+05:30 | Crew | - | heartbeat
+2026-12-23T03:58:42+05:30 | Scout | - | found 0 open issues and 1 low-coverage file
+2026-12-23T03:58:42+05:30 | Scout | - | queue empty; scanning again in 600s
+2026-12-23T04:00:15+05:30 | Crew | - | heartbeat
+2026-12-23T04:05:15+05:30 | Crew | - | heartbeat
+2026-12-23T04:08:43+05:30 | Scout | - | found 0 open issues and 1 low-coverage file
+2026-12-23T04:08:43+05:30 | Scout | - | queue empty; scanning again in 600s
+2026-12-23T04:10:15+05:30 | Crew | - | heartbeat
+2026-12-23T04:15:15+05:30 | Crew | - | heartbeat
+2026-12-23T04:18:44+05:30 | Scout | - | found 0 open issues and 1 low-coverage file
+2026-12-23T04:18:44+05:30 | Scout | - | queue empty; scanning again in 600s
+2026-12-23T04:20:15+05:30 | Crew | - | heartbeat
+2026-12-23T04:25:15+05:30 | Crew | - | heartbeat
+2026-12-23T04:28:45+05:30 | Scout | - | found 0 open issues and 1 low-coverage file
+2026-12-23T04:28:45+05:30 | Scout | - | queue empty; scanning again in 600s
+2026-12-23T04:30:15+05:30 | Crew | - | heartbeat
+2026-12-23T04:35:15+05:30 | Crew | - | heartbeat
+2026-12-23T04:38:47+05:30 | Scout | - | found 0 open issues and 1 low-coverage file
+2026-12-23T04:38:47+05:30 | Scout | - | queue empty; scanning again in 600s
+2026-12-23T04:40:15+05:30 | Crew | - | heartbeat
+2026-12-23T04:45:15+05:30 | Crew | - | heartbeat
+2026-12-23T04:48:48+05:30 | Scout | - | found 0 open issues and 1 low-coverage file
+2026-12-23T04:48:48+05:30 | Scout | - | queue empty; scanning again in 600s
+2026-12-23T04:50:15+05:30 | Crew | - | heartbeat
+2026-12-23T04:55:15+05:30 | Crew | - | heartbeat
+2026-12-23T05:02:01+05:30 | Crew | - | heartbeat
+2026-12-23T16:39:30+05:30 | Crew | - | night crew 9390a8e89b7f on SofDev007/prompts; Planner, Inspector and Reporter use openai/gpt-oss-120b; Fixer is Tirion
+2026-12-23T16:39:33+05:30 | Scout | - | found 0 open issues and 1 low-coverage file
+2026-12-23T16:39:33+05:30 | Crew | - | no work left: the night is done
+2026-12-23T16:39:33+05:30 | Reporter | - | model=openai/gpt-oss-120b status=200 tokens=194 input=139 output=16 remaining requests=99
+2026-12-23T16:39:33+05:30 | Reporter | - | wrote morning-report.md
